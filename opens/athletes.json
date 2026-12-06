@@ -38,7 +38,7 @@
       "venue_timezone": "America/Chicago"
     }
   ],
-  "updated_at": "2026-12-06T16:49:19.673219+00:00",
+  "updated_at": "2026-12-06T16:59:31.846763+00:00",
   "athletes": [
     {
       "competition_id": "3269",
@@ -15869,14 +15869,14 @@
       "name": "Liana Marie London",
       "team": "ACJJ HQ",
       "bracket": "Grey / Junior 1 / Female / Middle (87.00lb)",
-      "time": "12:14 PM",
+      "time": "12:04 PM",
       "mat": "2",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913790",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "33",
-      "scheduled_at": "2026-12-06T18:14:00Z"
+      "scheduled_at": "2026-12-06T18:04:00Z"
     },
     {
       "competition_id": "3271",
@@ -15885,14 +15885,14 @@
       "name": "Ariadne Jacqueline Cook",
       "team": "Roberto Kaelin BJJ",
       "bracket": "Grey / Junior 1 / Female / Middle (87.00lb)",
-      "time": "12:14 PM",
+      "time": "12:04 PM",
       "mat": "2",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913790",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "33",
-      "scheduled_at": "2026-12-06T18:14:00Z"
+      "scheduled_at": "2026-12-06T18:04:00Z"
     },
     {
       "competition_id": "3271",
@@ -15901,14 +15901,14 @@
       "name": "Ava Elise Theis",
       "team": "Aera",
       "bracket": "Grey / Pee-Wee 2 / Female / Feather (60.00lb)",
-      "time": "11:10 AM",
+      "time": "11:05 AM",
       "mat": "2",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913701",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "22",
-      "scheduled_at": "2026-12-06T17:10:00Z"
+      "fight_number": "23",
+      "scheduled_at": "2026-12-06T17:05:00Z"
     },
     {
       "competition_id": "3271",
@@ -15917,14 +15917,14 @@
       "name": "Tiziana Catalina Godoy",
       "team": "LEAD BJJ",
       "bracket": "Grey / Pee-Wee 2 / Female / Feather (60.00lb)",
-      "time": "11:10 AM",
+      "time": "11:05 AM",
       "mat": "2",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913701",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "22",
-      "scheduled_at": "2026-12-06T17:10:00Z"
+      "fight_number": "23",
+      "scheduled_at": "2026-12-06T17:05:00Z"
     },
     {
       "competition_id": "3271",
@@ -15965,14 +15965,15 @@
       "name": "Corbin Pham-Lu Kang",
       "team": "All American MMA",
       "bracket": "Grey / Pee-Wee 2 / Male / Feather (60.00lb)",
-      "time": "10:50 AM",
+      "time": "10:46 AM",
       "mat": "3",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913683",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "19",
-      "scheduled_at": "2026-12-06T16:50:00Z"
+      "placement": 1,
+      "scheduled_at": "2026-12-06T16:46:00Z"
     },
     {
       "competition_id": "3271",
@@ -16013,14 +16014,15 @@
       "name": "Alister Ames Patterson",
       "team": "Ralph Gracie",
       "bracket": "Grey / Pee-Wee 2 / Male / Feather (60.00lb)",
-      "time": "10:50 AM",
+      "time": "10:46 AM",
       "mat": "3",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913683",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "19",
-      "scheduled_at": "2026-12-06T16:50:00Z"
+      "placement": 2,
+      "scheduled_at": "2026-12-06T16:46:00Z"
     },
     {
       "competition_id": "3271",
@@ -16029,14 +16031,14 @@
       "name": "Benjamin Trong Hoang",
       "team": "All American MMA",
       "bracket": "Grey / Junior 2 / Male / Feather (80.00lb)",
-      "time": "11:32 AM",
+      "time": "11:22 AM",
       "mat": "2",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913811",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "26",
-      "scheduled_at": "2026-12-06T17:32:00Z"
+      "scheduled_at": "2026-12-06T17:22:00Z"
     },
     {
       "competition_id": "3271",
@@ -16045,14 +16047,14 @@
       "name": "Stefan Travis R Tajanlangit",
       "team": "Guetho Texas Lubbock",
       "bracket": "Grey / Junior 2 / Male / Feather (80.00lb)",
-      "time": "11:26 AM",
+      "time": "11:16 AM",
       "mat": "2",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913811",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "25",
-      "scheduled_at": "2026-12-06T17:26:00Z"
+      "scheduled_at": "2026-12-06T17:16:00Z"
     },
     {
       "competition_id": "3271",
@@ -16061,14 +16063,14 @@
       "name": "Noah Gavin Thomas",
       "team": "Mohler Jiu-Jitsu",
       "bracket": "Grey / Junior 2 / Male / Feather (80.00lb)",
-      "time": "11:32 AM",
+      "time": "11:22 AM",
       "mat": "2",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913811",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "26",
-      "scheduled_at": "2026-12-06T17:32:00Z"
+      "scheduled_at": "2026-12-06T17:22:00Z"
     },
     {
       "competition_id": "3271",
@@ -16077,14 +16079,14 @@
       "name": "Josiah Terry Simms",
       "team": "Twin Wolves MMA",
       "bracket": "Grey / Junior 2 / Male / Feather (80.00lb)",
-      "time": "11:26 AM",
+      "time": "11:16 AM",
       "mat": "2",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913811",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "25",
-      "scheduled_at": "2026-12-06T17:26:00Z"
+      "scheduled_at": "2026-12-06T17:16:00Z"
     },
     {
       "competition_id": "3271",
@@ -16212,9 +16214,26 @@
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913717",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "17",
       "scheduled_at": "2026-12-06T16:44:00Z"
+    },
+    {
+      "competition_id": "3271",
+      "competition_name": "Waco Kids International Open IBJJF Jiu-Jitsu Championship 2026",
+      "date": "",
+      "name": "Felipe Miles Sattler",
+      "team": "Baza",
+      "bracket": "Grey / Pee-Wee 3 / Male / Light Feather (60.00lb)",
+      "time": "10:54 AM",
+      "mat": "2",
+      "day": "Sun",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913717",
+      "time_type": "listed fight",
+      "result": "WIN",
+      "fight_number": "20",
+      "placement": 1,
+      "scheduled_at": "2026-12-06T16:54:00Z"
     },
     {
       "competition_id": "3271",
@@ -16239,14 +16258,15 @@
       "name": "Lucas Leon Alcala",
       "team": "CheckMat",
       "bracket": "Grey / Pee-Wee 3 / Male / Light Feather (60.00lb)",
-      "time": "11:05 AM",
+      "time": "10:54 AM",
       "mat": "2",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913717",
       "time_type": "listed fight",
-      "result": "",
-      "fight_number": "21",
-      "scheduled_at": "2026-12-06T17:05:00Z"
+      "result": "LOSS",
+      "fight_number": "20",
+      "placement": 2,
+      "scheduled_at": "2026-12-06T16:54:00Z"
     },
     {
       "competition_id": "3271",
@@ -16276,7 +16296,7 @@
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913717",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "17",
       "scheduled_at": "2026-12-06T16:44:00Z"
     },
@@ -16287,14 +16307,14 @@
       "name": "Tripp Robert Dotter",
       "team": "BJJ Revolution Team",
       "bracket": "Grey / Junior 2 / Male / Medium Heavy (100.00lb)",
-      "time": "11:28 AM",
+      "time": "11:23 AM",
       "mat": "1",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913820",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "27",
-      "scheduled_at": "2026-12-06T17:28:00Z"
+      "scheduled_at": "2026-12-06T17:23:00Z"
     },
     {
       "competition_id": "3271",
@@ -16303,14 +16323,14 @@
       "name": "Matthew Tega Chijioke Ogwurike",
       "team": "Cassão Team",
       "bracket": "Grey / Junior 2 / Male / Medium Heavy (100.00lb)",
-      "time": "11:28 AM",
+      "time": "11:23 AM",
       "mat": "1",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913820",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "27",
-      "scheduled_at": "2026-12-06T17:28:00Z"
+      "scheduled_at": "2026-12-06T17:23:00Z"
     },
     {
       "competition_id": "3271",
@@ -16319,14 +16339,14 @@
       "name": "Parker Wayne Willis",
       "team": "Pablo Silva BJJ",
       "bracket": "Grey / Junior 2 / Male / Medium Heavy (100.00lb)",
-      "time": "11:46 AM",
+      "time": "11:41 AM",
       "mat": "1",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913820",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "30",
-      "scheduled_at": "2026-12-06T17:46:00Z"
+      "scheduled_at": "2026-12-06T17:41:00Z"
     },
     {
       "competition_id": "3271",
@@ -16401,14 +16421,14 @@
       "name": "Gracie LeAnn Hammond",
       "team": "Caique Jiu-Jitsu",
       "bracket": "Grey / Pee-Wee 3 / Female / Middle (80.00lb)",
-      "time": "11:15 AM",
+      "time": "11:00 AM",
       "mat": "2",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913741",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "23",
-      "scheduled_at": "2026-12-06T17:15:00Z"
+      "fight_number": "22",
+      "scheduled_at": "2026-12-06T17:00:00Z"
     },
     {
       "competition_id": "3271",
@@ -16417,14 +16437,14 @@
       "name": "Salem Elliott Hudson",
       "team": "Next Level BJJ",
       "bracket": "Grey / Pee-Wee 3 / Female / Middle (80.00lb)",
-      "time": "11:15 AM",
+      "time": "11:00 AM",
       "mat": "2",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913741",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "23",
-      "scheduled_at": "2026-12-06T17:15:00Z"
+      "fight_number": "22",
+      "scheduled_at": "2026-12-06T17:00:00Z"
     },
     {
       "competition_id": "3271",
@@ -16591,14 +16611,14 @@
       "name": "Derek A Withington",
       "team": "Caique Jiu-Jitsu",
       "bracket": "Grey / Junior 3 / Male / Middle (106.60lb)",
-      "time": "12:32 PM",
+      "time": "12:22 PM",
       "mat": "2",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913871",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "36",
-      "scheduled_at": "2026-12-06T18:32:00Z"
+      "scheduled_at": "2026-12-06T18:22:00Z"
     },
     {
       "competition_id": "3271",
@@ -16607,14 +16627,14 @@
       "name": "Eric Andrew Torres Jr.",
       "team": "Presa BJJ",
       "bracket": "Grey / Junior 3 / Male / Middle (106.60lb)",
-      "time": "12:32 PM",
+      "time": "12:22 PM",
       "mat": "2",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913871",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "36",
-      "scheduled_at": "2026-12-06T18:32:00Z"
+      "scheduled_at": "2026-12-06T18:22:00Z"
     },
     {
       "competition_id": "3271",
@@ -16623,14 +16643,14 @@
       "name": "Luis Ezequiel Santiago",
       "team": "Cassão Team",
       "bracket": "Grey / Pee-Wee 1 / Male / Feather (53.00lb)",
-      "time": "11:00 AM",
+      "time": "10:55 AM",
       "mat": "2",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913647",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "20",
-      "scheduled_at": "2026-12-06T17:00:00Z"
+      "fight_number": "21",
+      "scheduled_at": "2026-12-06T16:55:00Z"
     },
     {
       "competition_id": "3271",
@@ -16639,14 +16659,14 @@
       "name": "Alexander Joseph Wolfgang Wright",
       "team": "Pablo Silva BJJ",
       "bracket": "Grey / Pee-Wee 1 / Male / Feather (53.00lb)",
-      "time": "11:00 AM",
+      "time": "10:55 AM",
       "mat": "2",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913647",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "20",
-      "scheduled_at": "2026-12-06T17:00:00Z"
+      "fight_number": "21",
+      "scheduled_at": "2026-12-06T16:55:00Z"
     },
     {
       "competition_id": "3271",
@@ -16655,14 +16675,15 @@
       "name": "Chidera Elizabeth Ogwurike",
       "team": "Cassão Team",
       "bracket": "Grey / Pee-Wee 2 / Female / Medium Heavy (80.00lb)",
-      "time": "11:00 AM",
+      "time": "10:53 AM",
       "mat": "1",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913707",
       "time_type": "listed fight",
-      "result": "",
-      "fight_number": "22",
-      "scheduled_at": "2026-12-06T17:00:00Z"
+      "result": "WIN",
+      "fight_number": "21",
+      "placement": 1,
+      "scheduled_at": "2026-12-06T16:53:00Z"
     },
     {
       "competition_id": "3271",
@@ -16671,14 +16692,15 @@
       "name": "Savannah Nicole Nelson",
       "team": "Ralph Gracie",
       "bracket": "Grey / Pee-Wee 2 / Female / Medium Heavy (80.00lb)",
-      "time": "11:00 AM",
+      "time": "10:53 AM",
       "mat": "1",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913707",
       "time_type": "listed fight",
-      "result": "",
-      "fight_number": "22",
-      "scheduled_at": "2026-12-06T17:00:00Z"
+      "result": "LOSS",
+      "fight_number": "21",
+      "placement": 2,
+      "scheduled_at": "2026-12-06T16:53:00Z"
     },
     {
       "competition_id": "3271",
@@ -17208,14 +17230,14 @@
       "name": "Deacon Alexander Stegman",
       "team": "Caveirinha Jiu-Jitsu Family USA",
       "bracket": "Grey / Junior 3 / Male / Feather (89.00lb)",
-      "time": "12:22 PM",
+      "time": "12:17 PM",
       "mat": "1",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913865",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "36",
-      "scheduled_at": "2026-12-06T18:22:00Z"
+      "scheduled_at": "2026-12-06T18:17:00Z"
     },
     {
       "competition_id": "3271",
@@ -17224,14 +17246,14 @@
       "name": "Regnal D. Slaughter",
       "team": "LEAD BJJ",
       "bracket": "Grey / Junior 3 / Male / Feather (89.00lb)",
-      "time": "12:22 PM",
+      "time": "12:17 PM",
       "mat": "1",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913865",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "36",
-      "scheduled_at": "2026-12-06T18:22:00Z"
+      "scheduled_at": "2026-12-06T18:17:00Z"
     },
     {
       "competition_id": "3271",
@@ -17677,14 +17699,15 @@
       "name": "Santino Adrian Jaza",
       "team": "Double Five",
       "bracket": "Grey / Pee-Wee 1 / Male / Middle (67.00lb)",
-      "time": "10:50 AM",
+      "time": "10:49 AM",
       "mat": "1",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913651",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "20",
-      "scheduled_at": "2026-12-06T16:50:00Z"
+      "placement": 2,
+      "scheduled_at": "2026-12-06T16:49:00Z"
     },
     {
       "competition_id": "3271",
@@ -17714,7 +17737,7 @@
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913651",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "18",
       "scheduled_at": "2026-12-06T16:45:00Z"
     },
@@ -17730,9 +17753,26 @@
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913651",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "18",
       "scheduled_at": "2026-12-06T16:45:00Z"
+    },
+    {
+      "competition_id": "3271",
+      "competition_name": "Waco Kids International Open IBJJF Jiu-Jitsu Championship 2026",
+      "date": "",
+      "name": "Troy Christian Belden",
+      "team": "Pablo Silva BJJ",
+      "bracket": "Grey / Pee-Wee 1 / Male / Middle (67.00lb)",
+      "time": "10:49 AM",
+      "mat": "1",
+      "day": "Sun",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913651",
+      "time_type": "listed fight",
+      "result": "WIN",
+      "fight_number": "20",
+      "placement": 1,
+      "scheduled_at": "2026-12-06T16:49:00Z"
     },
     {
       "competition_id": "3271",
@@ -17757,14 +17797,15 @@
       "name": "Grace Geri Eggleston",
       "team": "Double Five",
       "bracket": "Grey / Pee-Wee 1 / Female / Middle (67.00lb)",
-      "time": "10:50 AM",
+      "time": "10:46 AM",
       "mat": "2",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913669",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "18",
-      "scheduled_at": "2026-12-06T16:50:00Z"
+      "placement": 1,
+      "scheduled_at": "2026-12-06T16:46:00Z"
     },
     {
       "competition_id": "3271",
@@ -17789,14 +17830,15 @@
       "name": "Charley Grace Calvert",
       "team": "LEAD BJJ",
       "bracket": "Grey / Pee-Wee 1 / Female / Middle (67.00lb)",
-      "time": "10:50 AM",
+      "time": "10:46 AM",
       "mat": "2",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913669",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "18",
-      "scheduled_at": "2026-12-06T16:50:00Z"
+      "placement": 2,
+      "scheduled_at": "2026-12-06T16:46:00Z"
     },
     {
       "competition_id": "3271",
@@ -17837,58 +17879,10 @@
       "name": "Madelyn Grace Eggleston",
       "team": "Double Five",
       "bracket": "Grey / Junior 2 / Female / Super Heavy (114.00lb)",
-      "time": "11:44 AM",
-      "mat": "2",
-      "day": "Sun",
-      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913853",
-      "time_type": "listed fight",
-      "result": "",
-      "fight_number": "28",
-      "scheduled_at": "2026-12-06T17:44:00Z"
-    },
-    {
-      "competition_id": "3271",
-      "competition_name": "Waco Kids International Open IBJJF Jiu-Jitsu Championship 2026",
-      "date": "",
-      "name": "Julissa Grace Jordan",
-      "team": "Twin Wolves MMA",
-      "bracket": "Grey / Junior 2 / Female / Super Heavy (114.00lb)",
-      "time": "12:02 PM",
-      "mat": "2",
-      "day": "Sun",
-      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913853",
-      "time_type": "listed fight",
-      "result": "",
-      "fight_number": "31",
-      "scheduled_at": "2026-12-06T18:02:00Z"
-    },
-    {
-      "competition_id": "3271",
-      "competition_name": "Waco Kids International Open IBJJF Jiu-Jitsu Championship 2026",
-      "date": "",
-      "name": "Michaela Reanne Vacanti",
-      "team": "Twin Wolves MMA",
-      "bracket": "Grey / Junior 2 / Female / Super Heavy (114.00lb)",
-      "time": "11:44 AM",
-      "mat": "2",
-      "day": "Sun",
-      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913853",
-      "time_type": "listed fight",
-      "result": "",
-      "fight_number": "28",
-      "scheduled_at": "2026-12-06T17:44:00Z"
-    },
-    {
-      "competition_id": "3271",
-      "competition_name": "Waco Kids International Open IBJJF Jiu-Jitsu Championship 2026",
-      "date": "",
-      "name": "Maverick Wayne Worley",
-      "team": "Double Five",
-      "bracket": "Grey / Junior 3 / Male / Light (98.00lb)",
       "time": "11:34 AM",
-      "mat": "1",
+      "mat": "2",
       "day": "Sun",
-      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913868",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913853",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "28",
@@ -17898,13 +17892,13 @@
       "competition_id": "3271",
       "competition_name": "Waco Kids International Open IBJJF Jiu-Jitsu Championship 2026",
       "date": "",
-      "name": "Micah Alexander Craioveanu",
-      "team": "Pablo Silva BJJ",
-      "bracket": "Grey / Junior 3 / Male / Light (98.00lb)",
+      "name": "Julissa Grace Jordan",
+      "team": "Twin Wolves MMA",
+      "bracket": "Grey / Junior 2 / Female / Super Heavy (114.00lb)",
       "time": "11:52 AM",
-      "mat": "1",
+      "mat": "2",
       "day": "Sun",
-      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913868",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913853",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "31",
@@ -17914,13 +17908,13 @@
       "competition_id": "3271",
       "competition_name": "Waco Kids International Open IBJJF Jiu-Jitsu Championship 2026",
       "date": "",
-      "name": "Elijah Roswell Saulter",
-      "team": "Ralph Gracie",
-      "bracket": "Grey / Junior 3 / Male / Light (98.00lb)",
+      "name": "Michaela Reanne Vacanti",
+      "team": "Twin Wolves MMA",
+      "bracket": "Grey / Junior 2 / Female / Super Heavy (114.00lb)",
       "time": "11:34 AM",
-      "mat": "1",
+      "mat": "2",
       "day": "Sun",
-      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913868",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913853",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "28",
@@ -17930,17 +17924,65 @@
       "competition_id": "3271",
       "competition_name": "Waco Kids International Open IBJJF Jiu-Jitsu Championship 2026",
       "date": "",
+      "name": "Maverick Wayne Worley",
+      "team": "Double Five",
+      "bracket": "Grey / Junior 3 / Male / Light (98.00lb)",
+      "time": "11:29 AM",
+      "mat": "1",
+      "day": "Sun",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913868",
+      "time_type": "listed fight",
+      "result": "",
+      "fight_number": "28",
+      "scheduled_at": "2026-12-06T17:29:00Z"
+    },
+    {
+      "competition_id": "3271",
+      "competition_name": "Waco Kids International Open IBJJF Jiu-Jitsu Championship 2026",
+      "date": "",
+      "name": "Micah Alexander Craioveanu",
+      "team": "Pablo Silva BJJ",
+      "bracket": "Grey / Junior 3 / Male / Light (98.00lb)",
+      "time": "11:47 AM",
+      "mat": "1",
+      "day": "Sun",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913868",
+      "time_type": "listed fight",
+      "result": "",
+      "fight_number": "31",
+      "scheduled_at": "2026-12-06T17:47:00Z"
+    },
+    {
+      "competition_id": "3271",
+      "competition_name": "Waco Kids International Open IBJJF Jiu-Jitsu Championship 2026",
+      "date": "",
+      "name": "Elijah Roswell Saulter",
+      "team": "Ralph Gracie",
+      "bracket": "Grey / Junior 3 / Male / Light (98.00lb)",
+      "time": "11:29 AM",
+      "mat": "1",
+      "day": "Sun",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913868",
+      "time_type": "listed fight",
+      "result": "",
+      "fight_number": "28",
+      "scheduled_at": "2026-12-06T17:29:00Z"
+    },
+    {
+      "competition_id": "3271",
+      "competition_name": "Waco Kids International Open IBJJF Jiu-Jitsu Championship 2026",
+      "date": "",
       "name": "Hannah Elisabeth Westbrook",
       "team": "Double Five",
       "bracket": "Grey / Junior 3 / Female / Light (98.00lb)",
-      "time": "12:26 PM",
+      "time": "12:16 PM",
       "mat": "2",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913895",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "35",
-      "scheduled_at": "2026-12-06T18:26:00Z"
+      "scheduled_at": "2026-12-06T18:16:00Z"
     },
     {
       "competition_id": "3271",
@@ -17949,14 +17991,14 @@
       "name": "Ellie Kate Moore",
       "team": "GF Team",
       "bracket": "Grey / Junior 3 / Female / Light (98.00lb)",
-      "time": "12:08 PM",
+      "time": "11:58 AM",
       "mat": "2",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913895",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "32",
-      "scheduled_at": "2026-12-06T18:08:00Z"
+      "scheduled_at": "2026-12-06T17:58:00Z"
     },
     {
       "competition_id": "3271",
@@ -17965,14 +18007,14 @@
       "name": "Lauren Sophia Rosenthal",
       "team": "Pablo Silva BJJ",
       "bracket": "Grey / Junior 3 / Female / Light (98.00lb)",
-      "time": "12:08 PM",
+      "time": "11:58 AM",
       "mat": "2",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913895",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "32",
-      "scheduled_at": "2026-12-06T18:08:00Z"
+      "scheduled_at": "2026-12-06T17:58:00Z"
     },
     {
       "competition_id": "3271",
@@ -18161,14 +18203,14 @@
       "name": "Aeris Aolani Trevizo",
       "team": "Ed Ramos Jiu-Jitsu USA",
       "bracket": "Grey / Junior 3 / Female / Ultra Heavy",
-      "time": "12:28 PM",
+      "time": "12:23 PM",
       "mat": "1",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913910",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "37",
-      "scheduled_at": "2026-12-06T18:28:00Z"
+      "scheduled_at": "2026-12-06T18:23:00Z"
     },
     {
       "competition_id": "3271",
@@ -18177,14 +18219,14 @@
       "name": "Celeste Vera",
       "team": "Twin Wolves MMA",
       "bracket": "Grey / Junior 3 / Female / Ultra Heavy",
-      "time": "12:28 PM",
+      "time": "12:23 PM",
       "mat": "1",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913910",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "37",
-      "scheduled_at": "2026-12-06T18:28:00Z"
+      "scheduled_at": "2026-12-06T18:23:00Z"
     },
     {
       "competition_id": "3271",
@@ -18209,14 +18251,14 @@
       "name": "Addie Cole Moore",
       "team": "GF Team",
       "bracket": "Grey / Pee-Wee 3 / Female / Light (73.60lb)",
-      "time": "11:11 AM",
+      "time": "11:06 AM",
       "mat": "1",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913739",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "24",
-      "scheduled_at": "2026-12-06T17:11:00Z"
+      "scheduled_at": "2026-12-06T17:06:00Z"
     },
     {
       "competition_id": "3271",
@@ -18225,14 +18267,14 @@
       "name": "Nova Xiavann Sok",
       "team": "PSLPB Cicero Costha USA",
       "bracket": "Grey / Pee-Wee 3 / Female / Light (73.60lb)",
-      "time": "10:55 AM",
+      "time": "11:01 AM",
       "mat": "1",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913739",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "21",
-      "scheduled_at": "2026-12-06T16:55:00Z"
+      "fight_number": "23",
+      "scheduled_at": "2026-12-06T17:01:00Z"
     },
     {
       "competition_id": "3271",
@@ -18241,14 +18283,14 @@
       "name": "Ariana Rose Stapleton",
       "team": "Roberto Kaelin BJJ",
       "bracket": "Grey / Pee-Wee 3 / Female / Light (73.60lb)",
-      "time": "10:55 AM",
+      "time": "11:01 AM",
       "mat": "1",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913739",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "21",
-      "scheduled_at": "2026-12-06T16:55:00Z"
+      "fight_number": "23",
+      "scheduled_at": "2026-12-06T17:01:00Z"
     },
     {
       "competition_id": "3271",
@@ -18289,14 +18331,14 @@
       "name": "Honor Elizabeth Powell",
       "team": "GF Team",
       "bracket": "Grey / Junior 3 / Female / Medium Heavy (116.00lb)",
-      "time": "12:16 PM",
+      "time": "12:11 PM",
       "mat": "1",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913901",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "35",
-      "scheduled_at": "2026-12-06T18:16:00Z"
+      "scheduled_at": "2026-12-06T18:11:00Z"
     },
     {
       "competition_id": "3271",
@@ -18305,14 +18347,14 @@
       "name": "Bella Rose Diaz",
       "team": "Pablo Silva BJJ",
       "bracket": "Grey / Junior 3 / Female / Medium Heavy (116.00lb)",
-      "time": "11:58 AM",
+      "time": "11:53 AM",
       "mat": "1",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913901",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "32",
-      "scheduled_at": "2026-12-06T17:58:00Z"
+      "scheduled_at": "2026-12-06T17:53:00Z"
     },
     {
       "competition_id": "3271",
@@ -18321,14 +18363,14 @@
       "name": "Harlie Rae Licano",
       "team": "Twin Wolves MMA",
       "bracket": "Grey / Junior 3 / Female / Medium Heavy (116.00lb)",
-      "time": "11:58 AM",
+      "time": "11:53 AM",
       "mat": "1",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913901",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "32",
-      "scheduled_at": "2026-12-06T17:58:00Z"
+      "scheduled_at": "2026-12-06T17:53:00Z"
     },
     {
       "competition_id": "3271",
@@ -18337,14 +18379,14 @@
       "name": "Samuel Gaete Fagundes",
       "team": "Gracie Barra",
       "bracket": "Grey / Junior 1 / Male / Feather (73.60lb)",
-      "time": "11:22 AM",
+      "time": "11:17 AM",
       "mat": "1",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913757",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "26",
-      "scheduled_at": "2026-12-06T17:22:00Z"
+      "scheduled_at": "2026-12-06T17:17:00Z"
     },
     {
       "competition_id": "3271",
@@ -18368,14 +18410,14 @@
       "name": "Kyson Kreed Voss",
       "team": "LEAD BJJ",
       "bracket": "Grey / Junior 1 / Male / Feather (73.60lb)",
-      "time": "11:16 AM",
+      "time": "11:11 AM",
       "mat": "1",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913757",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "25",
-      "scheduled_at": "2026-12-06T17:16:00Z"
+      "scheduled_at": "2026-12-06T17:11:00Z"
     },
     {
       "competition_id": "3271",
@@ -18399,14 +18441,14 @@
       "name": "Declan Rhys Patterson",
       "team": "Ralph Gracie",
       "bracket": "Grey / Junior 1 / Male / Feather (73.60lb)",
-      "time": "11:16 AM",
+      "time": "11:11 AM",
       "mat": "1",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913757",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "25",
-      "scheduled_at": "2026-12-06T17:16:00Z"
+      "scheduled_at": "2026-12-06T17:11:00Z"
     },
     {
       "competition_id": "3271",
@@ -18430,14 +18472,14 @@
       "name": "Xavier Sebastian Marquez",
       "team": "Ralph Gracie",
       "bracket": "Grey / Junior 1 / Male / Feather (73.60lb)",
-      "time": "11:05 AM",
+      "time": "10:55 AM",
       "mat": "1",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913757",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "23",
-      "scheduled_at": "2026-12-06T17:05:00Z"
+      "fight_number": "22",
+      "scheduled_at": "2026-12-06T16:55:00Z"
     },
     {
       "competition_id": "3271",
@@ -18446,14 +18488,14 @@
       "name": "Benjamin Noah Sims",
       "team": "Twin Wolves MMA",
       "bracket": "Grey / Junior 1 / Male / Feather (73.60lb)",
-      "time": "11:05 AM",
+      "time": "10:55 AM",
       "mat": "1",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913757",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "23",
-      "scheduled_at": "2026-12-06T17:05:00Z"
+      "fight_number": "22",
+      "scheduled_at": "2026-12-06T16:55:00Z"
     },
     {
       "competition_id": "3271",
@@ -18551,8 +18593,9 @@
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913659",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "18",
+      "placement": 1,
       "scheduled_at": "2026-12-06T16:42:00Z"
     },
     {
@@ -18567,8 +18610,9 @@
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913659",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "18",
+      "placement": 2,
       "scheduled_at": "2026-12-06T16:42:00Z"
     },
     {
@@ -18755,14 +18799,15 @@
       "name": "Winston Braden Joplin",
       "team": "LEAD BJJ",
       "bracket": "Grey / Pee-Wee 2 / Male / Middle (73.60lb)",
-      "time": "10:55 AM",
+      "time": "10:50 AM",
       "mat": "2",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913687",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "19",
-      "scheduled_at": "2026-12-06T16:55:00Z"
+      "placement": 1,
+      "scheduled_at": "2026-12-06T16:50:00Z"
     },
     {
       "competition_id": "3271",
@@ -18771,14 +18816,15 @@
       "name": "Hirschel Lennon-Louis Glenn",
       "team": "TBE Academy",
       "bracket": "Grey / Pee-Wee 2 / Male / Middle (73.60lb)",
-      "time": "10:55 AM",
+      "time": "10:50 AM",
       "mat": "2",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913687",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "19",
-      "scheduled_at": "2026-12-06T16:55:00Z"
+      "placement": 2,
+      "scheduled_at": "2026-12-06T16:50:00Z"
     },
     {
       "competition_id": "3271",
@@ -18803,14 +18849,14 @@
       "name": "Mason Alan Hejl",
       "team": "LEAD BJJ",
       "bracket": "Grey / Junior 1 / Male / Light (80.00lb)",
-      "time": "11:20 AM",
+      "time": "11:10 AM",
       "mat": "2",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913760",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "24",
-      "scheduled_at": "2026-12-06T17:20:00Z"
+      "scheduled_at": "2026-12-06T17:10:00Z"
     },
     {
       "competition_id": "3271",
@@ -18819,14 +18865,14 @@
       "name": "Aden Sebastian Wright",
       "team": "Pablo Silva BJJ",
       "bracket": "Grey / Junior 1 / Male / Light (80.00lb)",
-      "time": "11:38 AM",
+      "time": "11:28 AM",
       "mat": "2",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913760",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "27",
-      "scheduled_at": "2026-12-06T17:38:00Z"
+      "scheduled_at": "2026-12-06T17:28:00Z"
     },
     {
       "competition_id": "3271",
@@ -18835,14 +18881,14 @@
       "name": "Adrian Medina Machado",
       "team": "Twin Wolves MMA",
       "bracket": "Grey / Junior 1 / Male / Light (80.00lb)",
-      "time": "11:20 AM",
+      "time": "11:10 AM",
       "mat": "2",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913760",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "24",
-      "scheduled_at": "2026-12-06T17:20:00Z"
+      "scheduled_at": "2026-12-06T17:10:00Z"
     },
     {
       "competition_id": "3271",
@@ -18947,14 +18993,14 @@
       "name": "Jocelyn Marcelle Perez",
       "team": "Pablo Silva BJJ",
       "bracket": "Grey / Pee-Wee 2 / Female / Light (67.00lb)",
-      "time": "11:10 AM",
+      "time": "10:53 AM",
       "mat": "3",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913703",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "23",
-      "scheduled_at": "2026-12-06T17:10:00Z"
+      "fight_number": "20",
+      "scheduled_at": "2026-12-06T16:53:00Z"
     },
     {
       "competition_id": "3271",
@@ -18963,14 +19009,14 @@
       "name": "Victoria Medina Machado",
       "team": "Twin Wolves MMA",
       "bracket": "Grey / Pee-Wee 2 / Female / Light (67.00lb)",
-      "time": "11:10 AM",
+      "time": "10:53 AM",
       "mat": "3",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913703",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "23",
-      "scheduled_at": "2026-12-06T17:10:00Z"
+      "fight_number": "20",
+      "scheduled_at": "2026-12-06T16:53:00Z"
     },
     {
       "competition_id": "3271",
@@ -19143,14 +19189,14 @@
       "name": "Robert Lee LaCount",
       "team": "Ralph Gracie",
       "bracket": "Grey / Pee-Wee 3 / Male / Light (73.60lb)",
-      "time": "10:55 AM",
+      "time": "11:05 AM",
       "mat": "3",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913721",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "20",
-      "scheduled_at": "2026-12-06T16:55:00Z"
+      "fight_number": "22",
+      "scheduled_at": "2026-12-06T17:05:00Z"
     },
     {
       "competition_id": "3271",
@@ -19191,14 +19237,14 @@
       "name": "Ares Kekoa Islas",
       "team": "Twin Wolves MMA",
       "bracket": "Grey / Pee-Wee 3 / Male / Light (73.60lb)",
-      "time": "11:05 AM",
+      "time": "11:10 AM",
       "mat": "3",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913721",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "22",
-      "scheduled_at": "2026-12-06T17:05:00Z"
+      "fight_number": "23",
+      "scheduled_at": "2026-12-06T17:10:00Z"
     },
     {
       "competition_id": "3271",
@@ -19207,14 +19253,14 @@
       "name": "Gabriel Ray Caballero",
       "team": "Twin Wolves MMA",
       "bracket": "Grey / Pee-Wee 3 / Male / Light (73.60lb)",
-      "time": "10:55 AM",
+      "time": "11:05 AM",
       "mat": "3",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913721",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "20",
-      "scheduled_at": "2026-12-06T16:55:00Z"
+      "fight_number": "22",
+      "scheduled_at": "2026-12-06T17:05:00Z"
     },
     {
       "competition_id": "3271",
