@@ -38,7 +38,7 @@
       "venue_timezone": "America/Chicago"
     }
   ],
-  "updated_at": "2026-12-06T00:34:45.164318+00:00",
+  "updated_at": "2026-12-06T00:50:29.638139+00:00",
   "athletes": [
     {
       "competition_id": "3269",
@@ -1228,14 +1228,14 @@
       "name": "Anthony Raymond Perez",
       "team": "ACJJ International",
       "bracket": "Brown / Master 2 / Male / Open Class",
-      "time": "06:46 PM",
+      "time": "06:37 PM",
       "mat": "3",
       "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912891",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "75",
-      "scheduled_at": "2026-12-06T00:46:00Z"
+      "scheduled_at": "2026-12-06T00:37:00Z"
     },
     {
       "competition_id": "3269",
@@ -1244,14 +1244,14 @@
       "name": "Christian Miguel Quiroga",
       "team": "Rodrigo Pinheiro",
       "bracket": "Brown / Master 2 / Male / Open Class",
-      "time": "06:46 PM",
+      "time": "06:37 PM",
       "mat": "3",
       "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912891",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "75",
-      "scheduled_at": "2026-12-06T00:46:00Z"
+      "scheduled_at": "2026-12-06T00:37:00Z"
     },
     {
       "competition_id": "3269",
@@ -2365,14 +2365,15 @@
       "name": "Joshua L. Carrion Reyes",
       "team": "Ares BJJ",
       "bracket": "Brown / Master 1 / Male / Open Class",
-      "time": "06:32 PM",
+      "time": "06:29 PM",
       "mat": "4",
       "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912888",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "81",
-      "scheduled_at": "2026-12-06T00:32:00Z"
+      "placement": 2,
+      "scheduled_at": "2026-12-06T00:29:00Z"
     },
     {
       "competition_id": "3269",
@@ -2413,14 +2414,15 @@
       "name": "Colin Joseph Tracy",
       "team": "Paragon Brazilian Jiu Jitsu Austin",
       "bracket": "Brown / Master 1 / Male / Open Class",
-      "time": "06:32 PM",
+      "time": "06:29 PM",
       "mat": "4",
       "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912888",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "81",
-      "scheduled_at": "2026-12-06T00:32:00Z"
+      "placement": 1,
+      "scheduled_at": "2026-12-06T00:29:00Z"
     },
     {
       "competition_id": "3269",
@@ -3588,9 +3590,42 @@
       "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912899",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "81",
       "scheduled_at": "2026-12-06T00:25:00Z"
+    },
+    {
+      "competition_id": "3269",
+      "competition_name": "Waco International Open IBJJF Jiu-Jitsu Championship 2026",
+      "date": "",
+      "name": "Jon Harold Fry",
+      "team": "BJJ Revolution Team",
+      "bracket": "Purple / Master 5 / Male / Open Class",
+      "time": "06:32 PM",
+      "mat": "2",
+      "day": "Sat",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912899",
+      "time_type": "listed fight",
+      "result": "LOSS",
+      "fight_number": "83",
+      "placement": 2,
+      "scheduled_at": "2026-12-06T00:32:00Z"
+    },
+    {
+      "competition_id": "3269",
+      "competition_name": "Waco International Open IBJJF Jiu-Jitsu Championship 2026",
+      "date": "",
+      "name": "Edgar David Trillo",
+      "team": "Cassão Team",
+      "bracket": "Purple / Master 5 / Male / Open Class",
+      "time": "06:31 PM",
+      "mat": "2",
+      "day": "Sat",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912899",
+      "time_type": "listed fight",
+      "result": "WIN",
+      "fight_number": "82",
+      "scheduled_at": "2026-12-06T00:31:00Z"
     },
     {
       "competition_id": "3269",
@@ -3604,8 +3639,9 @@
       "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912899",
       "time_type": "listed fight",
-      "result": "",
-      "fight_number": "82",
+      "result": "WIN",
+      "fight_number": "83",
+      "placement": 1,
       "scheduled_at": "2026-12-06T00:32:00Z"
     },
     {
@@ -3620,9 +3656,25 @@
       "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912899",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "81",
       "scheduled_at": "2026-12-06T00:25:00Z"
+    },
+    {
+      "competition_id": "3269",
+      "competition_name": "Waco International Open IBJJF Jiu-Jitsu Championship 2026",
+      "date": "",
+      "name": "Manuel David Alvarado",
+      "team": "Twin Wolves MMA",
+      "bracket": "Purple / Master 5 / Male / Open Class",
+      "time": "06:31 PM",
+      "mat": "2",
+      "day": "Sat",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912899",
+      "time_type": "listed fight",
+      "result": "LOSS",
+      "fight_number": "82",
+      "scheduled_at": "2026-12-06T00:31:00Z"
     },
     {
       "competition_id": "3269",
@@ -5107,9 +5159,25 @@
       "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912910",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "79",
       "scheduled_at": "2026-12-06T00:20:00Z"
+    },
+    {
+      "competition_id": "3269",
+      "competition_name": "Waco International Open IBJJF Jiu-Jitsu Championship 2026",
+      "date": "",
+      "name": "Hanna Eileen Hoffman",
+      "team": "Gracie Barra",
+      "bracket": "Blue / Master 1 / Female / Open Class",
+      "time": "06:38 PM",
+      "mat": "4",
+      "day": "Sat",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912910",
+      "time_type": "listed fight",
+      "result": "",
+      "fight_number": "82",
+      "scheduled_at": "2026-12-06T00:38:00Z"
     },
     {
       "competition_id": "3269",
@@ -5139,7 +5207,7 @@
       "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912910",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "79",
       "scheduled_at": "2026-12-06T00:20:00Z"
     },
@@ -5229,14 +5297,14 @@
       "name": "Rocio Mancillas",
       "team": "Twin Wolves MMA",
       "bracket": "Blue / Master 1 / Female / Open Class",
-      "time": "06:40 PM",
+      "time": "06:38 PM",
       "mat": "4",
       "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912910",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "82",
-      "scheduled_at": "2026-12-06T00:40:00Z"
+      "scheduled_at": "2026-12-06T00:38:00Z"
     },
     {
       "competition_id": "3269",
@@ -5355,14 +5423,30 @@
       "name": "Michael Lee McCullough",
       "team": "Next Level BJJ",
       "bracket": "Blue / Master 2 / Male / Open Class",
-      "time": "06:39 PM",
+      "time": "06:31 PM",
+      "mat": "3",
+      "day": "Sat",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912889",
+      "time_type": "listed fight",
+      "result": "WIN",
+      "fight_number": "74",
+      "scheduled_at": "2026-12-06T00:31:00Z"
+    },
+    {
+      "competition_id": "3269",
+      "competition_name": "Waco International Open IBJJF Jiu-Jitsu Championship 2026",
+      "date": "",
+      "name": "Michael Lee McCullough",
+      "team": "Next Level BJJ",
+      "bracket": "Blue / Master 2 / Male / Open Class",
+      "time": "06:54 PM",
       "mat": "3",
       "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912889",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "74",
-      "scheduled_at": "2026-12-06T00:39:00Z"
+      "fight_number": "77",
+      "scheduled_at": "2026-12-06T00:54:00Z"
     },
     {
       "competition_id": "3269",
@@ -5496,14 +5580,14 @@
       "name": "Andrew Ray Harvey",
       "team": "TAC Team BJJ",
       "bracket": "Blue / Master 2 / Male / Open Class",
-      "time": "06:39 PM",
+      "time": "06:31 PM",
       "mat": "3",
       "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912889",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "74",
-      "scheduled_at": "2026-12-06T00:39:00Z"
+      "scheduled_at": "2026-12-06T00:31:00Z"
     },
     {
       "competition_id": "3269",
@@ -5575,14 +5659,14 @@
       "name": "Marcus Anthony Stillwell",
       "team": "Twin Wolves MMA",
       "bracket": "Blue / Master 2 / Male / Open Class",
-      "time": "06:53 PM",
+      "time": "06:54 PM",
       "mat": "3",
       "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912889",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "76",
-      "scheduled_at": "2026-12-06T00:53:00Z"
+      "fight_number": "77",
+      "scheduled_at": "2026-12-06T00:54:00Z"
     },
     {
       "competition_id": "3269",
@@ -8101,14 +8185,15 @@
       "name": "Marcus Robert Samaniego",
       "team": "Double Five",
       "bracket": "Brown / Master 3 / Male / Open Class",
-      "time": "06:20 PM",
+      "time": "06:26 PM",
       "mat": "1",
       "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912894",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "72",
-      "scheduled_at": "2026-12-06T00:20:00Z"
+      "placement": 1,
+      "scheduled_at": "2026-12-06T00:26:00Z"
     },
     {
       "competition_id": "3269",
@@ -8133,14 +8218,15 @@
       "name": "Bronson Wade Hansen",
       "team": "Renzo Gracie Lakeway",
       "bracket": "Brown / Master 3 / Male / Open Class",
-      "time": "06:20 PM",
+      "time": "06:26 PM",
       "mat": "1",
       "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912894",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "72",
-      "scheduled_at": "2026-12-06T00:20:00Z"
+      "placement": 2,
+      "scheduled_at": "2026-12-06T00:26:00Z"
     },
     {
       "competition_id": "3269",
@@ -12428,14 +12514,14 @@
       "name": "Jeremy Joe Fernandez",
       "team": "Pablo Silva BJJ",
       "bracket": "Purple / Master 2 / Male / Open Class",
-      "time": "06:32 PM",
+      "time": "06:29 PM",
       "mat": "3",
       "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912890",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "73",
-      "scheduled_at": "2026-12-06T00:32:00Z"
+      "scheduled_at": "2026-12-06T00:29:00Z"
     },
     {
       "competition_id": "3269",
@@ -12444,14 +12530,30 @@
       "name": "Devin James Jones",
       "team": "Ralph Gracie",
       "bracket": "Purple / Master 2 / Male / Open Class",
-      "time": "06:32 PM",
+      "time": "06:29 PM",
+      "mat": "3",
+      "day": "Sat",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912890",
+      "time_type": "listed fight",
+      "result": "WIN",
+      "fight_number": "73",
+      "scheduled_at": "2026-12-06T00:29:00Z"
+    },
+    {
+      "competition_id": "3269",
+      "competition_name": "Waco International Open IBJJF Jiu-Jitsu Championship 2026",
+      "date": "",
+      "name": "Devin James Jones",
+      "team": "Ralph Gracie",
+      "bracket": "Purple / Master 2 / Male / Open Class",
+      "time": "06:47 PM",
       "mat": "3",
       "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912890",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "73",
-      "scheduled_at": "2026-12-06T00:32:00Z"
+      "fight_number": "76",
+      "scheduled_at": "2026-12-06T00:47:00Z"
     },
     {
       "competition_id": "3269",
@@ -12465,7 +12567,7 @@
       "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912890",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "72",
       "scheduled_at": "2026-12-06T00:24:00Z"
     },
@@ -12481,9 +12583,25 @@
       "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912890",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "72",
       "scheduled_at": "2026-12-06T00:24:00Z"
+    },
+    {
+      "competition_id": "3269",
+      "competition_name": "Waco International Open IBJJF Jiu-Jitsu Championship 2026",
+      "date": "",
+      "name": "Jonathan Deleon",
+      "team": "Soul Fighters Texas",
+      "bracket": "Purple / Master 2 / Male / Open Class",
+      "time": "06:47 PM",
+      "mat": "3",
+      "day": "Sat",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912890",
+      "time_type": "listed fight",
+      "result": "",
+      "fight_number": "76",
+      "scheduled_at": "2026-12-06T00:47:00Z"
     },
     {
       "competition_id": "3269",
