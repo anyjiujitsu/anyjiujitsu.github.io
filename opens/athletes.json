@@ -38,7 +38,7 @@
       "venue_timezone": "America/Chicago"
     }
   ],
-  "updated_at": "2026-12-06T18:19:24.864590+00:00",
+  "updated_at": "2026-12-06T18:29:37.229156+00:00",
   "athletes": [
     {
       "competition_id": "3269",
@@ -19457,14 +19457,14 @@
       "name": "Noah Ahmad Rafeek",
       "team": "LEAD BJJ",
       "bracket": "Grey / Junior 3 / Male / Light Feather (80.00lb)",
-      "time": "12:21 PM",
+      "time": "12:20 PM",
       "mat": "3",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913862",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "38",
-      "scheduled_at": "2026-12-06T18:21:00Z"
+      "scheduled_at": "2026-12-06T18:20:00Z"
     },
     {
       "competition_id": "3271",
@@ -19473,14 +19473,14 @@
       "name": "Leeam Dean Patterson",
       "team": "Ralph Gracie",
       "bracket": "Grey / Junior 3 / Male / Light Feather (80.00lb)",
-      "time": "12:21 PM",
+      "time": "12:20 PM",
       "mat": "3",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913862",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "38",
-      "scheduled_at": "2026-12-06T18:21:00Z"
+      "scheduled_at": "2026-12-06T18:20:00Z"
     },
     {
       "competition_id": "3271",
@@ -19856,8 +19856,9 @@
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913874",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "37",
+      "placement": 1,
       "scheduled_at": "2026-12-06T18:13:00Z"
     },
     {
@@ -19872,8 +19873,9 @@
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3271/categories/2913874",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "37",
+      "placement": 2,
       "scheduled_at": "2026-12-06T18:13:00Z"
     },
     {
