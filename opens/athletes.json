@@ -38,7 +38,7 @@
       "venue_timezone": "America/Chicago"
     }
   ],
-  "updated_at": "2026-12-06T00:50:29.638139+00:00",
+  "updated_at": "2026-12-06T01:04:29.440994+00:00",
   "athletes": [
     {
       "competition_id": "3269",
@@ -1233,8 +1233,9 @@
       "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912891",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "75",
+      "placement": 2,
       "scheduled_at": "2026-12-06T00:37:00Z"
     },
     {
@@ -1249,8 +1250,9 @@
       "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912891",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "75",
+      "placement": 1,
       "scheduled_at": "2026-12-06T00:37:00Z"
     },
     {
@@ -5175,8 +5177,9 @@
       "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912910",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "82",
+      "placement": 1,
       "scheduled_at": "2026-12-06T00:38:00Z"
     },
     {
@@ -5209,6 +5212,7 @@
       "time_type": "listed fight",
       "result": "LOSS",
       "fight_number": "79",
+      "placement": 3,
       "scheduled_at": "2026-12-06T00:20:00Z"
     },
     {
@@ -5225,6 +5229,7 @@
       "time_type": "listed fight",
       "result": "LOSS",
       "fight_number": "77",
+      "placement": 3,
       "scheduled_at": "2026-12-06T00:06:00Z"
     },
     {
@@ -5302,8 +5307,9 @@
       "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912910",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "82",
+      "placement": 2,
       "scheduled_at": "2026-12-06T00:38:00Z"
     },
     {
@@ -5352,6 +5358,7 @@
       "time_type": "listed fight",
       "result": "LOSS",
       "fight_number": "71",
+      "placement": 3,
       "scheduled_at": "2026-12-06T00:17:00Z"
     },
     {
@@ -5439,14 +5446,15 @@
       "name": "Michael Lee McCullough",
       "team": "Next Level BJJ",
       "bracket": "Blue / Master 2 / Male / Open Class",
-      "time": "06:54 PM",
-      "mat": "3",
+      "time": "06:49 PM",
+      "mat": "2",
       "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912889",
       "time_type": "listed fight",
-      "result": "",
-      "fight_number": "77",
-      "scheduled_at": "2026-12-06T00:54:00Z"
+      "result": "LOSS",
+      "fight_number": "84",
+      "placement": 2,
+      "scheduled_at": "2026-12-06T00:49:00Z"
     },
     {
       "competition_id": "3269",
@@ -5587,6 +5595,7 @@
       "time_type": "listed fight",
       "result": "LOSS",
       "fight_number": "74",
+      "placement": 3,
       "scheduled_at": "2026-12-06T00:31:00Z"
     },
     {
@@ -5659,14 +5668,15 @@
       "name": "Marcus Anthony Stillwell",
       "team": "Twin Wolves MMA",
       "bracket": "Blue / Master 2 / Male / Open Class",
-      "time": "06:54 PM",
-      "mat": "3",
+      "time": "06:49 PM",
+      "mat": "2",
       "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912889",
       "time_type": "listed fight",
-      "result": "",
-      "fight_number": "77",
-      "scheduled_at": "2026-12-06T00:54:00Z"
+      "result": "WIN",
+      "fight_number": "84",
+      "placement": 1,
+      "scheduled_at": "2026-12-06T00:49:00Z"
     },
     {
       "competition_id": "3269",
@@ -12521,6 +12531,7 @@
       "time_type": "listed fight",
       "result": "LOSS",
       "fight_number": "73",
+      "placement": 3,
       "scheduled_at": "2026-12-06T00:29:00Z"
     },
     {
@@ -12546,14 +12557,15 @@
       "name": "Devin James Jones",
       "team": "Ralph Gracie",
       "bracket": "Purple / Master 2 / Male / Open Class",
-      "time": "06:47 PM",
+      "time": "06:45 PM",
       "mat": "3",
       "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912890",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "76",
-      "scheduled_at": "2026-12-06T00:47:00Z"
+      "placement": 2,
+      "scheduled_at": "2026-12-06T00:45:00Z"
     },
     {
       "competition_id": "3269",
@@ -12569,6 +12581,7 @@
       "time_type": "listed fight",
       "result": "LOSS",
       "fight_number": "72",
+      "placement": 3,
       "scheduled_at": "2026-12-06T00:24:00Z"
     },
     {
@@ -12594,14 +12607,15 @@
       "name": "Jonathan Deleon",
       "team": "Soul Fighters Texas",
       "bracket": "Purple / Master 2 / Male / Open Class",
-      "time": "06:47 PM",
+      "time": "06:45 PM",
       "mat": "3",
       "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912890",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "76",
-      "scheduled_at": "2026-12-06T00:47:00Z"
+      "placement": 1,
+      "scheduled_at": "2026-12-06T00:45:00Z"
     },
     {
       "competition_id": "3269",
