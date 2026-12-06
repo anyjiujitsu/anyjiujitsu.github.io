@@ -38,7 +38,7 @@
       "venue_timezone": "America/Chicago"
     }
   ],
-  "updated_at": "2026-12-06T21:25:17.143442+00:00",
+  "updated_at": "2026-12-06T21:40:03.001706+00:00",
   "athletes": [
     {
       "competition_id": "3269",
@@ -14852,14 +14852,14 @@
       "name": "Coda Sky Munson",
       "team": "10/50",
       "bracket": "Black / Adult / Male / Light (162.60lb)",
-      "time": "03:40 PM",
+      "time": "03:43 PM",
       "mat": "1",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2912954",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "4",
-      "scheduled_at": "2026-12-06T21:40:00Z"
+      "fight_number": "5",
+      "scheduled_at": "2026-12-06T21:43:00Z"
     },
     {
       "competition_id": "3270",
@@ -14868,14 +14868,30 @@
       "name": "Christian Jordan Longo",
       "team": "American Jiu-Jitsu Syndicate",
       "bracket": "Black / Adult / Male / Light (162.60lb)",
-      "time": "03:28 PM",
+      "time": "03:33 PM",
+      "mat": "1",
+      "day": "Sun",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2912954",
+      "time_type": "listed fight",
+      "result": "WIN",
+      "fight_number": "4",
+      "scheduled_at": "2026-12-06T21:33:00Z"
+    },
+    {
+      "competition_id": "3270",
+      "competition_name": "Waco International Open IBJJF Jiu-Jitsu No-Gi Championship 2026",
+      "date": "",
+      "name": "Christian Jordan Longo",
+      "team": "American Jiu-Jitsu Syndicate",
+      "bracket": "Black / Adult / Male / Light (162.60lb)",
+      "time": "04:03 PM",
       "mat": "1",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2912954",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "3",
-      "scheduled_at": "2026-12-06T21:28:00Z"
+      "fight_number": "7",
+      "scheduled_at": "2026-12-06T22:03:00Z"
     },
     {
       "competition_id": "3270",
@@ -14884,14 +14900,14 @@
       "name": "Luis David de Los Santos",
       "team": "Ares BJJ",
       "bracket": "Black / Adult / Male / Light (162.60lb)",
-      "time": "03:28 PM",
+      "time": "03:33 PM",
       "mat": "1",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2912954",
       "time_type": "listed fight",
-      "result": "",
-      "fight_number": "3",
-      "scheduled_at": "2026-12-06T21:28:00Z"
+      "result": "LOSS",
+      "fight_number": "4",
+      "scheduled_at": "2026-12-06T21:33:00Z"
     },
     {
       "competition_id": "3270",
@@ -14900,14 +14916,14 @@
       "name": "Mario Fernando Añez Calvo",
       "team": "10th Planet Jiu Jitsu",
       "bracket": "Purple / Adult / Male / Light (162.60lb)",
-      "time": "04:20 PM",
+      "time": "04:15 PM",
       "mat": "1",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2912952",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "8",
-      "scheduled_at": "2026-12-06T22:20:00Z"
+      "scheduled_at": "2026-12-06T22:15:00Z"
     },
     {
       "competition_id": "3270",
@@ -14916,14 +14932,14 @@
       "name": "Caio Yarlen Rodrigues Araújo",
       "team": "GF Team",
       "bracket": "Purple / Adult / Male / Light (162.60lb)",
-      "time": "04:43 PM",
+      "time": "04:38 PM",
       "mat": "1",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2912952",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "11",
-      "scheduled_at": "2026-12-06T22:43:00Z"
+      "scheduled_at": "2026-12-06T22:38:00Z"
     },
     {
       "competition_id": "3270",
@@ -14932,14 +14948,14 @@
       "name": "Enrique Antonio Esteves",
       "team": "Marcio Andre Jiu-Jitsu",
       "bracket": "Purple / Adult / Male / Light (162.60lb)",
-      "time": "04:20 PM",
+      "time": "04:15 PM",
       "mat": "1",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2912952",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "8",
-      "scheduled_at": "2026-12-06T22:20:00Z"
+      "scheduled_at": "2026-12-06T22:15:00Z"
     },
     {
       "competition_id": "3270",
@@ -14948,14 +14964,14 @@
       "name": "Eduardo Amador Trevino",
       "team": "80/20 Jiu-Jitsu",
       "bracket": "Blue / Adult / Male / Light (162.60lb)",
-      "time": "03:51 PM",
+      "time": "03:29 PM",
       "mat": "3",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2912951",
       "time_type": "listed fight",
-      "result": "",
-      "fight_number": "6",
-      "scheduled_at": "2026-12-06T21:51:00Z"
+      "result": "LOSS",
+      "fight_number": "3",
+      "scheduled_at": "2026-12-06T21:29:00Z"
     },
     {
       "competition_id": "3270",
@@ -14979,14 +14995,14 @@
       "name": "Leonardo Antonio Trevino",
       "team": "80/20 Jiu-Jitsu",
       "bracket": "Blue / Adult / Male / Light (162.60lb)",
-      "time": "03:59 PM",
+      "time": "03:35 PM",
       "mat": "3",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2912951",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "7",
-      "scheduled_at": "2026-12-06T21:59:00Z"
+      "fight_number": "6",
+      "scheduled_at": "2026-12-06T21:35:00Z"
     },
     {
       "competition_id": "3270",
@@ -15010,14 +15026,30 @@
       "name": "Chase Ryan Webster",
       "team": "Ares BJJ",
       "bracket": "Blue / Adult / Male / Light (162.60lb)",
-      "time": "03:20 PM",
+      "time": "03:21 PM",
+      "mat": "3",
+      "day": "Sun",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2912951",
+      "time_type": "listed fight",
+      "result": "WIN",
+      "fight_number": "2",
+      "scheduled_at": "2026-12-06T21:21:00Z"
+    },
+    {
+      "competition_id": "3270",
+      "competition_name": "Waco International Open IBJJF Jiu-Jitsu No-Gi Championship 2026",
+      "date": "",
+      "name": "Chase Ryan Webster",
+      "team": "Ares BJJ",
+      "bracket": "Blue / Adult / Male / Light (162.60lb)",
+      "time": "03:35 PM",
       "mat": "3",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2912951",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "2",
-      "scheduled_at": "2026-12-06T21:20:00Z"
+      "fight_number": "6",
+      "scheduled_at": "2026-12-06T21:35:00Z"
     },
     {
       "competition_id": "3270",
@@ -15026,14 +15058,30 @@
       "name": "Hunter Lykke Males",
       "team": "Corvo Martial Arts",
       "bracket": "Blue / Adult / Male / Light (162.60lb)",
-      "time": "03:51 PM",
+      "time": "03:29 PM",
+      "mat": "3",
+      "day": "Sun",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2912951",
+      "time_type": "listed fight",
+      "result": "WIN",
+      "fight_number": "3",
+      "scheduled_at": "2026-12-06T21:29:00Z"
+    },
+    {
+      "competition_id": "3270",
+      "competition_name": "Waco International Open IBJJF Jiu-Jitsu No-Gi Championship 2026",
+      "date": "",
+      "name": "Hunter Lykke Males",
+      "team": "Corvo Martial Arts",
+      "bracket": "Blue / Adult / Male / Light (162.60lb)",
+      "time": "04:06 PM",
       "mat": "3",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2912951",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "6",
-      "scheduled_at": "2026-12-06T21:51:00Z"
+      "fight_number": "10",
+      "scheduled_at": "2026-12-06T22:06:00Z"
     },
     {
       "competition_id": "3270",
@@ -15057,14 +15105,14 @@
       "name": "Adrian Ray Hernandez",
       "team": "Twin Wolves MMA",
       "bracket": "Blue / Adult / Male / Light (162.60lb)",
-      "time": "03:20 PM",
+      "time": "03:21 PM",
       "mat": "3",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2912951",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "2",
-      "scheduled_at": "2026-12-06T21:20:00Z"
+      "scheduled_at": "2026-12-06T21:21:00Z"
     },
     {
       "competition_id": "3270",
@@ -15073,14 +15121,30 @@
       "name": "Giancarlo Diaz",
       "team": "80/20 Jiu-Jitsu",
       "bracket": "Blue / Adult / Male / Medium Heavy (188.60lb)",
-      "time": "03:20 PM",
+      "time": "03:21 PM",
+      "mat": "1",
+      "day": "Sun",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2912959",
+      "time_type": "listed fight",
+      "result": "WIN",
+      "fight_number": "2",
+      "scheduled_at": "2026-12-06T21:21:00Z"
+    },
+    {
+      "competition_id": "3270",
+      "competition_name": "Waco International Open IBJJF Jiu-Jitsu No-Gi Championship 2026",
+      "date": "",
+      "name": "Giancarlo Diaz",
+      "team": "80/20 Jiu-Jitsu",
+      "bracket": "Blue / Adult / Male / Medium Heavy (188.60lb)",
+      "time": "03:35 PM",
       "mat": "1",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2912959",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "2",
-      "scheduled_at": "2026-12-06T21:20:00Z"
+      "fight_number": "3",
+      "scheduled_at": "2026-12-06T21:35:00Z"
     },
     {
       "competition_id": "3270",
@@ -15089,14 +15153,14 @@
       "name": "Miguel Angel Perez",
       "team": "Ralph Gracie",
       "bracket": "Blue / Adult / Male / Medium Heavy (188.60lb)",
-      "time": "03:20 PM",
+      "time": "03:21 PM",
       "mat": "1",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2912959",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "2",
-      "scheduled_at": "2026-12-06T21:20:00Z"
+      "scheduled_at": "2026-12-06T21:21:00Z"
     },
     {
       "competition_id": "3270",
@@ -15121,14 +15185,14 @@
       "name": "Jack Salutillo Dillon",
       "team": "Stoic Brazilian Jiu-Jitsu",
       "bracket": "Blue / Adult / Male / Medium Heavy (188.60lb)",
-      "time": "04:00 PM",
+      "time": "03:35 PM",
       "mat": "1",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2912959",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "6",
-      "scheduled_at": "2026-12-06T22:00:00Z"
+      "fight_number": "3",
+      "scheduled_at": "2026-12-06T21:35:00Z"
     },
     {
       "competition_id": "3270",
@@ -15153,14 +15217,14 @@
       "name": "Donavan Antonio Barraza",
       "team": "Alamo Heights Combat Club",
       "bracket": "Purple / Adult / Male / Middle (175.60lb)",
-      "time": "04:05 PM",
+      "time": "03:51 PM",
       "mat": "4",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2912956",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "7",
-      "scheduled_at": "2026-12-06T22:05:00Z"
+      "scheduled_at": "2026-12-06T21:51:00Z"
     },
     {
       "competition_id": "3270",
@@ -15169,14 +15233,14 @@
       "name": "Tanner Raye Marsh",
       "team": "Alliance",
       "bracket": "Purple / Adult / Male / Middle (175.60lb)",
-      "time": "04:05 PM",
+      "time": "03:51 PM",
       "mat": "4",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2912956",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "7",
-      "scheduled_at": "2026-12-06T22:05:00Z"
+      "scheduled_at": "2026-12-06T21:51:00Z"
     },
     {
       "competition_id": "3270",
@@ -15185,14 +15249,14 @@
       "name": "Steven Enrique Ezequiel Martinez",
       "team": "Ed Ramos Jiu-Jitsu",
       "bracket": "Purple / Adult / Male / Middle (175.60lb)",
-      "time": "04:30 PM",
+      "time": "04:16 PM",
       "mat": "4",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2912956",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "10",
-      "scheduled_at": "2026-12-06T22:30:00Z"
+      "scheduled_at": "2026-12-06T22:16:00Z"
     },
     {
       "competition_id": "3270",
@@ -15201,14 +15265,14 @@
       "name": "James David Gill",
       "team": "Parlor",
       "bracket": "Purple / Adult / Male / Middle (175.60lb)",
-      "time": "04:30 PM",
+      "time": "04:16 PM",
       "mat": "4",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2912956",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "10",
-      "scheduled_at": "2026-12-06T22:30:00Z"
+      "scheduled_at": "2026-12-06T22:16:00Z"
     },
     {
       "competition_id": "3270",
@@ -15217,14 +15281,14 @@
       "name": "Brandon Baeza Pacheco",
       "team": "Alliance",
       "bracket": "Purple / Adult / Male / Feather (149.00lb)",
-      "time": "04:31 PM",
+      "time": "04:14 PM",
       "mat": "3",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2912948",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "11",
-      "scheduled_at": "2026-12-06T22:31:00Z"
+      "scheduled_at": "2026-12-06T22:14:00Z"
     },
     {
       "competition_id": "3270",
@@ -15233,14 +15297,14 @@
       "name": "Arthur Trindade de Almeida",
       "team": "Double Five",
       "bracket": "Purple / Adult / Male / Feather (149.00lb)",
-      "time": "04:07 PM",
+      "time": "03:50 PM",
       "mat": "3",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2912948",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "8",
-      "scheduled_at": "2026-12-06T22:07:00Z"
+      "scheduled_at": "2026-12-06T21:50:00Z"
     },
     {
       "competition_id": "3270",
@@ -15249,14 +15313,14 @@
       "name": "Miguel Cavalcante Galdino",
       "team": "Twin Wolves MMA",
       "bracket": "Purple / Adult / Male / Feather (149.00lb)",
-      "time": "04:07 PM",
+      "time": "03:50 PM",
       "mat": "3",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2912948",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "8",
-      "scheduled_at": "2026-12-06T22:07:00Z"
+      "scheduled_at": "2026-12-06T21:50:00Z"
     },
     {
       "competition_id": "3270",
@@ -15361,14 +15425,14 @@
       "name": "Charles Ray Blakely",
       "team": "Brazilian Top Team",
       "bracket": "Purple / Master 3 / Male / Heavy (202.00lb)",
-      "time": "04:52 PM",
+      "time": "04:47 PM",
       "mat": "1",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2913168",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "12",
-      "scheduled_at": "2026-12-06T22:52:00Z"
+      "scheduled_at": "2026-12-06T22:47:00Z"
     },
     {
       "competition_id": "3270",
@@ -15377,14 +15441,14 @@
       "name": "Caleb David Inman",
       "team": "LEAD BJJ",
       "bracket": "Purple / Master 3 / Male / Heavy (202.00lb)",
-      "time": "04:52 PM",
+      "time": "04:47 PM",
       "mat": "1",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2913168",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "12",
-      "scheduled_at": "2026-12-06T22:52:00Z"
+      "scheduled_at": "2026-12-06T22:47:00Z"
     },
     {
       "competition_id": "3270",
@@ -15393,14 +15457,14 @@
       "name": "Jennifer Carbajal",
       "team": "Cassão Team",
       "bracket": "Blue / Master 1 / Female / Middle (147.00lb)",
-      "time": "03:58 PM",
+      "time": "03:21 PM",
       "mat": "4",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2913059",
       "time_type": "listed fight",
-      "result": "",
-      "fight_number": "6",
-      "scheduled_at": "2026-12-06T21:58:00Z"
+      "result": "WIN",
+      "fight_number": "4",
+      "scheduled_at": "2026-12-06T21:21:00Z"
     },
     {
       "competition_id": "3270",
@@ -15409,14 +15473,14 @@
       "name": "Leah Marie Bucholz",
       "team": "Rodrigo Pinheiro",
       "bracket": "Blue / Master 1 / Female / Middle (147.00lb)",
-      "time": "03:58 PM",
+      "time": "03:21 PM",
       "mat": "4",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2913059",
       "time_type": "listed fight",
-      "result": "",
-      "fight_number": "6",
-      "scheduled_at": "2026-12-06T21:58:00Z"
+      "result": "LOSS",
+      "fight_number": "4",
+      "scheduled_at": "2026-12-06T21:21:00Z"
     },
     {
       "competition_id": "3270",
@@ -15430,8 +15494,9 @@
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2913034",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "1",
+      "placement": 1,
       "scheduled_at": "2026-12-06T21:16:00Z"
     },
     {
@@ -15446,8 +15511,9 @@
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2913034",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "1",
+      "placement": 2,
       "scheduled_at": "2026-12-06T21:16:00Z"
     },
     {
@@ -15489,14 +15555,14 @@
       "name": "Anastasios Demertzis",
       "team": "CheckMat",
       "bracket": "Blue / Adult / Male / Heavy (202.00lb)",
-      "time": "03:50 PM",
+      "time": "03:35 PM",
       "mat": "4",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2912963",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "5",
-      "scheduled_at": "2026-12-06T21:50:00Z"
+      "scheduled_at": "2026-12-06T21:35:00Z"
     },
     {
       "competition_id": "3270",
@@ -15505,14 +15571,14 @@
       "name": "Drew David Linscott",
       "team": "Corvo Martial Arts",
       "bracket": "Blue / Adult / Male / Heavy (202.00lb)",
-      "time": "04:22 PM",
+      "time": "04:08 PM",
       "mat": "4",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2912963",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "9",
-      "scheduled_at": "2026-12-06T22:22:00Z"
+      "scheduled_at": "2026-12-06T22:08:00Z"
     },
     {
       "competition_id": "3270",
@@ -15521,14 +15587,14 @@
       "name": "Cameron Gray McAlister",
       "team": "LEAD BJJ",
       "bracket": "Blue / Adult / Male / Heavy (202.00lb)",
-      "time": "03:50 PM",
+      "time": "03:35 PM",
       "mat": "4",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2912963",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "5",
-      "scheduled_at": "2026-12-06T21:50:00Z"
+      "scheduled_at": "2026-12-06T21:35:00Z"
     },
     {
       "competition_id": "3270",
@@ -15585,14 +15651,14 @@
       "name": "Maria Andreina Sanchez Villalona",
       "team": "CMJJ Headquarters",
       "bracket": "Blue / Master 1 / Female / Light (136.00lb)",
-      "time": "04:40 PM",
+      "time": "04:23 PM",
       "mat": "3",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2913055",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "12",
-      "scheduled_at": "2026-12-06T22:40:00Z"
+      "scheduled_at": "2026-12-06T22:23:00Z"
     },
     {
       "competition_id": "3270",
@@ -15601,14 +15667,14 @@
       "name": "Dana Marie Bonner",
       "team": "San Antonio Jiu-Jitsu Syndicate",
       "bracket": "Blue / Master 1 / Female / Light (136.00lb)",
-      "time": "04:40 PM",
+      "time": "04:23 PM",
       "mat": "3",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2913055",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "12",
-      "scheduled_at": "2026-12-06T22:40:00Z"
+      "scheduled_at": "2026-12-06T22:23:00Z"
     },
     {
       "competition_id": "3270",
@@ -15617,14 +15683,14 @@
       "name": "Andrew Pechacek",
       "team": "Double Five",
       "bracket": "Blue / Juvenile / Male / Medium Heavy (169.00lb)",
-      "time": "04:16 PM",
+      "time": "03:59 PM",
       "mat": "3",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2913425",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "9",
-      "scheduled_at": "2026-12-06T22:16:00Z"
+      "scheduled_at": "2026-12-06T21:59:00Z"
     },
     {
       "competition_id": "3270",
@@ -15633,14 +15699,14 @@
       "name": "Felipe Ramon Padilla",
       "team": "LEAD BJJ",
       "bracket": "Blue / Juvenile / Male / Medium Heavy (169.00lb)",
-      "time": "04:16 PM",
+      "time": "03:59 PM",
       "mat": "3",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2913425",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "9",
-      "scheduled_at": "2026-12-06T22:16:00Z"
+      "scheduled_at": "2026-12-06T21:59:00Z"
     },
     {
       "competition_id": "3270",
@@ -15681,14 +15747,14 @@
       "name": "Elizabeth Grace Williams",
       "team": "Double Five",
       "bracket": "Purple / Master 1 / Female / Light (136.00lb)",
-      "time": "05:04 PM",
+      "time": "04:50 PM",
       "mat": "4",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2913056",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "14",
-      "scheduled_at": "2026-12-06T23:04:00Z"
+      "scheduled_at": "2026-12-06T22:50:00Z"
     },
     {
       "competition_id": "3270",
@@ -15697,14 +15763,14 @@
       "name": "Nazley Mohammadi Fuller",
       "team": "Puro ATX Brazilian Jiu-Jitsu",
       "bracket": "Purple / Master 1 / Female / Light (136.00lb)",
-      "time": "05:04 PM",
+      "time": "04:50 PM",
       "mat": "4",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2913056",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "14",
-      "scheduled_at": "2026-12-06T23:04:00Z"
+      "scheduled_at": "2026-12-06T22:50:00Z"
     },
     {
       "competition_id": "3270",
@@ -15843,14 +15909,15 @@
       "name": "Eduardo Cordeiro Guimarães",
       "team": "Double Five",
       "bracket": "Black / Master 3 / Male / Light (162.60lb)",
-      "time": "03:35 PM",
+      "time": "03:28 PM",
       "mat": "4",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2913158",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "3",
-      "scheduled_at": "2026-12-06T21:35:00Z"
+      "placement": 1,
+      "scheduled_at": "2026-12-06T21:28:00Z"
     },
     {
       "competition_id": "3270",
@@ -15859,14 +15926,15 @@
       "name": "James Mitchell Bruner",
       "team": "Twin Wolves MMA",
       "bracket": "Black / Master 3 / Male / Light (162.60lb)",
-      "time": "03:35 PM",
+      "time": "03:28 PM",
       "mat": "4",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2913158",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "3",
-      "scheduled_at": "2026-12-06T21:35:00Z"
+      "placement": 2,
+      "scheduled_at": "2026-12-06T21:28:00Z"
     },
     {
       "competition_id": "3270",
@@ -15891,14 +15959,14 @@
       "name": "Gage Russell Lewis",
       "team": "Duncan Kairos Martial Arts",
       "bracket": "Blue / Adult / Male / Light Feather (136.00lb)",
-      "time": "03:42 PM",
+      "time": "03:43 PM",
       "mat": "4",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2912943",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "4",
-      "scheduled_at": "2026-12-06T21:42:00Z"
+      "fight_number": "6",
+      "scheduled_at": "2026-12-06T21:43:00Z"
     },
     {
       "competition_id": "3270",
@@ -15907,14 +15975,14 @@
       "name": "Randy Steven Jeminez Jr",
       "team": "LEAD BJJ",
       "bracket": "Blue / Adult / Male / Light Feather (136.00lb)",
-      "time": "04:14 PM",
+      "time": "04:00 PM",
       "mat": "4",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2912943",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "8",
-      "scheduled_at": "2026-12-06T22:14:00Z"
+      "scheduled_at": "2026-12-06T22:00:00Z"
     },
     {
       "competition_id": "3270",
@@ -15923,14 +15991,14 @@
       "name": "Jose Ivan Albertorio Rivas",
       "team": "Mohler Jiu-Jitsu",
       "bracket": "Blue / Adult / Male / Light Feather (136.00lb)",
-      "time": "03:42 PM",
+      "time": "03:43 PM",
       "mat": "4",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2912943",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "4",
-      "scheduled_at": "2026-12-06T21:42:00Z"
+      "fight_number": "6",
+      "scheduled_at": "2026-12-06T21:43:00Z"
     },
     {
       "competition_id": "3270",
@@ -15944,8 +16012,8 @@
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2913030",
       "time_type": "listed fight",
-      "result": "",
-      "fight_number": "3",
+      "result": "LOSS",
+      "fight_number": "4",
       "scheduled_at": "2026-12-06T21:28:00Z"
     },
     {
@@ -15960,8 +16028,8 @@
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2913030",
       "time_type": "listed fight",
-      "result": "",
-      "fight_number": "3",
+      "result": "LOSS",
+      "fight_number": "4",
       "scheduled_at": "2026-12-06T21:28:00Z"
     },
     {
@@ -15971,14 +16039,14 @@
       "name": "Charles Leon Monk",
       "team": "GF Team",
       "bracket": "Blue / Master 2 / Male / Middle (175.60lb)",
-      "time": "04:36 PM",
+      "time": "04:31 PM",
       "mat": "1",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2913091",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "10",
-      "scheduled_at": "2026-12-06T22:36:00Z"
+      "scheduled_at": "2026-12-06T22:31:00Z"
     },
     {
       "competition_id": "3270",
@@ -15987,14 +16055,14 @@
       "name": "Edward Thomas Dauernheim",
       "team": "Renzo Gracie Lakeway",
       "bracket": "Blue / Master 2 / Male / Middle (175.60lb)",
-      "time": "04:36 PM",
+      "time": "04:31 PM",
       "mat": "1",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2913091",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "10",
-      "scheduled_at": "2026-12-06T22:36:00Z"
+      "scheduled_at": "2026-12-06T22:31:00Z"
     },
     {
       "competition_id": "3270",
@@ -16003,14 +16071,14 @@
       "name": "Paul Michael Moore",
       "team": "GF Team",
       "bracket": "Blue / Master 3 / Male / Heavy (202.00lb)",
-      "time": "04:47 PM",
+      "time": "04:30 PM",
       "mat": "3",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2913167",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "13",
-      "scheduled_at": "2026-12-06T22:47:00Z"
+      "scheduled_at": "2026-12-06T22:30:00Z"
     },
     {
       "competition_id": "3270",
@@ -16019,14 +16087,14 @@
       "name": "Dustin Pride Joseph Simms",
       "team": "HI Grade Jiu-Jitsu",
       "bracket": "Blue / Master 3 / Male / Heavy (202.00lb)",
-      "time": "04:47 PM",
+      "time": "04:30 PM",
       "mat": "3",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2913167",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "13",
-      "scheduled_at": "2026-12-06T22:47:00Z"
+      "scheduled_at": "2026-12-06T22:30:00Z"
     },
     {
       "competition_id": "3270",
@@ -16211,14 +16279,14 @@
       "name": "James Andrzej Wiseheart Sarnecki",
       "team": "Kingsway Jiu-Jitsu",
       "bracket": "Blue / Adult / Male / Super Heavy (215.00lb)",
-      "time": "03:43 PM",
+      "time": "03:29 PM",
       "mat": "3",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2912967",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "5",
-      "scheduled_at": "2026-12-06T21:43:00Z"
+      "scheduled_at": "2026-12-06T21:29:00Z"
     },
     {
       "competition_id": "3270",
@@ -16227,14 +16295,14 @@
       "name": "Jonathan Francisco Bautista",
       "team": "Soul Fighters Leander",
       "bracket": "Blue / Adult / Male / Super Heavy (215.00lb)",
-      "time": "03:43 PM",
+      "time": "03:29 PM",
       "mat": "3",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2912967",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "5",
-      "scheduled_at": "2026-12-06T21:43:00Z"
+      "scheduled_at": "2026-12-06T21:29:00Z"
     },
     {
       "competition_id": "3270",
@@ -16275,14 +16343,14 @@
       "name": "Maya Citlali Padilla",
       "team": "LEAD BJJ",
       "bracket": "Blue / Juvenile / Female / Medium Heavy (138.00lb)",
-      "time": "04:29 PM",
+      "time": "04:24 PM",
       "mat": "1",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2913443",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "9",
-      "scheduled_at": "2026-12-06T22:29:00Z"
+      "scheduled_at": "2026-12-06T22:24:00Z"
     },
     {
       "competition_id": "3270",
@@ -16291,14 +16359,14 @@
       "name": "Zoe Michelle Lewis",
       "team": "Rodrigo Pinheiro",
       "bracket": "Blue / Juvenile / Female / Medium Heavy (138.00lb)",
-      "time": "04:29 PM",
+      "time": "04:24 PM",
       "mat": "1",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2913443",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "9",
-      "scheduled_at": "2026-12-06T22:29:00Z"
+      "scheduled_at": "2026-12-06T22:24:00Z"
     },
     {
       "competition_id": "3270",
@@ -16307,14 +16375,14 @@
       "name": "Abigail Geneva de Los Santos",
       "team": "LEAD BJJ",
       "bracket": "Blue / Adult / Female / Middle (147.00lb)",
-      "time": "03:52 PM",
+      "time": "03:55 PM",
       "mat": "1",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2912991",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "5",
-      "scheduled_at": "2026-12-06T21:52:00Z"
+      "fight_number": "6",
+      "scheduled_at": "2026-12-06T21:55:00Z"
     },
     {
       "competition_id": "3270",
@@ -16323,14 +16391,14 @@
       "name": "Mya Tandron",
       "team": "Pedigo Submission Fighting",
       "bracket": "Blue / Adult / Female / Middle (147.00lb)",
-      "time": "03:52 PM",
+      "time": "03:55 PM",
       "mat": "1",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2912991",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "5",
-      "scheduled_at": "2026-12-06T21:52:00Z"
+      "fight_number": "6",
+      "scheduled_at": "2026-12-06T21:55:00Z"
     },
     {
       "competition_id": "3270",
@@ -16579,14 +16647,14 @@
       "name": "Edgar Ehiwario Onyeagu",
       "team": "San Antonio Jiu-Jitsu Syndicate",
       "bracket": "Black / Master 3 / Male / Middle (175.60lb)",
-      "time": "03:36 PM",
+      "time": "03:43 PM",
       "mat": "3",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2913162",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "4",
-      "scheduled_at": "2026-12-06T21:36:00Z"
+      "fight_number": "7",
+      "scheduled_at": "2026-12-06T21:43:00Z"
     },
     {
       "competition_id": "3270",
@@ -16595,14 +16663,14 @@
       "name": "Adam Thomas Harper",
       "team": "SBG International (SBGI)",
       "bracket": "Black / Master 3 / Male / Middle (175.60lb)",
-      "time": "03:36 PM",
+      "time": "03:43 PM",
       "mat": "3",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2913162",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "4",
-      "scheduled_at": "2026-12-06T21:36:00Z"
+      "fight_number": "7",
+      "scheduled_at": "2026-12-06T21:43:00Z"
     },
     {
       "competition_id": "3270",
@@ -16611,14 +16679,15 @@
       "name": "Christopher Allen Easter",
       "team": "San Antonio Jiu-Jitsu Syndicate",
       "bracket": "Black / Master 5 / Male / Medium Heavy (188.60lb)",
-      "time": "03:28 PM",
+      "time": "03:23 PM",
       "mat": "4",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2913302",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "2",
-      "scheduled_at": "2026-12-06T21:28:00Z"
+      "placement": 1,
+      "scheduled_at": "2026-12-06T21:23:00Z"
     },
     {
       "competition_id": "3270",
@@ -16627,14 +16696,15 @@
       "name": "Timothy Wayne Pearson",
       "team": "Team Jucão",
       "bracket": "Black / Master 5 / Male / Medium Heavy (188.60lb)",
-      "time": "03:28 PM",
+      "time": "03:23 PM",
       "mat": "4",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2913302",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "2",
-      "scheduled_at": "2026-12-06T21:28:00Z"
+      "placement": 2,
+      "scheduled_at": "2026-12-06T21:23:00Z"
     },
     {
       "competition_id": "3270",
