@@ -38,7 +38,7 @@
       "venue_timezone": "America/Chicago"
     }
   ],
-  "updated_at": "2026-12-06T20:40:22.223749+00:00",
+  "updated_at": "2026-12-06T20:55:06.104930+00:00",
   "athletes": [
     {
       "competition_id": "3269",
@@ -4306,14 +4306,14 @@
       "name": "Jason Wayne Wornick",
       "team": "Brazilian Top Team",
       "bracket": "White / Master 5 / Male / Medium Heavy (195.00lb)",
-      "time": "02:44 PM",
+      "time": "02:47 PM",
       "mat": "3",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912620",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "20",
-      "scheduled_at": "2026-12-06T20:44:00Z"
+      "scheduled_at": "2026-12-06T20:47:00Z"
     },
     {
       "competition_id": "3269",
@@ -4322,14 +4322,14 @@
       "name": "Damian Ross Britt",
       "team": "Fighteria Academy",
       "bracket": "White / Master 5 / Male / Medium Heavy (195.00lb)",
-      "time": "02:44 PM",
+      "time": "02:47 PM",
       "mat": "3",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912620",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "20",
-      "scheduled_at": "2026-12-06T20:44:00Z"
+      "scheduled_at": "2026-12-06T20:47:00Z"
     },
     {
       "competition_id": "3269",
@@ -9917,14 +9917,14 @@
       "name": "Summer Tess Britt",
       "team": "Fighteria Academy",
       "bracket": "White / Master 3 / Female / Light (141.60lb)",
-      "time": "02:37 PM",
+      "time": "02:40 PM",
       "mat": "3",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912485",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "19",
-      "scheduled_at": "2026-12-06T20:37:00Z"
+      "scheduled_at": "2026-12-06T20:40:00Z"
     },
     {
       "competition_id": "3269",
@@ -9933,14 +9933,14 @@
       "name": "Chihiro De Los Santos",
       "team": "LEAD BJJ",
       "bracket": "White / Master 3 / Female / Light (141.60lb)",
-      "time": "02:37 PM",
+      "time": "02:40 PM",
       "mat": "3",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912485",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "19",
-      "scheduled_at": "2026-12-06T20:37:00Z"
+      "scheduled_at": "2026-12-06T20:40:00Z"
     },
     {
       "competition_id": "3269",
@@ -10104,8 +10104,9 @@
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912335",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "19",
+      "placement": 1,
       "scheduled_at": "2026-12-06T20:33:00Z"
     },
     {
@@ -10136,8 +10137,9 @@
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912335",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "19",
+      "placement": 2,
       "scheduled_at": "2026-12-06T20:33:00Z"
     },
     {
@@ -10154,6 +10156,7 @@
       "time_type": "listed fight",
       "result": "LOSS",
       "fight_number": "11",
+      "placement": 3,
       "scheduled_at": "2026-12-06T19:45:00Z"
     },
     {
@@ -10170,6 +10173,7 @@
       "time_type": "listed fight",
       "result": "LOSS",
       "fight_number": "14",
+      "placement": 3,
       "scheduled_at": "2026-12-06T20:02:00Z"
     },
     {
@@ -10327,14 +10331,15 @@
       "name": "Carlos Eduardo Ardon",
       "team": "GF Team",
       "bracket": "White / Master 3 / Male / Medium Heavy (195.00lb)",
-      "time": "02:30 PM",
+      "time": "02:31 PM",
       "mat": "3",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912450",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "18",
-      "scheduled_at": "2026-12-06T20:30:00Z"
+      "placement": 1,
+      "scheduled_at": "2026-12-06T20:31:00Z"
     },
     {
       "competition_id": "3269",
@@ -10375,14 +10380,15 @@
       "name": "Ruben Paul Beam",
       "team": "Seeds 13 Academy",
       "bracket": "White / Master 3 / Male / Medium Heavy (195.00lb)",
-      "time": "02:30 PM",
+      "time": "02:31 PM",
       "mat": "3",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912450",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "18",
-      "scheduled_at": "2026-12-06T20:30:00Z"
+      "placement": 2,
+      "scheduled_at": "2026-12-06T20:31:00Z"
     },
     {
       "competition_id": "3269",
@@ -10407,14 +10413,14 @@
       "name": "Joe Albert Martinez Jr",
       "team": "GF Team",
       "bracket": "White / Master 5 / Male / Super Heavy (222.00lb)",
-      "time": "02:49 PM",
+      "time": "02:42 PM",
       "mat": "4",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912630",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "20",
-      "scheduled_at": "2026-12-06T20:49:00Z"
+      "fight_number": "18",
+      "scheduled_at": "2026-12-06T20:42:00Z"
     },
     {
       "competition_id": "3269",
@@ -10423,14 +10429,14 @@
       "name": "Donald Wayne Callaway Jr",
       "team": "Seeds 13 Academy",
       "bracket": "White / Master 5 / Male / Super Heavy (222.00lb)",
-      "time": "02:49 PM",
+      "time": "02:42 PM",
       "mat": "4",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912630",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "20",
-      "scheduled_at": "2026-12-06T20:49:00Z"
+      "fight_number": "18",
+      "scheduled_at": "2026-12-06T20:42:00Z"
     },
     {
       "competition_id": "3269",
@@ -12256,14 +12262,15 @@
       "name": "Darren Paul Grimm Jr.",
       "team": "Gracie Humaita Huntsville",
       "bracket": "White / Master 3 / Male / Heavy (208.00lb)",
-      "time": "02:44 PM",
+      "time": "02:39 PM",
       "mat": "1",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912455",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "20",
-      "scheduled_at": "2026-12-06T20:44:00Z"
+      "placement": 1,
+      "scheduled_at": "2026-12-06T20:39:00Z"
     },
     {
       "competition_id": "3269",
@@ -12320,14 +12327,15 @@
       "name": "Jeremy Charles Willis",
       "team": "Soul Fighters Leander",
       "bracket": "White / Master 3 / Male / Heavy (208.00lb)",
-      "time": "02:44 PM",
+      "time": "02:39 PM",
       "mat": "1",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912455",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "20",
-      "scheduled_at": "2026-12-06T20:44:00Z"
+      "placement": 2,
+      "scheduled_at": "2026-12-06T20:39:00Z"
     },
     {
       "competition_id": "3269",
@@ -12357,8 +12365,9 @@
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912295",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "17",
+      "placement": 2,
       "scheduled_at": "2026-12-06T20:25:00Z"
     },
     {
@@ -12389,8 +12398,9 @@
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912295",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "17",
+      "placement": 1,
       "scheduled_at": "2026-12-06T20:25:00Z"
     },
     {
@@ -12646,14 +12656,14 @@
       "name": "Mario Alberto Garcia",
       "team": "Puro ATX Brazilian Jiu-Jitsu",
       "bracket": "White / Master 3 / Male / Middle (181.60lb)",
-      "time": "02:44 PM",
+      "time": "02:41 PM",
       "mat": "2",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912445",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "19",
-      "scheduled_at": "2026-12-06T20:44:00Z"
+      "scheduled_at": "2026-12-06T20:41:00Z"
     },
     {
       "competition_id": "3269",
@@ -12678,14 +12688,14 @@
       "name": "Mohamed Riyaz Hameed",
       "team": "Soul Fighters Leander",
       "bracket": "White / Master 3 / Male / Middle (181.60lb)",
-      "time": "02:44 PM",
+      "time": "02:41 PM",
       "mat": "2",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912445",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "19",
-      "scheduled_at": "2026-12-06T20:44:00Z"
+      "scheduled_at": "2026-12-06T20:41:00Z"
     },
     {
       "competition_id": "3269",
@@ -12710,14 +12720,14 @@
       "name": "Michael John Moyer",
       "team": "LEAD BJJ",
       "bracket": "White / Master 3 / Male / Ultra Heavy",
-      "time": "02:39 PM",
+      "time": "02:57 PM",
       "mat": "4",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912465",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "19",
-      "scheduled_at": "2026-12-06T20:39:00Z"
+      "fight_number": "20",
+      "scheduled_at": "2026-12-06T20:57:00Z"
     },
     {
       "competition_id": "3269",
@@ -12742,14 +12752,14 @@
       "name": "Jordan David Alcon",
       "team": "Next Level BJJ",
       "bracket": "White / Master 3 / Male / Ultra Heavy",
-      "time": "02:32 PM",
+      "time": "02:50 PM",
       "mat": "4",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912465",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "18",
-      "scheduled_at": "2026-12-06T20:32:00Z"
+      "fight_number": "19",
+      "scheduled_at": "2026-12-06T20:50:00Z"
     },
     {
       "competition_id": "3269",
@@ -12758,14 +12768,14 @@
       "name": "Bashir Joseph Abboud",
       "team": "Rilion Gracie Texas",
       "bracket": "White / Master 3 / Male / Ultra Heavy",
-      "time": "02:32 PM",
+      "time": "02:50 PM",
       "mat": "4",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912465",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "18",
-      "scheduled_at": "2026-12-06T20:32:00Z"
+      "fight_number": "19",
+      "scheduled_at": "2026-12-06T20:50:00Z"
     },
     {
       "competition_id": "3269",
@@ -12774,14 +12784,14 @@
       "name": "Bryan Alan Hejl",
       "team": "LEAD BJJ",
       "bracket": "White / Master 4 / Male / Middle (181.60lb)",
-      "time": "02:51 PM",
+      "time": "02:52 PM",
       "mat": "2",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912530",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "20",
-      "scheduled_at": "2026-12-06T20:51:00Z"
+      "scheduled_at": "2026-12-06T20:52:00Z"
     },
     {
       "competition_id": "3269",
@@ -12790,14 +12800,14 @@
       "name": "John Andrew Sims",
       "team": "Twin Wolves MMA",
       "bracket": "White / Master 4 / Male / Middle (181.60lb)",
-      "time": "02:51 PM",
+      "time": "02:52 PM",
       "mat": "2",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912530",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "20",
-      "scheduled_at": "2026-12-06T20:51:00Z"
+      "scheduled_at": "2026-12-06T20:52:00Z"
     },
     {
       "competition_id": "3269",
@@ -13218,14 +13228,15 @@
       "name": "Jonathan Neal Laney",
       "team": "Next Level BJJ",
       "bracket": "White / Master 2 / Male / Ultra Heavy",
-      "time": "02:37 PM",
+      "time": "02:39 PM",
       "mat": "2",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912380",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "18",
-      "scheduled_at": "2026-12-06T20:37:00Z"
+      "placement": 2,
+      "scheduled_at": "2026-12-06T20:39:00Z"
     },
     {
       "competition_id": "3269",
@@ -13234,14 +13245,15 @@
       "name": "Joseph Michael Jones",
       "team": "Twin Wolves MMA",
       "bracket": "White / Master 2 / Male / Ultra Heavy",
-      "time": "02:37 PM",
+      "time": "02:39 PM",
       "mat": "2",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912380",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "18",
-      "scheduled_at": "2026-12-06T20:37:00Z"
+      "placement": 1,
+      "scheduled_at": "2026-12-06T20:39:00Z"
     },
     {
       "competition_id": "3269",
@@ -13255,8 +13267,9 @@
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912435",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "17",
+      "placement": 2,
       "scheduled_at": "2026-12-06T20:30:00Z"
     },
     {
@@ -13271,8 +13284,9 @@
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3269/categories/2912435",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "17",
+      "placement": 1,
       "scheduled_at": "2026-12-06T20:30:00Z"
     },
     {
