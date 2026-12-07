@@ -38,7 +38,7 @@
       "venue_timezone": "America/Chicago"
     }
   ],
-  "updated_at": "2026-12-07T00:10:35.859084+00:00",
+  "updated_at": "2026-12-07T00:25:09.573393+00:00",
   "athletes": [
     {
       "competition_id": "3269",
@@ -14972,6 +14972,7 @@
       "time_type": "listed fight",
       "result": "LOSS",
       "fight_number": "24",
+      "placement": 3,
       "scheduled_at": "2026-12-06T23:50:00Z"
     },
     {
@@ -14997,14 +14998,15 @@
       "name": "João Pedro Theophilo M. Freitas",
       "team": "Brazilian Top Team",
       "bracket": "Purple / Adult / Male / Open Class",
-      "time": "05:55 PM",
+      "time": "06:05 PM",
       "mat": "1",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2913534",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "21",
-      "scheduled_at": "2026-12-06T23:55:00Z"
+      "placement": 1,
+      "scheduled_at": "2026-12-07T00:05:00Z"
     },
     {
       "competition_id": "3270",
@@ -15051,6 +15053,7 @@
       "time_type": "listed fight",
       "result": "LOSS",
       "fight_number": "20",
+      "placement": 3,
       "scheduled_at": "2026-12-06T23:46:00Z"
     },
     {
@@ -15076,14 +15079,15 @@
       "name": "Jacob R. MacMillan",
       "team": "Jay Jack - The Academy",
       "bracket": "Purple / Adult / Male / Open Class",
-      "time": "05:55 PM",
+      "time": "06:05 PM",
       "mat": "1",
       "day": "Sun",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3270/categories/2913534",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "21",
-      "scheduled_at": "2026-12-06T23:55:00Z"
+      "placement": 2,
+      "scheduled_at": "2026-12-07T00:05:00Z"
     },
     {
       "competition_id": "3270",
