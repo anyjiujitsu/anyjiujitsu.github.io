@@ -8,10 +8,10 @@
       "url": "https://ibjjf.com/events/3033/athletes-list-by-academy-teams",
       "date": "",
       "venue_timezone": "America/Los_Angeles",
-      "event_start_date": "2026-12-10",
-      "event_end_date": "2026-12-12",
       "venue": "Las Vegas Convention Center",
-      "venue_city": "Las Vegas"
+      "venue_city": "Las Vegas",
+      "event_start_date": "2026-12-10",
+      "event_end_date": "2026-12-12"
     },
     {
       "id": "3382",
@@ -20,10 +20,10 @@
       "url": "https://ibjjf.com/events/3382/athletes-list-by-academy-teams",
       "date": "",
       "venue_timezone": "America/Los_Angeles",
-      "event_start_date": "2026-12-12",
-      "event_end_date": "2026-12-12",
       "venue": "Las Vegas Convention Center - Hall N3 / N4",
-      "venue_city": "Las Vegas"
+      "venue_city": "Las Vegas",
+      "event_start_date": "2026-12-12",
+      "event_end_date": "2026-12-12"
     },
     {
       "id": "3381",
@@ -32,13 +32,13 @@
       "url": "https://ibjjf.com/events/3381/athletes-list-by-academy-teams",
       "date": "",
       "venue_timezone": "America/Los_Angeles",
-      "event_start_date": "2026-12-11",
-      "event_end_date": "2026-12-11",
       "venue": "Las Vegas Convention Center - Hall N3 / N4",
-      "venue_city": "Las Vegas"
+      "venue_city": "Las Vegas",
+      "event_start_date": "2026-12-11",
+      "event_end_date": "2026-12-11"
     }
   ],
-  "updated_at": "2026-12-08T17:08:30.328624+00:00",
+  "updated_at": "2026-12-08T17:18:13.461975+00:00",
   "athletes": [
     {
       "competition_id": "3033",
