@@ -1,43 +1,31 @@
 {
-  "enabled": false,
+  "enabled": true,
   "refresh_minutes": 5,
   "competitions": [
     {
-      "id": "3269",
-      "name": "Waco International Open IBJJF Jiu-Jitsu Championship 2026",
-      "brackets_release_date": "2026-12-04",
-      "url": "https://ibjjf.com/events/3269/athletes-list-by-academy-teams",
+      "id": "3033",
+      "name": "World IBJJF Jiu-Jitsu No-Gi Championship 2026",
+      "brackets_release_date": "2026-12-09",
+      "url": "https://ibjjf.com/events/3033/athletes-list-by-academy-teams",
       "date": "",
-      "event_start_date": "2026-12-05",
-      "event_end_date": "2026-12-06",
-      "venue": "Extraco Event Center - Hall B & C",
-      "venue_city": "Waco",
-      "venue_timezone": "America/Chicago"
+      "venue_timezone": "America/Los_Angeles"
     },
     {
-      "id": "3270",
-      "name": "Waco International Open IBJJF Jiu-Jitsu No-Gi Championship 2026",
-      "brackets_release_date": "2026-12-04",
-      "url": "https://ibjjf.com/events/3270/athletes-list-by-academy-teams",
+      "id": "3382",
+      "name": "Kids International IBJJF Jiu-Jitsu No-Gi Championship - Las Vegas 2026",
+      "brackets_release_date": "2026-12-09",
+      "url": "https://ibjjf.com/events/3382/athletes-list-by-academy-teams",
       "date": "",
-      "event_start_date": "2026-12-06",
-      "event_end_date": "2026-12-06",
-      "venue": "Extraco Event Center - Hall B & C",
-      "venue_city": "Waco",
-      "venue_timezone": "America/Chicago"
+      "venue_timezone": "America/Los_Angeles"
     },
     {
-      "id": "3271",
-      "name": "Waco Kids International Open IBJJF Jiu-Jitsu Championship 2026",
-      "brackets_release_date": "2026-12-04",
-      "url": "https://ibjjf.com/events/3271/athletes-list-by-academy-teams",
+      "id": "3381",
+      "name": "Kids International IBJJF Jiu-Jitsu Championship - Las Vegas 2026",
+      "brackets_release_date": "2026-12-09",
+      "url": "https://ibjjf.com/events/3381/athletes-list-by-academy-teams",
       "date": "",
-      "event_start_date": "2026-12-06",
-      "event_end_date": "2026-12-06",
-      "venue": "Extraco Event Center - Hall B & C",
-      "venue_city": "Waco",
-      "venue_timezone": "America/Chicago"
+      "venue_timezone": "America/Los_Angeles"
     }
   ],
-  "updated_at": "2026-12-07T01:56:36.252Z"
+  "updated_at": "2026-12-08T16:55:47.758477+00:00"
 }
