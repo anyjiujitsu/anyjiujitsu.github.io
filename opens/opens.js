@@ -458,23 +458,84 @@ function updateMatchCountdowns() {
   }
 }
 
+// Format one absolute instant in the venue and browser time zones.
+const matchTimeFormatters = new Map();
+function matchTimeParts(start, zone) {
+  if (!matchTimeFormatters.has(zone)) {
+    matchTimeFormatters.set(zone, new Intl.DateTimeFormat('en-US', {
+      timeZone: zone, year: 'numeric', month: '2-digit', day: '2-digit',
+      weekday: 'short', hour: 'numeric', minute: '2-digit', hour12: true,
+      timeZoneName: 'short'
+    }));
+  }
+  const parts = Object.fromEntries(matchTimeFormatters.get(zone).formatToParts(start)
+    .filter(part => part.type !== 'literal').map(part => [part.type, part.value]));
+  return { clock: `${parts.hour}:${parts.minute} ${parts.dayPeriod}`,
+    date: `${parts.year}-${parts.month}-${parts.day}`, day: parts.weekday, zone: parts.timeZoneName };
+}
+function getScheduledStart(match) {
+  if (typeof match.scheduled_at !== 'string' ||
+      !/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$/.test(match.scheduled_at)) return NaN;
+  return Date.parse(match.scheduled_at);
+}
+function getVenueTimezone(match) {
+  return competitions.find(comp => comp.id === String(match.competition_id))?.venue_timezone || '';
+}
+function getDualTime(match, start, venueZone) {
+  if (!venueZone || !Number.isFinite(start)) return null;
+  try {
+    const viewerZone = Intl.DateTimeFormat().resolvedOptions().timeZone;
+    if (!viewerZone) return null;
+    const venue = matchTimeParts(start, venueZone);
+    const viewer = matchTimeParts(start, viewerZone);
+    // Never display a conversion for a timestamp inconsistent with the bracket.
+    if (timeRank(venue.clock) !== timeRank(match.time)) return null;
+    if (venue.clock === viewer.clock && venue.date === viewer.date) return null;
+    return { venueZone: venue.zone, viewerClock: viewer.clock,
+      viewerDay: venue.date !== viewer.date ? viewer.day : '' };
+  } catch (_) {
+    // Unknown zone: keep the official bracket time; never guess.
+    return null;
+  }
+}
+
 function appendMatchTime(row, match, isFinished) {
   const cell = document.createElement('span');
   const time = document.createElement('span');
   time.className = 'boston-match-time';
-  // In integrated COMPS only, show 01:00 PM as 1:00 PM.
   // Keep the roster's original time and scheduled_at untouched for sorting and countdown.
   const rawTime = match.time || '—';
-  time.textContent = document.getElementById('viewComps')?.contains(rows)
-    ? String(rawTime).replace(/^0(?=[1-9]:)/, '')
-    : rawTime;
+  const integrated = Boolean(document.getElementById('viewComps')?.contains(rows));
+  const displayTime = integrated ? String(rawTime).replace(/^0(?=[1-9]:)/, '') : rawTime;
+  const start = getScheduledStart(match);
+  const dual = integrated && !isFinished && match.time
+    ? getDualTime(match, start, getVenueTimezone(match)) : null;
+  if (dual) {
+    time.classList.add('boston-match-time--dual');
+    const official = document.createElement('span');
+    official.className = 'boston-official-time';
+    const clock = document.createElement('span');
+    clock.textContent = displayTime;
+    const zone = document.createElement('span');
+    zone.textContent = dual.venueZone;
+    official.append(clock, ' ', zone);
+    official.title = 'Official competition time';
+    const local = document.createElement('span');
+    local.className = 'boston-local-time';
+    const localClock = document.createElement('span');
+    localClock.textContent = dual.viewerClock;
+    const localLabel = document.createElement('span');
+    localLabel.textContent = 'local';
+    if (dual.viewerDay) local.append(`${dual.viewerDay} `);
+    local.append(localClock, ' ', localLabel);
+    time.append(official, local);
+  } else {
+    time.textContent = displayTime;
+  }
   cell.append(time);
   row.append(cell);
 
-  if (isFinished || !match.time || typeof match.scheduled_at !== 'string') return;
-  if (!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$/.test(match.scheduled_at)) return;
-  const start = Date.parse(match.scheduled_at);
-  if (!Number.isFinite(start)) return;
+  if (isFinished || !match.time || !Number.isFinite(start)) return;
 
   const meter = document.createElement('span');
   meter.className = 'boston-countdown';
@@ -545,7 +606,7 @@ function reconcileCard(card, entries, previous) {
   // actual DOM elements without clearing the card or flashing its siblings.
   entries.forEach(({ athlete, key }, index) => {
     keep.add(key);
-    const signature = JSON.stringify(athlete);
+    const signature = JSON.stringify([athlete, getVenueTimezone(athlete)]);
     const existing = previous.get(key);
     let row;
     if (existing) {

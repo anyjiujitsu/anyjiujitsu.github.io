@@ -1,4 +1,5 @@
 .boston-match-time {
+  --match-secondary-font: .82em;
   display: inline-block;
   max-width: 100%;
   white-space: nowrap;
@@ -10,7 +11,7 @@
   width: 0;
   min-width: 100%;
   margin-top: 3px;
-  font-size: .82em;
+  font-size: var(--match-secondary-font, .82em);
   line-height: 1.15;
   font-weight: 400;
   color: #707570;
@@ -45,4 +46,57 @@
   height: 100%;
   border-radius: inherit;
   background: currentColor;
+}
+
+/* Integrated COMPS: supplementary local-time pill only when clocks differ.
+   Use the extra 5px of TIME/MAT clearance; wrap at word boundaries on narrow screens. */
+#viewComps .boston-match-time--dual {
+  display: block;
+  width: calc(100% + 3px);
+  max-width: calc(100% + 3px);
+  white-space: normal;
+  overflow-wrap: normal;
+}
+#viewComps .boston-official-time { display: block; }
+#viewComps .boston-official-time > span,
+#viewComps .boston-local-time > span { white-space: nowrap; }
+#viewComps .boston-local-time {
+  display: block;
+  box-sizing: border-box;
+  width: max-content;
+  max-width: 100%;
+  margin-top: 2px;
+  padding: 2px 4px;
+  border-radius: 5px;
+  background: #d0d2d0;
+  color: #303530;
+  font-size: var(--match-secondary-font, .82em);
+  letter-spacing: -.02em;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.15;
+  font-weight: 500;
+  white-space: normal;
+  overflow-wrap: normal;
+}
+#viewComps .boston-match-time--dual .boston-countdown {
+  width: min(100%, 8ch);
+  min-width: 0;
+}
+@media (max-width: 350px) {
+  #viewComps .boston-local-time { padding-inline: 3px; }
+}
+
+/* Use the extra TIME clearance for longer local-time values on mobile. */
+@media (max-width: 680px) {
+  #viewComps .boston-match-time--dual {
+    width: calc(100% + 11px);
+    max-width: calc(100% + 11px);
+  }
+}
+
+@media (max-width: 350px) {
+  #viewComps .boston-match-time--dual {
+    width: calc(100% + 7px);
+    max-width: calc(100% + 7px);
+  }
 }

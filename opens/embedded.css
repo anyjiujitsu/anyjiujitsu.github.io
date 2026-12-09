@@ -383,15 +383,15 @@
 }
 
 
-/* Keep TIME and DAY fixed; MAT moved an additional 2px left (8px total).
-   The DAY column and grid geometry are untouched. */
+/* COMPS dual-time clearance: TIME 2px left and MAT 3px right relative
+   to the previous layout. NAME, BRACKET, DAY and grid tracks are unchanged. */
 #viewComps .boston-results-head > :nth-child(3),
 #viewComps .boston-match-card .boston-results-row > :nth-child(3) {
-  transform: translateX(-3px);
+  transform: translateX(-5px);
 }
 #viewComps .boston-results-head > :nth-child(4),
 #viewComps .boston-match-card .boston-results-row > :nth-child(4) {
-  transform: translateX(-8px);
+  transform: translateX(-5px);
 }
 
 
@@ -500,4 +500,20 @@
  .comps-splash-date { font-size:9px; padding:3px 5px; }
  .comps-splash-name { font-size:10px; }
  .comps-splash-entry { gap:5px; padding:8px 7px; }
+}
+
+/* Extra TIME clearance on mobile only; keep all other columns fixed. */
+@media (max-width: 680px) {
+  #viewComps .boston-results-head > :nth-child(3),
+  #viewComps .boston-match-card .boston-results-row > :nth-child(3) {
+    transform: translateX(-13px);
+  }
+}
+
+/* Preserve BRACKET clearance on the smallest phones. */
+@media (max-width: 350px) {
+  #viewComps .boston-results-head > :nth-child(3),
+  #viewComps .boston-match-card .boston-results-row > :nth-child(3) {
+    transform: translateX(-9px);
+  }
 }
