@@ -1058,7 +1058,9 @@ def _sole_final_bye_card_index(soup, athlete_name):
     """Verify ONE named category entrant and a FINAL card explicitly against BYE.
 
     A preliminary-round BYE, a single athlete from one selected academy, or
-    an unknown opponent is never enough to award gold.
+    an unknown opponent is never enough to award gold. A sole entrant marked
+    as eliminated or disqualified cannot earn an inferred gold, even if the
+    bracket still displays BYE. This check is repeated on every scrape.
     """
     name = key(athlete_name)
     actual = {key(normalize_competitor_name(n.get_text(' ', strip=True)))
@@ -1067,6 +1069,19 @@ def _sole_final_bye_card_index(soup, athlete_name):
     actual = {n for n in actual if n and not is_placeholder_name(n)}
     if actual != {name}:
         return None
+    # BYE describes the opponent slot, not the named entrant's eligibility.
+    # Check only the actual entrant's own slot(s), not an opponent placeholder
+    # or a different division. Both regular parsing and unscheduled BYE
+    # recovery use this gate before awarding inferred single-entrant gold.
+    eliminated_classes = {'match-competitor--loser', 'match-card__disqualification', 'no-show'}
+    for slot in soup.select('.match-card__competitor'):
+        name_node = slot.select_one('.match-card__competitor-name')
+        if name_node is None or key(normalize_competitor_name(name_node.get_text(' ', strip=True))) != name:
+            continue
+        if (eliminated_classes.intersection(slot.get('class', [])) or
+                slot.select_one('.match-competitor--loser, .match-card__disqualification, .no-show')):
+            print(f'    Solo BYE gold withheld: {athlete_name} marked eliminated/disqualified', flush=True)
+            return None
     matches = [(i, card) for i, card in enumerate(soup.select(
         '.tournament-category__match, .tournament-category_match'))
         if card.select_one('.tournament-category__final-label, .tournament-category_final-label')
