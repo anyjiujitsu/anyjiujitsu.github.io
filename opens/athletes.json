@@ -38,7 +38,7 @@
       "event_end_date": "2026-12-11"
     }
   ],
-  "updated_at": "2026-12-11T02:38:15.528617+00:00",
+  "updated_at": "2026-12-11T02:48:41.910668+00:00",
   "athletes": [
     {
       "competition_id": "3033",
@@ -31076,6 +31076,7 @@
       "time_type": "listed fight",
       "result": "LOSS",
       "fight_number": "60",
+      "placement": 3,
       "scheduled_at": "2026-12-11T02:00:00Z"
     },
     {
@@ -31148,14 +31149,15 @@
       "name": "Vincent Anthony Campo",
       "team": "Carlson Gracie Team",
       "bracket": "Purple / Master 1 / Male / Open Class",
-      "time": "06:20 PM",
+      "time": "06:26 PM",
       "mat": "20",
       "day": "Thu",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782901",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "62",
-      "scheduled_at": "2026-12-11T02:20:00Z"
+      "placement": 1,
+      "scheduled_at": "2026-12-11T02:26:00Z"
     },
     {
       "competition_id": "3033",
@@ -31196,14 +31198,15 @@
       "name": "Nicholas William Princiotta",
       "team": "CheckMat",
       "bracket": "Purple / Master 1 / Male / Open Class",
-      "time": "06:20 PM",
+      "time": "06:26 PM",
       "mat": "20",
       "day": "Thu",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782901",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "62",
-      "scheduled_at": "2026-12-11T02:20:00Z"
+      "placement": 2,
+      "scheduled_at": "2026-12-11T02:26:00Z"
     },
     {
       "competition_id": "3033",
@@ -31362,6 +31365,7 @@
       "time_type": "listed fight",
       "result": "LOSS",
       "fight_number": "61",
+      "placement": 3,
       "scheduled_at": "2026-12-11T02:11:00Z"
     },
     {
@@ -86443,9 +86447,25 @@
       "day": "Thu",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782907",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "58",
       "scheduled_at": "2026-12-11T02:28:00Z"
+    },
+    {
+      "competition_id": "3033",
+      "competition_name": "World IBJJF Jiu-Jitsu No-Gi Championship 2026",
+      "date": "",
+      "name": "Cosme Da Silva Lima",
+      "team": "Nova União",
+      "bracket": "Purple / Master 3 / Male / Open Class",
+      "time": "06:35 PM",
+      "mat": "24",
+      "day": "Thu",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782907",
+      "time_type": "listed fight",
+      "result": "",
+      "fight_number": "62",
+      "scheduled_at": "2026-12-11T02:35:00Z"
     },
     {
       "competition_id": "3033",
@@ -86470,14 +86490,14 @@
       "name": "Eduardo Coelho S. Pereira",
       "team": "Nova União",
       "bracket": "Purple / Master 3 / Male / Open Class",
-      "time": "06:25 PM",
+      "time": "06:35 PM",
       "mat": "24",
       "day": "Thu",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782907",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "62",
-      "scheduled_at": "2026-12-11T02:25:00Z"
+      "scheduled_at": "2026-12-11T02:35:00Z"
     },
     {
       "competition_id": "3033",
@@ -86522,7 +86542,7 @@
       "day": "Thu",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782907",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "58",
       "scheduled_at": "2026-12-11T02:28:00Z"
     },
