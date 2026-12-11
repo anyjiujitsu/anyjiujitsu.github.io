@@ -38,7 +38,7 @@
       "event_end_date": "2026-12-11"
     }
   ],
-  "updated_at": "2026-12-11T02:28:31.261422+00:00",
+  "updated_at": "2026-12-11T02:38:15.528617+00:00",
   "athletes": [
     {
       "competition_id": "3033",
@@ -86390,14 +86390,14 @@
       "name": "Angelo Katrel Justin Price",
       "team": "Fabin Rosa Brazilian Jiu-Jitsu",
       "bracket": "Purple / Master 3 / Male / Open Class",
-      "time": "06:15 PM",
+      "time": "06:20 PM",
       "mat": "24",
       "day": "Thu",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782907",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "61",
-      "scheduled_at": "2026-12-11T02:15:00Z"
+      "scheduled_at": "2026-12-11T02:20:00Z"
     },
     {
       "competition_id": "3033",
@@ -86406,14 +86406,14 @@
       "name": "Alexandro Fernandez",
       "team": "Lucas Leite Brazilian Jiu-Jitsu",
       "bracket": "Purple / Master 3 / Male / Open Class",
-      "time": "06:20 PM",
+      "time": "06:25 PM",
       "mat": "23",
       "day": "Thu",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782907",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "57",
-      "scheduled_at": "2026-12-11T02:20:00Z"
+      "scheduled_at": "2026-12-11T02:25:00Z"
     },
     {
       "competition_id": "3033",
@@ -86422,13 +86422,45 @@
       "name": "Cosme Da Silva Lima",
       "team": "Nova União",
       "bracket": "Purple / Master 3 / Male / Open Class",
-      "time": "06:20 PM",
+      "time": "06:25 PM",
+      "mat": "23",
+      "day": "Thu",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782907",
+      "time_type": "listed fight",
+      "result": "WIN",
+      "fight_number": "57",
+      "scheduled_at": "2026-12-11T02:25:00Z"
+    },
+    {
+      "competition_id": "3033",
+      "competition_name": "World IBJJF Jiu-Jitsu No-Gi Championship 2026",
+      "date": "",
+      "name": "Cosme Da Silva Lima",
+      "team": "Nova União",
+      "bracket": "Purple / Master 3 / Male / Open Class",
+      "time": "06:28 PM",
       "mat": "23",
       "day": "Thu",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782907",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "57",
+      "fight_number": "58",
+      "scheduled_at": "2026-12-11T02:28:00Z"
+    },
+    {
+      "competition_id": "3033",
+      "competition_name": "World IBJJF Jiu-Jitsu No-Gi Championship 2026",
+      "date": "",
+      "name": "Eduardo Coelho S. Pereira",
+      "team": "Nova União",
+      "bracket": "Purple / Master 3 / Male / Open Class",
+      "time": "06:20 PM",
+      "mat": "24",
+      "day": "Thu",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782907",
+      "time_type": "listed fight",
+      "result": "WIN",
+      "fight_number": "61",
       "scheduled_at": "2026-12-11T02:20:00Z"
     },
     {
@@ -86438,14 +86470,14 @@
       "name": "Eduardo Coelho S. Pereira",
       "team": "Nova União",
       "bracket": "Purple / Master 3 / Male / Open Class",
-      "time": "06:15 PM",
+      "time": "06:25 PM",
       "mat": "24",
       "day": "Thu",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782907",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "61",
-      "scheduled_at": "2026-12-11T02:15:00Z"
+      "fight_number": "62",
+      "scheduled_at": "2026-12-11T02:25:00Z"
     },
     {
       "competition_id": "3033",
@@ -86485,14 +86517,14 @@
       "name": "Nicholas J. Coughran",
       "team": "NW Legend Jiu-Jitsu Academy",
       "bracket": "Purple / Master 3 / Male / Open Class",
-      "time": "06:27 PM",
+      "time": "06:28 PM",
       "mat": "23",
       "day": "Thu",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782907",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "58",
-      "scheduled_at": "2026-12-11T02:27:00Z"
+      "scheduled_at": "2026-12-11T02:28:00Z"
     },
     {
       "competition_id": "3033",
