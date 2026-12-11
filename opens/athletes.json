@@ -38,7 +38,7 @@
       "event_end_date": "2026-12-11"
     }
   ],
-  "updated_at": "2026-12-11T02:48:41.910668+00:00",
+  "updated_at": "2026-12-11T02:58:25.806025+00:00",
   "athletes": [
     {
       "competition_id": "3033",
@@ -86401,6 +86401,7 @@
       "time_type": "listed fight",
       "result": "LOSS",
       "fight_number": "61",
+      "placement": 3,
       "scheduled_at": "2026-12-11T02:20:00Z"
     },
     {
@@ -86458,14 +86459,15 @@
       "name": "Cosme Da Silva Lima",
       "team": "Nova União",
       "bracket": "Purple / Master 3 / Male / Open Class",
-      "time": "06:35 PM",
+      "time": "06:40 PM",
       "mat": "24",
       "day": "Thu",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782907",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "62",
-      "scheduled_at": "2026-12-11T02:35:00Z"
+      "placement": 2,
+      "scheduled_at": "2026-12-11T02:40:00Z"
     },
     {
       "competition_id": "3033",
@@ -86490,14 +86492,15 @@
       "name": "Eduardo Coelho S. Pereira",
       "team": "Nova União",
       "bracket": "Purple / Master 3 / Male / Open Class",
-      "time": "06:35 PM",
+      "time": "06:40 PM",
       "mat": "24",
       "day": "Thu",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782907",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "62",
-      "scheduled_at": "2026-12-11T02:35:00Z"
+      "placement": 1,
+      "scheduled_at": "2026-12-11T02:40:00Z"
     },
     {
       "competition_id": "3033",
@@ -86544,6 +86547,7 @@
       "time_type": "listed fight",
       "result": "LOSS",
       "fight_number": "58",
+      "placement": 3,
       "scheduled_at": "2026-12-11T02:28:00Z"
     },
     {
