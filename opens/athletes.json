@@ -38,7 +38,7 @@
       "event_end_date": "2026-12-11"
     }
   ],
-  "updated_at": "2026-12-12T02:43:33.730767+00:00",
+  "updated_at": "2026-12-12T02:53:34.460732+00:00",
   "athletes": [
     {
       "competition_id": "3033",
@@ -22503,14 +22503,15 @@
       "name": "David Yu Kuen Yuan",
       "team": "10th Planet Jiu Jitsu",
       "bracket": "Blue / Master 4 / Male / Open Class",
-      "time": "06:20 PM",
+      "time": "06:30 PM",
       "mat": "20",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782909",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "72",
-      "scheduled_at": "2026-12-12T02:20:00Z"
+      "placement": 2,
+      "scheduled_at": "2026-12-12T02:30:00Z"
     },
     {
       "competition_id": "3033",
@@ -22542,6 +22543,7 @@
       "time_type": "listed fight",
       "result": "LOSS",
       "fight_number": "71",
+      "placement": 3,
       "scheduled_at": "2026-12-12T02:15:00Z"
     },
     {
@@ -22574,6 +22576,7 @@
       "time_type": "listed fight",
       "result": "LOSS",
       "fight_number": "70",
+      "placement": 3,
       "scheduled_at": "2026-12-12T02:05:00Z"
     },
     {
@@ -22630,14 +22633,15 @@
       "name": "David Alan Torza",
       "team": "Zenith BJJ",
       "bracket": "Blue / Master 4 / Male / Open Class",
-      "time": "06:20 PM",
+      "time": "06:30 PM",
       "mat": "20",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782909",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "72",
-      "scheduled_at": "2026-12-12T02:20:00Z"
+      "placement": 1,
+      "scheduled_at": "2026-12-12T02:30:00Z"
     },
     {
       "competition_id": "3033",
@@ -105855,6 +105859,7 @@
       "time_type": "listed fight",
       "result": "LOSS",
       "fight_number": "77",
+      "placement": 3,
       "scheduled_at": "2026-12-12T02:16:00Z"
     },
     {
@@ -105871,6 +105876,7 @@
       "time_type": "listed fight",
       "result": "LOSS",
       "fight_number": "72",
+      "placement": 3,
       "scheduled_at": "2026-12-12T02:16:00Z"
     },
     {
@@ -105943,14 +105949,15 @@
       "name": "Joseph Ryan Graham",
       "team": "Roll Jiu-Jitsu Academy",
       "bracket": "Brown / Master 6 / Male / Open Class",
-      "time": "06:25 PM",
+      "time": "06:30 PM",
       "mat": "19",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782917",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "79",
-      "scheduled_at": "2026-12-12T02:25:00Z"
+      "placement": 1,
+      "scheduled_at": "2026-12-12T02:30:00Z"
     },
     {
       "competition_id": "3033",
@@ -105991,14 +105998,15 @@
       "name": "Michael C. Swift",
       "team": "Team Shawn Hammonds",
       "bracket": "Brown / Master 6 / Male / Open Class",
-      "time": "06:25 PM",
+      "time": "06:30 PM",
       "mat": "19",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782917",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "79",
-      "scheduled_at": "2026-12-12T02:25:00Z"
+      "placement": 2,
+      "scheduled_at": "2026-12-12T02:30:00Z"
     },
     {
       "competition_id": "3033",
