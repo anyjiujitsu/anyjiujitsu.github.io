@@ -38,7 +38,7 @@
       "event_end_date": "2026-12-11"
     }
   ],
-  "updated_at": "2026-12-12T01:13:48.082501+00:00",
+  "updated_at": "2026-12-12T01:23:34.027881+00:00",
   "athletes": [
     {
       "competition_id": "3033",
@@ -22953,14 +22953,14 @@
       "name": "Stephen R. Sobczak",
       "team": "API - Ascension Athletics",
       "bracket": "Blue / Master 5 / Male / Open Class",
-      "time": "05:12 PM",
+      "time": "05:13 PM",
       "mat": "2",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782912",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "58",
-      "scheduled_at": "2026-12-12T01:12:00Z"
+      "scheduled_at": "2026-12-12T01:13:00Z"
     },
     {
       "competition_id": "3033",
@@ -22984,14 +22984,30 @@
       "name": "Robert John Makoutz",
       "team": "Carlson Gracie Team",
       "bracket": "Blue / Master 5 / Male / Open Class",
-      "time": "05:05 PM",
+      "time": "05:11 PM",
+      "mat": "2",
+      "day": "Fri",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782912",
+      "time_type": "listed fight",
+      "result": "WIN",
+      "fight_number": "57",
+      "scheduled_at": "2026-12-12T01:11:00Z"
+    },
+    {
+      "competition_id": "3033",
+      "competition_name": "World IBJJF Jiu-Jitsu No-Gi Championship 2026",
+      "date": "",
+      "name": "Robert John Makoutz",
+      "team": "Carlson Gracie Team",
+      "bracket": "Blue / Master 5 / Male / Open Class",
+      "time": "05:22 PM",
       "mat": "2",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782912",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "57",
-      "scheduled_at": "2026-12-12T01:05:00Z"
+      "fight_number": "59",
+      "scheduled_at": "2026-12-12T01:22:00Z"
     },
     {
       "competition_id": "3033",
@@ -23047,14 +23063,14 @@
       "name": "Kyle Mallatt",
       "team": "Egley Train American Jiu-Jitsu",
       "bracket": "Blue / Master 5 / Male / Open Class",
-      "time": "05:05 PM",
+      "time": "05:11 PM",
       "mat": "2",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782912",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "57",
-      "scheduled_at": "2026-12-12T01:05:00Z"
+      "scheduled_at": "2026-12-12T01:11:00Z"
     },
     {
       "competition_id": "3033",
@@ -23078,14 +23094,14 @@
       "name": "James Gregory Aftosmis",
       "team": "GF Team",
       "bracket": "Blue / Master 5 / Male / Open Class",
-      "time": "05:12 PM",
+      "time": "05:13 PM",
       "mat": "2",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782912",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "58",
-      "scheduled_at": "2026-12-12T01:12:00Z"
+      "scheduled_at": "2026-12-12T01:13:00Z"
     },
     {
       "competition_id": "3033",
@@ -69790,14 +69806,14 @@
       "name": "Aaron Michael Joseph Wilson",
       "team": "4eighty Jiu-Jitsu",
       "bracket": "Black / Master 2 / Male / Open Class",
-      "time": "05:19 PM",
+      "time": "05:12 PM",
       "mat": "11",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782884",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "62",
-      "scheduled_at": "2026-12-12T01:19:00Z"
+      "scheduled_at": "2026-12-12T01:12:00Z"
     },
     {
       "competition_id": "3033",
@@ -69806,14 +69822,14 @@
       "name": "Sergio Raimundo Rios da Silva",
       "team": "Alliance",
       "bracket": "Black / Master 2 / Male / Open Class",
-      "time": "05:54 PM",
+      "time": "05:36 PM",
       "mat": "11",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782884",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "67",
-      "scheduled_at": "2026-12-12T01:54:00Z"
+      "scheduled_at": "2026-12-12T01:36:00Z"
     },
     {
       "competition_id": "3033",
@@ -69869,14 +69885,14 @@
       "name": "Tristan James Parker",
       "team": "Alliance",
       "bracket": "Black / Master 2 / Male / Open Class",
-      "time": "05:19 PM",
+      "time": "05:15 PM",
       "mat": "12",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782884",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "71",
-      "scheduled_at": "2026-12-12T01:19:00Z"
+      "scheduled_at": "2026-12-12T01:15:00Z"
     },
     {
       "competition_id": "3033",
@@ -69885,14 +69901,14 @@
       "name": "Hector Osvaldo Beltran",
       "team": "CheckMat",
       "bracket": "Black / Master 2 / Male / Open Class",
-      "time": "05:33 PM",
+      "time": "05:22 PM",
       "mat": "11",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782884",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "64",
-      "scheduled_at": "2026-12-12T01:33:00Z"
+      "fight_number": "65",
+      "scheduled_at": "2026-12-12T01:22:00Z"
     },
     {
       "competition_id": "3033",
@@ -69922,7 +69938,7 @@
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782884",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "69",
       "scheduled_at": "2026-12-12T01:03:00Z"
     },
@@ -69933,14 +69949,30 @@
       "name": "Ariel Alves Silva",
       "team": "Corinthians Jiu-Jitsu",
       "bracket": "Black / Master 2 / Male / Open Class",
-      "time": "05:26 PM",
+      "time": "05:13 PM",
+      "mat": "11",
+      "day": "Fri",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782884",
+      "time_type": "listed fight",
+      "result": "WIN",
+      "fight_number": "63",
+      "scheduled_at": "2026-12-12T01:13:00Z"
+    },
+    {
+      "competition_id": "3033",
+      "competition_name": "World IBJJF Jiu-Jitsu No-Gi Championship 2026",
+      "date": "",
+      "name": "Ariel Alves Silva",
+      "team": "Corinthians Jiu-Jitsu",
+      "bracket": "Black / Master 2 / Male / Open Class",
+      "time": "05:15 PM",
       "mat": "11",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782884",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "63",
-      "scheduled_at": "2026-12-12T01:26:00Z"
+      "fight_number": "64",
+      "scheduled_at": "2026-12-12T01:15:00Z"
     },
     {
       "competition_id": "3033",
@@ -69949,14 +69981,30 @@
       "name": "Giderson Barros Ferreira",
       "team": "Familia Marcio Frank BJJ",
       "bracket": "Black / Master 2 / Male / Open Class",
-      "time": "05:19 PM",
+      "time": "05:12 PM",
+      "mat": "11",
+      "day": "Fri",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782884",
+      "time_type": "listed fight",
+      "result": "WIN",
+      "fight_number": "62",
+      "scheduled_at": "2026-12-12T01:12:00Z"
+    },
+    {
+      "competition_id": "3033",
+      "competition_name": "World IBJJF Jiu-Jitsu No-Gi Championship 2026",
+      "date": "",
+      "name": "Giderson Barros Ferreira",
+      "team": "Familia Marcio Frank BJJ",
+      "bracket": "Black / Master 2 / Male / Open Class",
+      "time": "05:15 PM",
       "mat": "11",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782884",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "62",
-      "scheduled_at": "2026-12-12T01:19:00Z"
+      "fight_number": "64",
+      "scheduled_at": "2026-12-12T01:15:00Z"
     },
     {
       "competition_id": "3033",
@@ -69965,14 +70013,14 @@
       "name": "Chairo Olimpio Ivo C. Albuquerque de Vargas",
       "team": "GF Team",
       "bracket": "Black / Master 2 / Male / Open Class",
-      "time": "05:26 PM",
+      "time": "05:13 PM",
       "mat": "11",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782884",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "63",
-      "scheduled_at": "2026-12-12T01:26:00Z"
+      "scheduled_at": "2026-12-12T01:13:00Z"
     },
     {
       "competition_id": "3033",
@@ -70049,9 +70097,25 @@
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782884",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "69",
       "scheduled_at": "2026-12-12T01:03:00Z"
+    },
+    {
+      "competition_id": "3033",
+      "competition_name": "World IBJJF Jiu-Jitsu No-Gi Championship 2026",
+      "date": "",
+      "name": "Guybson Costa e Sá",
+      "team": "SAS Team",
+      "bracket": "Black / Master 2 / Male / Open Class",
+      "time": "05:15 PM",
+      "mat": "12",
+      "day": "Fri",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782884",
+      "time_type": "listed fight",
+      "result": "",
+      "fight_number": "71",
+      "scheduled_at": "2026-12-12T01:15:00Z"
     },
     {
       "competition_id": "3033",
@@ -70075,14 +70139,14 @@
       "name": "Eryk Ryan Anders",
       "team": "Ya Boi Fitness Academy",
       "bracket": "Black / Master 2 / Male / Open Class",
-      "time": "05:33 PM",
+      "time": "05:22 PM",
       "mat": "11",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782884",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "64",
-      "scheduled_at": "2026-12-12T01:33:00Z"
+      "fight_number": "65",
+      "scheduled_at": "2026-12-12T01:22:00Z"
     },
     {
       "competition_id": "3033",
@@ -100964,7 +101028,7 @@
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782634",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "61",
       "scheduled_at": "2026-12-12T01:08:00Z"
     },
@@ -101060,9 +101124,25 @@
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782634",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "61",
       "scheduled_at": "2026-12-12T01:08:00Z"
+    },
+    {
+      "competition_id": "3033",
+      "competition_name": "World IBJJF Jiu-Jitsu No-Gi Championship 2026",
+      "date": "",
+      "name": "Corey John Hopkins",
+      "team": "GF Team",
+      "bracket": "Purple / Master 4 / Male / Heavy (202.00lb)",
+      "time": "05:34 PM",
+      "mat": "11",
+      "day": "Fri",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782634",
+      "time_type": "listed fight",
+      "result": "",
+      "fight_number": "67",
+      "scheduled_at": "2026-12-12T01:34:00Z"
     },
     {
       "competition_id": "3033",
@@ -101135,14 +101215,14 @@
       "name": "Shaun Richard Lindsay",
       "team": "Magalit Brazilian Jiu-Jitsu",
       "bracket": "Purple / Master 4 / Male / Heavy (202.00lb)",
-      "time": "05:38 PM",
+      "time": "05:34 PM",
       "mat": "11",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782634",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "65",
-      "scheduled_at": "2026-12-12T01:38:00Z"
+      "fight_number": "67",
+      "scheduled_at": "2026-12-12T01:34:00Z"
     },
     {
       "competition_id": "3033",
@@ -101729,7 +101809,7 @@
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782926",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "71",
       "scheduled_at": "2026-12-12T01:04:00Z"
     },
@@ -101761,9 +101841,25 @@
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782926",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "71",
       "scheduled_at": "2026-12-12T01:02:00Z"
+    },
+    {
+      "competition_id": "3033",
+      "competition_name": "World IBJJF Jiu-Jitsu No-Gi Championship 2026",
+      "date": "",
+      "name": "Stephanie Mazzaferro Companhoni",
+      "team": "Alliance",
+      "bracket": "Brown / Master 1 / Female / Open Class",
+      "time": "05:10 PM",
+      "mat": "24",
+      "day": "Fri",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782926",
+      "time_type": "listed fight",
+      "result": "",
+      "fight_number": "72",
+      "scheduled_at": "2026-12-12T01:10:00Z"
     },
     {
       "competition_id": "3033",
@@ -101804,14 +101900,14 @@
       "name": "Mirian Cristina dos Santos Costa",
       "team": "Gracie Barra",
       "bracket": "Brown / Master 1 / Female / Open Class",
-      "time": "05:20 PM",
+      "time": "05:15 PM",
       "mat": "23",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782926",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "73",
-      "scheduled_at": "2026-12-12T01:20:00Z"
+      "fight_number": "72",
+      "scheduled_at": "2026-12-12T01:15:00Z"
     },
     {
       "competition_id": "3033",
@@ -101851,14 +101947,14 @@
       "name": "Kristine Ann Campbell",
       "team": "Guerrilla Jiu Jitsu",
       "bracket": "Brown / Master 1 / Female / Open Class",
-      "time": "05:13 PM",
+      "time": "05:10 PM",
       "mat": "24",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782926",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "72",
-      "scheduled_at": "2026-12-12T01:13:00Z"
+      "scheduled_at": "2026-12-12T01:10:00Z"
     },
     {
       "competition_id": "3033",
@@ -101887,7 +101983,7 @@
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782926",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "71",
       "scheduled_at": "2026-12-12T01:02:00Z"
     },
@@ -101981,9 +102077,25 @@
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782926",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "71",
       "scheduled_at": "2026-12-12T01:04:00Z"
+    },
+    {
+      "competition_id": "3033",
+      "competition_name": "World IBJJF Jiu-Jitsu No-Gi Championship 2026",
+      "date": "",
+      "name": "Amanda Fay Humphrey",
+      "team": "TAC Team BJJ",
+      "bracket": "Brown / Master 1 / Female / Open Class",
+      "time": "05:15 PM",
+      "mat": "23",
+      "day": "Fri",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782926",
+      "time_type": "listed fight",
+      "result": "",
+      "fight_number": "72",
+      "scheduled_at": "2026-12-12T01:15:00Z"
     },
     {
       "competition_id": "3033",
@@ -104414,14 +104526,30 @@
       "name": "Chantelle Louise Doucette",
       "team": "Alliance",
       "bracket": "Brown / Master 4 / Female / Open Class",
-      "time": "05:19 PM",
+      "time": "05:05 PM",
+      "mat": "22",
+      "day": "Fri",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782935",
+      "time_type": "listed fight",
+      "result": "LOSS",
+      "fight_number": "67",
+      "scheduled_at": "2026-12-12T01:05:00Z"
+    },
+    {
+      "competition_id": "3033",
+      "competition_name": "World IBJJF Jiu-Jitsu No-Gi Championship 2026",
+      "date": "",
+      "name": "Chantelle Louise Doucette",
+      "team": "Alliance",
+      "bracket": "Brown / Master 4 / Female / Open Class",
+      "time": "05:54 PM",
       "mat": "22",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782935",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "67",
-      "scheduled_at": "2026-12-12T01:19:00Z"
+      "fight_number": "73",
+      "scheduled_at": "2026-12-12T01:54:00Z"
     },
     {
       "competition_id": "3033",
@@ -104430,14 +104558,30 @@
       "name": "Nisanne Rassie",
       "team": "Hurricane Jiu-Jitsu",
       "bracket": "Brown / Master 4 / Female / Open Class",
-      "time": "05:47 PM",
+      "time": "05:19 PM",
       "mat": "22",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782935",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "71",
-      "scheduled_at": "2026-12-12T01:47:00Z"
+      "fight_number": "68",
+      "scheduled_at": "2026-12-12T01:19:00Z"
+    },
+    {
+      "competition_id": "3033",
+      "competition_name": "World IBJJF Jiu-Jitsu No-Gi Championship 2026",
+      "date": "",
+      "name": "Marie Ann Choi",
+      "team": "One Jiu-Jitsu USA",
+      "bracket": "Brown / Master 4 / Female / Open Class",
+      "time": "05:05 PM",
+      "mat": "22",
+      "day": "Fri",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782935",
+      "time_type": "listed fight",
+      "result": "LOSS",
+      "fight_number": "67",
+      "scheduled_at": "2026-12-12T01:05:00Z"
     },
     {
       "competition_id": "3033",
@@ -104452,7 +104596,7 @@
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782935",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "67",
+      "fight_number": "68",
       "scheduled_at": "2026-12-12T01:19:00Z"
     },
     {
@@ -104751,14 +104895,14 @@
       "name": "Jose Jurema Nascimento de Carvalho",
       "team": "CheckMat",
       "bracket": "Black / Adult / Male / Super Heavy (215.00lb)",
-      "time": "05:08 PM",
+      "time": "05:09 PM",
       "mat": "7",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782368",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "40",
-      "scheduled_at": "2026-12-12T01:08:00Z"
+      "scheduled_at": "2026-12-12T01:09:00Z"
     },
     {
       "competition_id": "3033",
@@ -104815,14 +104959,14 @@
       "name": "Dylan Jonathan J. Melton",
       "team": "Gracie Barra",
       "bracket": "Black / Adult / Male / Super Heavy (215.00lb)",
-      "time": "05:08 PM",
+      "time": "05:09 PM",
       "mat": "7",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782368",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "40",
-      "scheduled_at": "2026-12-12T01:08:00Z"
+      "scheduled_at": "2026-12-12T01:09:00Z"
     },
     {
       "competition_id": "3033",
@@ -107125,14 +107269,14 @@
       "name": "Sarah Rose Block",
       "team": "Ribeiro Jiu-Jitsu",
       "bracket": "Black / Master 2 / Female / Open Class",
-      "time": "05:13 PM",
+      "time": "05:23 PM",
       "mat": "23",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782891",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "72",
-      "scheduled_at": "2026-12-12T01:13:00Z"
+      "fight_number": "73",
+      "scheduled_at": "2026-12-12T01:23:00Z"
     },
     {
       "competition_id": "3033",
@@ -107220,14 +107364,14 @@
       "name": "Salua Silva Borges",
       "team": "Zenith BJJ",
       "bracket": "Black / Master 2 / Female / Open Class",
-      "time": "05:13 PM",
+      "time": "05:23 PM",
       "mat": "23",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782891",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "72",
-      "scheduled_at": "2026-12-12T01:13:00Z"
+      "fight_number": "73",
+      "scheduled_at": "2026-12-12T01:23:00Z"
     },
     {
       "competition_id": "3033",
@@ -107463,14 +107607,14 @@
       "name": "Piter Frank Almeida Silva",
       "team": "Alliance",
       "bracket": "Black / Master 3 / Male / Open Class",
-      "time": "05:12 PM",
+      "time": "05:08 PM",
       "mat": "12",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782885",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "70",
-      "scheduled_at": "2026-12-12T01:12:00Z"
+      "scheduled_at": "2026-12-12T01:08:00Z"
     },
     {
       "competition_id": "3033",
@@ -107574,14 +107718,30 @@
       "name": "Roberto de Abreu Filho",
       "team": "Fight Sports",
       "bracket": "Black / Master 3 / Male / Open Class",
-      "time": "05:12 PM",
+      "time": "05:08 PM",
+      "mat": "12",
+      "day": "Fri",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782885",
+      "time_type": "listed fight",
+      "result": "WIN",
+      "fight_number": "70",
+      "scheduled_at": "2026-12-12T01:08:00Z"
+    },
+    {
+      "competition_id": "3033",
+      "competition_name": "World IBJJF Jiu-Jitsu No-Gi Championship 2026",
+      "date": "",
+      "name": "Roberto de Abreu Filho",
+      "team": "Fight Sports",
+      "bracket": "Black / Master 3 / Male / Open Class",
+      "time": "05:22 PM",
       "mat": "12",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782885",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "70",
-      "scheduled_at": "2026-12-12T01:12:00Z"
+      "fight_number": "72",
+      "scheduled_at": "2026-12-12T01:22:00Z"
     },
     {
       "competition_id": "3033",
@@ -107606,14 +107766,30 @@
       "name": "William Porter V. Durkee",
       "team": "Fight Sports",
       "bracket": "Black / Master 3 / Male / Open Class",
-      "time": "04:56 PM",
+      "time": "05:00 PM",
       "mat": "13",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782885",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "67",
-      "scheduled_at": "2026-12-12T00:56:00Z"
+      "scheduled_at": "2026-12-12T01:00:00Z"
+    },
+    {
+      "competition_id": "3033",
+      "competition_name": "World IBJJF Jiu-Jitsu No-Gi Championship 2026",
+      "date": "",
+      "name": "William Porter V. Durkee",
+      "team": "Fight Sports",
+      "bracket": "Black / Master 3 / Male / Open Class",
+      "time": "05:22 PM",
+      "mat": "12",
+      "day": "Fri",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782885",
+      "time_type": "listed fight",
+      "result": "",
+      "fight_number": "72",
+      "scheduled_at": "2026-12-12T01:22:00Z"
     },
     {
       "competition_id": "3033",
@@ -107762,14 +107938,14 @@
       "name": "Armando Rodriguez Perez Jr.",
       "team": "Unique Logic Jiu-Jitsu HQ",
       "bracket": "Black / Master 3 / Male / Open Class",
-      "time": "04:56 PM",
+      "time": "05:00 PM",
       "mat": "13",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782885",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "67",
-      "scheduled_at": "2026-12-12T00:56:00Z"
+      "scheduled_at": "2026-12-12T01:00:00Z"
     },
     {
       "competition_id": "3033",
@@ -111133,14 +111309,14 @@
       "name": "Alistair John Patterson",
       "team": "Ares BJJ Diego Bispo Academy",
       "bracket": "Brown / Master 1 / Male / Open Class",
-      "time": "05:14 PM",
+      "time": "05:15 PM",
       "mat": "16",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782902",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "66",
-      "scheduled_at": "2026-12-12T01:14:00Z"
+      "scheduled_at": "2026-12-12T01:15:00Z"
     },
     {
       "competition_id": "3033",
@@ -111149,14 +111325,14 @@
       "name": "Ryan Dante Parker",
       "team": "Ares BJJ Diego Bispo Academy",
       "bracket": "Brown / Master 1 / Male / Open Class",
-      "time": "05:22 PM",
+      "time": "05:11 PM",
       "mat": "16",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782902",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "67",
-      "scheduled_at": "2026-12-12T01:22:00Z"
+      "scheduled_at": "2026-12-12T01:11:00Z"
     },
     {
       "competition_id": "3033",
@@ -111181,14 +111357,14 @@
       "name": "Erik Kristopher Mason",
       "team": "Detroit Jiu-Jitsu Syndicate",
       "bracket": "Brown / Master 1 / Male / Open Class",
-      "time": "05:30 PM",
+      "time": "05:23 PM",
       "mat": "16",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782902",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "68",
-      "scheduled_at": "2026-12-12T01:30:00Z"
+      "scheduled_at": "2026-12-12T01:23:00Z"
     },
     {
       "competition_id": "3033",
@@ -111197,14 +111373,14 @@
       "name": "Liam Blake Foster",
       "team": "Fat Cat Jiu-Jitsu Club",
       "bracket": "Brown / Master 1 / Male / Open Class",
-      "time": "05:14 PM",
+      "time": "05:15 PM",
       "mat": "16",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782902",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "66",
-      "scheduled_at": "2026-12-12T01:14:00Z"
+      "scheduled_at": "2026-12-12T01:15:00Z"
     },
     {
       "competition_id": "3033",
@@ -111213,14 +111389,30 @@
       "name": "Teidrick Cordele Smith",
       "team": "Soul Fighters BJJ",
       "bracket": "Brown / Master 1 / Male / Open Class",
-      "time": "05:22 PM",
+      "time": "05:11 PM",
+      "mat": "16",
+      "day": "Fri",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782902",
+      "time_type": "listed fight",
+      "result": "WIN",
+      "fight_number": "67",
+      "scheduled_at": "2026-12-12T01:11:00Z"
+    },
+    {
+      "competition_id": "3033",
+      "competition_name": "World IBJJF Jiu-Jitsu No-Gi Championship 2026",
+      "date": "",
+      "name": "Teidrick Cordele Smith",
+      "team": "Soul Fighters BJJ",
+      "bracket": "Brown / Master 1 / Male / Open Class",
+      "time": "05:31 PM",
       "mat": "16",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782902",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "67",
-      "scheduled_at": "2026-12-12T01:22:00Z"
+      "fight_number": "69",
+      "scheduled_at": "2026-12-12T01:31:00Z"
     },
     {
       "competition_id": "3033",
@@ -111229,14 +111421,14 @@
       "name": "Kyusik Kim",
       "team": "Vogel BJJ",
       "bracket": "Brown / Master 1 / Male / Open Class",
-      "time": "05:38 PM",
+      "time": "05:31 PM",
       "mat": "16",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782902",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "69",
-      "scheduled_at": "2026-12-12T01:38:00Z"
+      "scheduled_at": "2026-12-12T01:31:00Z"
     },
     {
       "competition_id": "3033",
@@ -114229,14 +114421,14 @@
       "name": "Marc Duane Glanville",
       "team": "Double Five",
       "bracket": "Purple / Master 4 / Male / Light (162.60lb)",
-      "time": "05:17 PM",
+      "time": "05:11 PM",
       "mat": "22",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782622",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "66",
-      "scheduled_at": "2026-12-12T01:17:00Z"
+      "scheduled_at": "2026-12-12T01:11:00Z"
     },
     {
       "competition_id": "3033",
@@ -114277,14 +114469,30 @@
       "name": "Benjamin Jacob Richards",
       "team": "Impact Jiu Jitsu",
       "bracket": "Purple / Master 4 / Male / Light (162.60lb)",
-      "time": "05:17 PM",
+      "time": "05:11 PM",
+      "mat": "22",
+      "day": "Fri",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782622",
+      "time_type": "listed fight",
+      "result": "WIN",
+      "fight_number": "66",
+      "scheduled_at": "2026-12-12T01:11:00Z"
+    },
+    {
+      "competition_id": "3033",
+      "competition_name": "World IBJJF Jiu-Jitsu No-Gi Championship 2026",
+      "date": "",
+      "name": "Benjamin Jacob Richards",
+      "team": "Impact Jiu Jitsu",
+      "bracket": "Purple / Master 4 / Male / Light (162.60lb)",
+      "time": "05:27 PM",
       "mat": "22",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782622",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "66",
-      "scheduled_at": "2026-12-12T01:17:00Z"
+      "fight_number": "69",
+      "scheduled_at": "2026-12-12T01:27:00Z"
     },
     {
       "competition_id": "3033",
@@ -114404,14 +114612,14 @@
       "name": "Rod Martin Garcia",
       "team": "Unity Jiu-jitsu",
       "bracket": "Purple / Master 4 / Male / Light (162.60lb)",
-      "time": "05:31 PM",
+      "time": "05:27 PM",
       "mat": "22",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782622",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "69",
-      "scheduled_at": "2026-12-12T01:31:00Z"
+      "scheduled_at": "2026-12-12T01:27:00Z"
     },
     {
       "competition_id": "3033",
@@ -117116,14 +117324,14 @@
       "name": "Kathryn Hurst Osborne",
       "team": "Ares BJJ Diego Bispo Academy",
       "bracket": "Brown / Master 3 / Female / Open Class",
-      "time": "05:12 PM",
+      "time": "05:10 PM",
       "mat": "21",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782932",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "67",
-      "scheduled_at": "2026-12-12T01:12:00Z"
+      "scheduled_at": "2026-12-12T01:10:00Z"
     },
     {
       "competition_id": "3033",
@@ -117153,9 +117361,25 @@
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782932",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "66",
       "scheduled_at": "2026-12-12T01:03:00Z"
+    },
+    {
+      "competition_id": "3033",
+      "competition_name": "World IBJJF Jiu-Jitsu No-Gi Championship 2026",
+      "date": "",
+      "name": "Suzan Quynh Pham",
+      "team": "Aspire To Inspire",
+      "bracket": "Brown / Master 3 / Female / Open Class",
+      "time": "05:24 PM",
+      "mat": "21",
+      "day": "Fri",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782932",
+      "time_type": "listed fight",
+      "result": "",
+      "fight_number": "69",
+      "scheduled_at": "2026-12-12T01:24:00Z"
     },
     {
       "competition_id": "3033",
@@ -117201,7 +117425,7 @@
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782932",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "66",
       "scheduled_at": "2026-12-12T01:03:00Z"
     },
@@ -117212,14 +117436,14 @@
       "name": "Rebecca R Mathis",
       "team": "Legion American Jiu-Jitsu",
       "bracket": "Brown / Master 3 / Female / Open Class",
-      "time": "05:12 PM",
+      "time": "05:10 PM",
       "mat": "21",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782932",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "67",
-      "scheduled_at": "2026-12-12T01:12:00Z"
+      "scheduled_at": "2026-12-12T01:10:00Z"
     },
     {
       "competition_id": "3033",
@@ -117244,14 +117468,14 @@
       "name": "Jody Lorraine Shields",
       "team": "R1NG BJJ",
       "bracket": "Brown / Master 3 / Female / Open Class",
-      "time": "05:19 PM",
+      "time": "05:17 PM",
       "mat": "21",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782932",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "68",
-      "scheduled_at": "2026-12-12T01:19:00Z"
+      "scheduled_at": "2026-12-12T01:17:00Z"
     },
     {
       "competition_id": "3033",
@@ -118046,14 +118270,14 @@
       "name": "George Nick Ujkic",
       "team": "HA Orange",
       "bracket": "Purple / Master 7 / Male / Medium Heavy (188.60lb)",
-      "time": "05:12 PM",
+      "time": "05:15 PM",
       "mat": "15",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782834",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "65",
-      "scheduled_at": "2026-12-12T01:12:00Z"
+      "scheduled_at": "2026-12-12T01:15:00Z"
     },
     {
       "competition_id": "3033",
@@ -118109,14 +118333,14 @@
       "name": "William Allen Newton",
       "team": "New Creation Jiu-Jitsu Academy",
       "bracket": "Purple / Master 7 / Male / Medium Heavy (188.60lb)",
-      "time": "05:12 PM",
+      "time": "05:15 PM",
       "mat": "15",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782834",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "65",
-      "scheduled_at": "2026-12-12T01:12:00Z"
+      "scheduled_at": "2026-12-12T01:15:00Z"
     },
     {
       "competition_id": "3033",
@@ -120288,9 +120512,25 @@
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782911",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "65",
       "scheduled_at": "2026-12-12T01:05:00Z"
+    },
+    {
+      "competition_id": "3033",
+      "competition_name": "World IBJJF Jiu-Jitsu No-Gi Championship 2026",
+      "date": "",
+      "name": "Kevin Daniel Richardson",
+      "team": "Brasa CTA",
+      "bracket": "Brown / Master 4 / Male / Open Class",
+      "time": "05:40 PM",
+      "mat": "22",
+      "day": "Fri",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782911",
+      "time_type": "listed fight",
+      "result": "",
+      "fight_number": "71",
+      "scheduled_at": "2026-12-12T01:40:00Z"
     },
     {
       "competition_id": "3033",
@@ -120320,7 +120560,7 @@
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782911",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "65",
       "scheduled_at": "2026-12-12T01:05:00Z"
     },
@@ -120353,7 +120593,7 @@
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782911",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "69",
+      "fight_number": "70",
       "scheduled_at": "2026-12-12T01:33:00Z"
     },
     {
@@ -120369,7 +120609,7 @@
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782911",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "70",
+      "fight_number": "71",
       "scheduled_at": "2026-12-12T01:40:00Z"
     },
     {
@@ -120416,7 +120656,7 @@
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782911",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "69",
+      "fight_number": "70",
       "scheduled_at": "2026-12-12T01:33:00Z"
     },
     {
@@ -120749,14 +120989,14 @@
       "name": "Keenan W. Powers",
       "team": "Balance",
       "bracket": "Brown / Master 2 / Male / Open Class",
-      "time": "05:19 PM",
+      "time": "05:11 PM",
       "mat": "14",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782905",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "66",
-      "scheduled_at": "2026-12-12T01:19:00Z"
+      "scheduled_at": "2026-12-12T01:11:00Z"
     },
     {
       "competition_id": "3033",
@@ -120780,14 +121020,14 @@
       "name": "Manoach Lamarre",
       "team": "Big Brothers",
       "bracket": "Brown / Master 2 / Male / Open Class",
-      "time": "05:31 PM",
+      "time": "05:38 PM",
       "mat": "13",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782905",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "72",
-      "scheduled_at": "2026-12-12T01:31:00Z"
+      "scheduled_at": "2026-12-12T01:38:00Z"
     },
     {
       "competition_id": "3033",
@@ -120811,14 +121051,14 @@
       "name": "Benjamin-Christian Clasens",
       "team": "Brussels Brazilian Jiu-Jitsu Academy",
       "bracket": "Brown / Master 2 / Male / Open Class",
-      "time": "05:17 PM",
+      "time": "05:24 PM",
       "mat": "13",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782905",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "70",
-      "scheduled_at": "2026-12-12T01:17:00Z"
+      "scheduled_at": "2026-12-12T01:24:00Z"
     },
     {
       "competition_id": "3033",
@@ -120827,14 +121067,14 @@
       "name": "Carlos Alberto Barragan Morales",
       "team": "Cascao Jiu-Jitsu",
       "bracket": "Brown / Master 2 / Male / Open Class",
-      "time": "05:10 PM",
+      "time": "05:17 PM",
       "mat": "13",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782905",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "69",
-      "scheduled_at": "2026-12-12T01:10:00Z"
+      "scheduled_at": "2026-12-12T01:17:00Z"
     },
     {
       "competition_id": "3033",
@@ -120843,14 +121083,30 @@
       "name": "Christopher Joseph Galliher",
       "team": "Daniel Gracie Team Cohi",
       "bracket": "Brown / Master 2 / Male / Open Class",
-      "time": "05:12 PM",
+      "time": "05:07 PM",
+      "mat": "14",
+      "day": "Fri",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782905",
+      "time_type": "listed fight",
+      "result": "WIN",
+      "fight_number": "65",
+      "scheduled_at": "2026-12-12T01:07:00Z"
+    },
+    {
+      "competition_id": "3033",
+      "competition_name": "World IBJJF Jiu-Jitsu No-Gi Championship 2026",
+      "date": "",
+      "name": "Christopher Joseph Galliher",
+      "team": "Daniel Gracie Team Cohi",
+      "bracket": "Brown / Master 2 / Male / Open Class",
+      "time": "05:22 PM",
       "mat": "14",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782905",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "65",
-      "scheduled_at": "2026-12-12T01:12:00Z"
+      "fight_number": "67",
+      "scheduled_at": "2026-12-12T01:22:00Z"
     },
     {
       "competition_id": "3033",
@@ -120864,7 +121120,7 @@
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782905",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "64",
       "scheduled_at": "2026-12-12T01:05:00Z"
     },
@@ -120875,14 +121131,14 @@
       "name": "Lorenzo Maximilian Fitzgerald",
       "team": "Gianeis - The Lab Oteri BJJ",
       "bracket": "Brown / Master 2 / Male / Open Class",
-      "time": "05:24 PM",
+      "time": "05:31 PM",
       "mat": "13",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782905",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "71",
-      "scheduled_at": "2026-12-12T01:24:00Z"
+      "scheduled_at": "2026-12-12T01:31:00Z"
     },
     {
       "competition_id": "3033",
@@ -120911,9 +121167,25 @@
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782905",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "64",
       "scheduled_at": "2026-12-12T01:05:00Z"
+    },
+    {
+      "competition_id": "3033",
+      "competition_name": "World IBJJF Jiu-Jitsu No-Gi Championship 2026",
+      "date": "",
+      "name": "Stephen Joseph Riordan 5th",
+      "team": "One Way Martial Arts",
+      "bracket": "Brown / Master 2 / Male / Open Class",
+      "time": "05:11 PM",
+      "mat": "14",
+      "day": "Fri",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782905",
+      "time_type": "listed fight",
+      "result": "",
+      "fight_number": "66",
+      "scheduled_at": "2026-12-12T01:11:00Z"
     },
     {
       "competition_id": "3033",
@@ -120922,14 +121194,14 @@
       "name": "Kenney Huang",
       "team": "Pablo Silva BJJ",
       "bracket": "Brown / Master 2 / Male / Open Class",
-      "time": "05:26 PM",
+      "time": "05:22 PM",
       "mat": "14",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782905",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "67",
-      "scheduled_at": "2026-12-12T01:26:00Z"
+      "scheduled_at": "2026-12-12T01:22:00Z"
     },
     {
       "competition_id": "3033",
@@ -120953,14 +121225,14 @@
       "name": "Christopher R Bartley",
       "team": "Pedigo Submission Fighting",
       "bracket": "Brown / Master 2 / Male / Open Class",
-      "time": "05:10 PM",
+      "time": "05:17 PM",
       "mat": "13",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782905",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "69",
-      "scheduled_at": "2026-12-12T01:10:00Z"
+      "scheduled_at": "2026-12-12T01:17:00Z"
     },
     {
       "competition_id": "3033",
@@ -120969,14 +121241,14 @@
       "name": "Brian Daniel Baker",
       "team": "PNW Vanguard Brazilian Jiu-Jitsu",
       "bracket": "Brown / Master 2 / Male / Open Class",
-      "time": "05:17 PM",
+      "time": "05:24 PM",
       "mat": "13",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782905",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "70",
-      "scheduled_at": "2026-12-12T01:17:00Z"
+      "scheduled_at": "2026-12-12T01:24:00Z"
     },
     {
       "competition_id": "3033",
@@ -120985,14 +121257,14 @@
       "name": "Sergio Nicolas Ramos Lopez",
       "team": "R1NG BJJ",
       "bracket": "Brown / Master 2 / Male / Open Class",
-      "time": "05:12 PM",
+      "time": "05:07 PM",
       "mat": "14",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782905",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "65",
-      "scheduled_at": "2026-12-12T01:12:00Z"
+      "scheduled_at": "2026-12-12T01:07:00Z"
     },
     {
       "competition_id": "3033",
@@ -124814,14 +125086,30 @@
       "name": "Alyssa A. Hall",
       "team": "Brasa CTA",
       "bracket": "Brown / Master 2 / Female / Open Class",
-      "time": "05:12 PM",
+      "time": "05:10 PM",
       "mat": "20",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782929",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "67",
-      "scheduled_at": "2026-12-12T01:12:00Z"
+      "scheduled_at": "2026-12-12T01:10:00Z"
+    },
+    {
+      "competition_id": "3033",
+      "competition_name": "World IBJJF Jiu-Jitsu No-Gi Championship 2026",
+      "date": "",
+      "name": "Alyssa A. Hall",
+      "team": "Brasa CTA",
+      "bracket": "Brown / Master 2 / Female / Open Class",
+      "time": "05:43 PM",
+      "mat": "19",
+      "day": "Fri",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782929",
+      "time_type": "listed fight",
+      "result": "",
+      "fight_number": "73",
+      "scheduled_at": "2026-12-12T01:43:00Z"
     },
     {
       "competition_id": "3033",
@@ -124861,14 +125149,14 @@
       "name": "Ashley Christina Greer",
       "team": "Carlson Gracie Team",
       "bracket": "Brown / Master 2 / Female / Open Class",
-      "time": "05:12 PM",
+      "time": "05:10 PM",
       "mat": "20",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782929",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "67",
-      "scheduled_at": "2026-12-12T01:12:00Z"
+      "scheduled_at": "2026-12-12T01:10:00Z"
     },
     {
       "competition_id": "3033",
@@ -124892,14 +125180,14 @@
       "name": "Rebecca Anne Reuben",
       "team": "Double Five",
       "bracket": "Brown / Master 2 / Female / Open Class",
-      "time": "05:28 PM",
+      "time": "05:29 PM",
       "mat": "19",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782929",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "71",
-      "scheduled_at": "2026-12-12T01:28:00Z"
+      "scheduled_at": "2026-12-12T01:29:00Z"
     },
     {
       "competition_id": "3033",
@@ -124959,9 +125247,25 @@
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782929",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "67",
       "scheduled_at": "2026-12-12T00:59:00Z"
+    },
+    {
+      "competition_id": "3033",
+      "competition_name": "World IBJJF Jiu-Jitsu No-Gi Championship 2026",
+      "date": "",
+      "name": "Lindsay Gail Orr",
+      "team": "Equal Association",
+      "bracket": "Brown / Master 2 / Female / Open Class",
+      "time": "05:36 PM",
+      "mat": "19",
+      "day": "Fri",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782929",
+      "time_type": "listed fight",
+      "result": "",
+      "fight_number": "72",
+      "scheduled_at": "2026-12-12T01:36:00Z"
     },
     {
       "competition_id": "3033",
@@ -124990,7 +125294,7 @@
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782929",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "67",
       "scheduled_at": "2026-12-12T00:59:00Z"
     },
@@ -125047,14 +125351,14 @@
       "name": "Camelia Remini",
       "team": "Seraphim Jiu-Jitsu",
       "bracket": "Brown / Master 2 / Female / Open Class",
-      "time": "05:07 PM",
+      "time": "05:06 PM",
       "mat": "19",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782929",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "68",
-      "scheduled_at": "2026-12-12T01:07:00Z"
+      "scheduled_at": "2026-12-12T01:06:00Z"
     },
     {
       "competition_id": "3033",
@@ -125063,14 +125367,30 @@
       "name": "Kimberly Morgan Knipe",
       "team": "Telari",
       "bracket": "Brown / Master 2 / Female / Open Class",
-      "time": "05:07 PM",
+      "time": "05:06 PM",
+      "mat": "19",
+      "day": "Fri",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782929",
+      "time_type": "listed fight",
+      "result": "WIN",
+      "fight_number": "68",
+      "scheduled_at": "2026-12-12T01:06:00Z"
+    },
+    {
+      "competition_id": "3033",
+      "competition_name": "World IBJJF Jiu-Jitsu No-Gi Championship 2026",
+      "date": "",
+      "name": "Kimberly Morgan Knipe",
+      "team": "Telari",
+      "bracket": "Brown / Master 2 / Female / Open Class",
+      "time": "05:29 PM",
       "mat": "19",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782929",
       "time_type": "listed fight",
       "result": "",
-      "fight_number": "68",
-      "scheduled_at": "2026-12-12T01:07:00Z"
+      "fight_number": "71",
+      "scheduled_at": "2026-12-12T01:29:00Z"
     },
     {
       "competition_id": "3033",
@@ -125179,14 +125499,14 @@
       "name": "Joseph D Lienhard",
       "team": "Brasa CTA",
       "bracket": "Brown / Master 5 / Male / Open Class",
-      "time": "05:19 PM",
+      "time": "05:17 PM",
       "mat": "18",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782914",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "68",
-      "scheduled_at": "2026-12-12T01:19:00Z"
+      "scheduled_at": "2026-12-12T01:17:00Z"
     },
     {
       "competition_id": "3033",
@@ -125241,14 +125561,14 @@
       "name": "Robert Lee Frye",
       "team": "Gracie Barra",
       "bracket": "Brown / Master 5 / Male / Open Class",
-      "time": "05:12 PM",
+      "time": "05:10 PM",
       "mat": "18",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782914",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "67",
-      "scheduled_at": "2026-12-12T01:12:00Z"
+      "scheduled_at": "2026-12-12T01:10:00Z"
     },
     {
       "competition_id": "3033",
@@ -125257,14 +125577,14 @@
       "name": "Tony Santo Russo",
       "team": "Inicio Jiu-Jitsu",
       "bracket": "Brown / Master 5 / Male / Open Class",
-      "time": "05:26 PM",
+      "time": "05:24 PM",
       "mat": "18",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782914",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "69",
-      "scheduled_at": "2026-12-12T01:26:00Z"
+      "scheduled_at": "2026-12-12T01:24:00Z"
     },
     {
       "competition_id": "3033",
@@ -125319,14 +125639,14 @@
       "name": "John Thomas Walsh",
       "team": "Six Blades Jiu-Jitsu",
       "bracket": "Brown / Master 5 / Male / Open Class",
-      "time": "05:19 PM",
+      "time": "05:17 PM",
       "mat": "18",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782914",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "68",
-      "scheduled_at": "2026-12-12T01:19:00Z"
+      "scheduled_at": "2026-12-12T01:17:00Z"
     },
     {
       "competition_id": "3033",
@@ -125412,14 +125732,14 @@
       "name": "Marcus Colby Stokes",
       "team": "XCMMA",
       "bracket": "Brown / Master 5 / Male / Open Class",
-      "time": "05:12 PM",
+      "time": "05:10 PM",
       "mat": "18",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782914",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "67",
-      "scheduled_at": "2026-12-12T01:12:00Z"
+      "scheduled_at": "2026-12-12T01:10:00Z"
     },
     {
       "competition_id": "3033",
@@ -128993,6 +129313,22 @@
       "date": "",
       "name": "Anthony Javier Kemmitzer",
       "team": "Campeão United Jiu-Jitsu",
+      "bracket": "Blue / Master 6 / Male / Open Class",
+      "time": "",
+      "mat": "",
+      "day": "",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782915",
+      "time_type": "completed result without published time",
+      "result": "BYE",
+      "fight_number": "",
+      "placement": 1
+    },
+    {
+      "competition_id": "3033",
+      "competition_name": "World IBJJF Jiu-Jitsu No-Gi Championship 2026",
+      "date": "",
+      "name": "Anthony Javier Kemmitzer",
+      "team": "Campeão United Jiu-Jitsu",
       "bracket": "Blue / Master 6 / Male / Super Heavy (215.00lb)",
       "time": "04:03 PM",
       "mat": "10",
@@ -131102,9 +131438,25 @@
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782892",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "66",
       "scheduled_at": "2026-12-12T01:05:00Z"
+    },
+    {
+      "competition_id": "3033",
+      "competition_name": "World IBJJF Jiu-Jitsu No-Gi Championship 2026",
+      "date": "",
+      "name": "Shantelle J Thompson",
+      "team": "Dominance",
+      "bracket": "Black / Master 3 / Female / Open Class",
+      "time": "05:22 PM",
+      "mat": "19",
+      "day": "Fri",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782892",
+      "time_type": "listed fight",
+      "result": "",
+      "fight_number": "70",
+      "scheduled_at": "2026-12-12T01:22:00Z"
     },
     {
       "competition_id": "3033",
@@ -131129,14 +131481,14 @@
       "name": "Kimberly Ann Bowser",
       "team": "EDJ School of Jiu-Jitsu",
       "bracket": "Black / Master 3 / Female / Open Class",
-      "time": "05:14 PM",
+      "time": "05:13 PM",
       "mat": "19",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782892",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "69",
-      "scheduled_at": "2026-12-12T01:14:00Z"
+      "scheduled_at": "2026-12-12T01:13:00Z"
     },
     {
       "competition_id": "3033",
@@ -131212,7 +131564,7 @@
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782892",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "66",
       "scheduled_at": "2026-12-12T01:05:00Z"
     },
@@ -131380,14 +131732,14 @@
       "name": "Carly Michael Rangel",
       "team": "Zenith BJJ",
       "bracket": "Black / Master 3 / Female / Open Class",
-      "time": "05:14 PM",
+      "time": "05:13 PM",
       "mat": "19",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782892",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "69",
-      "scheduled_at": "2026-12-12T01:14:00Z"
+      "scheduled_at": "2026-12-12T01:13:00Z"
     },
     {
       "competition_id": "3033",
@@ -136311,8 +136663,9 @@
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782653",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "65",
+      "placement": 2,
       "scheduled_at": "2026-12-12T01:07:00Z"
     },
     {
@@ -136343,8 +136696,9 @@
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782653",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "65",
+      "placement": 1,
       "scheduled_at": "2026-12-12T01:07:00Z"
     },
     {
@@ -137416,14 +137770,14 @@
       "name": "Michael E. Mitrowski",
       "team": "Gracie Barra",
       "bracket": "Brown / Master 7 / Male / Open Class",
-      "time": "05:19 PM",
+      "time": "05:22 PM",
       "mat": "15",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782920",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "66",
-      "scheduled_at": "2026-12-12T01:19:00Z"
+      "scheduled_at": "2026-12-12T01:22:00Z"
     },
     {
       "competition_id": "3033",
@@ -137437,9 +137791,25 @@
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782920",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "64",
       "scheduled_at": "2026-12-12T01:05:00Z"
+    },
+    {
+      "competition_id": "3033",
+      "competition_name": "World IBJJF Jiu-Jitsu No-Gi Championship 2026",
+      "date": "",
+      "name": "Rance Hesketh",
+      "team": "Saitama Jiu-Jitsu Team Portugal",
+      "bracket": "Brown / Master 7 / Male / Open Class",
+      "time": "05:22 PM",
+      "mat": "15",
+      "day": "Fri",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782920",
+      "time_type": "listed fight",
+      "result": "",
+      "fight_number": "66",
+      "scheduled_at": "2026-12-12T01:22:00Z"
     },
     {
       "competition_id": "3033",
@@ -137453,9 +137823,25 @@
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782920",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "64",
       "scheduled_at": "2026-12-12T01:05:00Z"
+    },
+    {
+      "competition_id": "3033",
+      "competition_name": "World IBJJF Jiu-Jitsu No-Gi Championship 2026",
+      "date": "",
+      "name": "Eric Anthony Graham",
+      "team": "Six Blades Jiu-Jitsu",
+      "bracket": "Brown / Master 7 / Male / Open Class",
+      "time": "05:29 PM",
+      "mat": "15",
+      "day": "Fri",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782920",
+      "time_type": "listed fight",
+      "result": "",
+      "fight_number": "67",
+      "scheduled_at": "2026-12-12T01:29:00Z"
     },
     {
       "competition_id": "3033",
