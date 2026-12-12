@@ -38,7 +38,7 @@
       "event_end_date": "2026-12-11"
     }
   ],
-  "updated_at": "2026-12-12T02:53:34.460732+00:00",
+  "updated_at": "2026-12-12T03:03:31.125326+00:00",
   "athletes": [
     {
       "competition_id": "3033",
@@ -101788,6 +101788,7 @@
       "time_type": "listed fight",
       "result": "LOSS",
       "fight_number": "73",
+      "placement": 3,
       "scheduled_at": "2026-12-12T02:24:00Z"
     },
     {
@@ -101813,14 +101814,15 @@
       "name": "John Robert Christian",
       "team": "Big Brothers",
       "bracket": "Purple / Master 4 / Male / Open Class",
-      "time": "06:35 PM",
+      "time": "06:41 PM",
       "mat": "11",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782910",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "75",
-      "scheduled_at": "2026-12-12T02:35:00Z"
+      "placement": 1,
+      "scheduled_at": "2026-12-12T02:41:00Z"
     },
     {
       "competition_id": "3033",
@@ -101908,14 +101910,15 @@
       "name": "Peter Alan Wisniewski",
       "team": "Lotus Club Arizona",
       "bracket": "Purple / Master 4 / Male / Open Class",
-      "time": "06:35 PM",
+      "time": "06:41 PM",
       "mat": "11",
       "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782910",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "75",
-      "scheduled_at": "2026-12-12T02:35:00Z"
+      "placement": 2,
+      "scheduled_at": "2026-12-12T02:41:00Z"
     },
     {
       "competition_id": "3033",
@@ -101947,6 +101950,7 @@
       "time_type": "listed fight",
       "result": "LOSS",
       "fight_number": "73",
+      "placement": 3,
       "scheduled_at": "2026-12-12T02:33:00Z"
     },
     {
