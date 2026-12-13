@@ -38,7 +38,7 @@
       "event_end_date": "2026-12-11"
     }
   ],
-  "updated_at": "2026-12-13T20:43:44.187201+00:00",
+  "updated_at": "2026-12-13T20:53:37.165832+00:00",
   "athletes": [
     {
       "competition_id": "3033",
@@ -175497,15 +175497,14 @@
       "name": "Zion Chun Ko",
       "team": "Alliance",
       "bracket": "Grey / Junior 2 / Male / Light Feather (73.60lb)",
-      "time": "01:59 PM",
-      "mat": "25",
-      "day": "Fri",
+      "time": "",
+      "mat": "",
+      "day": "",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3381/categories/2989078",
-      "time_type": "listed fight",
+      "time_type": "completed result without published time",
       "result": "LOSS",
-      "fight_number": "61",
-      "placement": 2,
-      "scheduled_at": "2026-12-11T21:59:00Z"
+      "fight_number": "",
+      "placement": 2
     },
     {
       "competition_id": "3381",
@@ -175514,15 +175513,14 @@
       "name": "Mateo Galicia Arredondo",
       "team": "Rafael Conti - West Coast Jiu-Jitsu",
       "bracket": "Grey / Junior 2 / Male / Light Feather (73.60lb)",
-      "time": "01:59 PM",
-      "mat": "25",
-      "day": "Fri",
+      "time": "",
+      "mat": "",
+      "day": "",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3381/categories/2989078",
-      "time_type": "listed fight",
+      "time_type": "completed result without published time",
       "result": "WIN",
-      "fight_number": "61",
-      "placement": 1,
-      "scheduled_at": "2026-12-11T21:59:00Z"
+      "fight_number": "",
+      "placement": 1
     },
     {
       "competition_id": "3381",
