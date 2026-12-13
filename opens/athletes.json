@@ -38,7 +38,7 @@
       "event_end_date": "2026-12-11"
     }
   ],
-  "updated_at": "2026-12-13T18:23:34.760856+00:00",
+  "updated_at": "2026-12-13T18:33:36.150556+00:00",
   "athletes": [
     {
       "competition_id": "3033",
@@ -165462,14 +165462,14 @@
       "name": "John Bertus Kennedy",
       "team": "Gracie Barra",
       "bracket": "Black / Master 6 / Male / Ultra Heavy",
-      "time": "12:03 PM",
-      "mat": "4",
-      "day": "Sat",
+      "time": "",
+      "mat": "",
+      "day": "",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782780",
-      "time_type": "listed fight",
-      "result": "WIN",
-      "fight_number": "26",
-      "scheduled_at": "2026-12-12T20:03:00Z"
+      "time_type": "completed result without published time",
+      "result": "LOSS",
+      "fight_number": "",
+      "placement": 2
     },
     {
       "competition_id": "3033",
@@ -165478,15 +165478,13 @@
       "name": "John Bertus Kennedy",
       "team": "Gracie Barra",
       "bracket": "Black / Master 6 / Male / Ultra Heavy",
-      "time": "12:28 PM",
-      "mat": "4",
-      "day": "Sat",
+      "time": "",
+      "mat": "",
+      "day": "",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782780",
-      "time_type": "listed fight",
-      "result": "LOSS",
-      "fight_number": "30",
-      "placement": 2,
-      "scheduled_at": "2026-12-12T20:28:00Z"
+      "time_type": "completed result without published time",
+      "result": "WIN",
+      "fight_number": ""
     },
     {
       "competition_id": "3033",
@@ -165495,14 +165493,14 @@
       "name": "Christopher Earl Howe",
       "team": "McVicker's BJJ",
       "bracket": "Black / Master 6 / Male / Ultra Heavy",
-      "time": "11:40 AM",
-      "mat": "4",
-      "day": "Sat",
+      "time": "",
+      "mat": "",
+      "day": "",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782780",
-      "time_type": "listed fight",
+      "time_type": "completed result without published time",
       "result": "WIN",
-      "fight_number": "23",
-      "scheduled_at": "2026-12-12T19:40:00Z"
+      "fight_number": "",
+      "placement": 1
     },
     {
       "competition_id": "3033",
@@ -165511,15 +165509,13 @@
       "name": "Christopher Earl Howe",
       "team": "McVicker's BJJ",
       "bracket": "Black / Master 6 / Male / Ultra Heavy",
-      "time": "12:28 PM",
-      "mat": "4",
-      "day": "Sat",
+      "time": "",
+      "mat": "",
+      "day": "",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782780",
-      "time_type": "listed fight",
+      "time_type": "completed result without published time",
       "result": "WIN",
-      "fight_number": "30",
-      "placement": 1,
-      "scheduled_at": "2026-12-12T20:28:00Z"
+      "fight_number": ""
     },
     {
       "competition_id": "3033",
@@ -165528,14 +165524,13 @@
       "name": "Onsomu Momanyi Tengeri",
       "team": "OT Grapplers Crew",
       "bracket": "Black / Master 6 / Male / Ultra Heavy",
-      "time": "11:40 AM",
-      "mat": "4",
-      "day": "Sat",
+      "time": "",
+      "mat": "",
+      "day": "",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782780",
-      "time_type": "listed fight",
+      "time_type": "completed result without published time",
       "result": "LOSS",
-      "fight_number": "23",
-      "scheduled_at": "2026-12-12T19:40:00Z"
+      "fight_number": ""
     },
     {
       "competition_id": "3033",
@@ -165544,14 +165539,13 @@
       "name": "Onsomu Momanyi Tengeri",
       "team": "OT Grapplers Crew",
       "bracket": "Black / Master 6 / Male / Ultra Heavy",
-      "time": "12:03 PM",
-      "mat": "4",
-      "day": "Sat",
+      "time": "",
+      "mat": "",
+      "day": "",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782780",
-      "time_type": "listed fight",
+      "time_type": "completed result without published time",
       "result": "LOSS",
-      "fight_number": "26",
-      "scheduled_at": "2026-12-12T20:03:00Z"
+      "fight_number": ""
     },
     {
       "competition_id": "3033",
