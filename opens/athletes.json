@@ -38,7 +38,7 @@
       "event_end_date": "2026-12-11"
     }
   ],
-  "updated_at": "2026-12-13T02:23:35.523665+00:00",
+  "updated_at": "2026-12-13T02:33:37.290976+00:00",
   "athletes": [
     {
       "competition_id": "3033",
@@ -27864,14 +27864,14 @@
       "name": "James Earl McLin",
       "team": "10th Planet Jiu Jitsu",
       "bracket": "Blue / Master 6 / Male / Heavy (202.00lb)",
-      "time": "",
-      "mat": "",
-      "day": "",
+      "time": "03:29 PM",
+      "mat": "1",
+      "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782769",
-      "time_type": "completed result without published time",
-      "result": "LOSS",
-      "fight_number": "",
-      "placement": 2
+      "time_type": "listed fight",
+      "result": "WIN",
+      "fight_number": "49",
+      "scheduled_at": "2026-12-11T23:29:00Z"
     },
     {
       "competition_id": "3033",
@@ -27880,13 +27880,15 @@
       "name": "James Earl McLin",
       "team": "10th Planet Jiu Jitsu",
       "bracket": "Blue / Master 6 / Male / Heavy (202.00lb)",
-      "time": "",
-      "mat": "",
-      "day": "",
+      "time": "04:02 PM",
+      "mat": "1",
+      "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782769",
-      "time_type": "completed result without published time",
-      "result": "WIN",
-      "fight_number": ""
+      "time_type": "listed fight",
+      "result": "LOSS",
+      "fight_number": "56",
+      "placement": 2,
+      "scheduled_at": "2026-12-12T00:02:00Z"
     },
     {
       "competition_id": "3033",
@@ -27895,13 +27897,14 @@
       "name": "James Patrick Hensley Jr",
       "team": "Barradas Brothers BJJ",
       "bracket": "Blue / Master 6 / Male / Heavy (202.00lb)",
-      "time": "",
-      "mat": "",
-      "day": "",
+      "time": "03:29 PM",
+      "mat": "1",
+      "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782769",
-      "time_type": "completed result without published time",
+      "time_type": "listed fight",
       "result": "LOSS",
-      "fight_number": ""
+      "fight_number": "49",
+      "scheduled_at": "2026-12-11T23:29:00Z"
     },
     {
       "competition_id": "3033",
@@ -27910,13 +27913,14 @@
       "name": "James Patrick Hensley Jr",
       "team": "Barradas Brothers BJJ",
       "bracket": "Blue / Master 6 / Male / Heavy (202.00lb)",
-      "time": "",
-      "mat": "",
-      "day": "",
+      "time": "03:50 PM",
+      "mat": "1",
+      "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782769",
-      "time_type": "completed result without published time",
+      "time_type": "listed fight",
       "result": "LOSS",
-      "fight_number": ""
+      "fight_number": "54",
+      "scheduled_at": "2026-12-11T23:50:00Z"
     },
     {
       "competition_id": "3033",
@@ -27925,14 +27929,14 @@
       "name": "Jeffery E. Anderson",
       "team": "SAS Team",
       "bracket": "Blue / Master 6 / Male / Heavy (202.00lb)",
-      "time": "",
-      "mat": "",
-      "day": "",
+      "time": "03:50 PM",
+      "mat": "1",
+      "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782769",
-      "time_type": "completed result without published time",
+      "time_type": "listed fight",
       "result": "WIN",
-      "fight_number": "",
-      "placement": 1
+      "fight_number": "54",
+      "scheduled_at": "2026-12-11T23:50:00Z"
     },
     {
       "competition_id": "3033",
@@ -27941,13 +27945,15 @@
       "name": "Jeffery E. Anderson",
       "team": "SAS Team",
       "bracket": "Blue / Master 6 / Male / Heavy (202.00lb)",
-      "time": "",
-      "mat": "",
-      "day": "",
+      "time": "04:02 PM",
+      "mat": "1",
+      "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782769",
-      "time_type": "completed result without published time",
+      "time_type": "listed fight",
       "result": "WIN",
-      "fight_number": ""
+      "fight_number": "56",
+      "placement": 1,
+      "scheduled_at": "2026-12-12T00:02:00Z"
     },
     {
       "competition_id": "3033",
@@ -88186,6 +88192,7 @@
       "time_type": "listed fight",
       "result": "LOSS",
       "fight_number": "59",
+      "placement": 3,
       "scheduled_at": "2026-12-13T01:17:00Z"
     },
     {
@@ -88258,14 +88265,15 @@
       "name": "Anthony Lee",
       "team": "Cicero Costha Internacional",
       "bracket": "Blue / Juvenile 1 / Male / Open Class Heavy",
-      "time": "06:00 PM",
+      "time": "06:11 PM",
       "mat": "17",
       "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782946",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "59",
-      "scheduled_at": "2026-12-13T02:00:00Z"
+      "placement": 2,
+      "scheduled_at": "2026-12-13T02:11:00Z"
     },
     {
       "competition_id": "3033",
@@ -88313,6 +88321,7 @@
       "time_type": "listed fight",
       "result": "LOSS",
       "fight_number": "58",
+      "placement": 3,
       "scheduled_at": "2026-12-13T01:50:00Z"
     },
     {
@@ -88370,14 +88379,15 @@
       "name": "Nicholas Yasuto Nakanishi",
       "team": "Gracie Barra",
       "bracket": "Blue / Juvenile 1 / Male / Open Class Heavy",
-      "time": "06:00 PM",
+      "time": "06:11 PM",
       "mat": "17",
       "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782946",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "59",
-      "scheduled_at": "2026-12-13T02:00:00Z"
+      "placement": 1,
+      "scheduled_at": "2026-12-13T02:11:00Z"
     },
     {
       "competition_id": "3033",
@@ -89910,6 +89920,7 @@
       "time_type": "listed fight",
       "result": "LOSS",
       "fight_number": "75",
+      "placement": 3,
       "scheduled_at": "2026-12-13T02:05:00Z"
     },
     {
@@ -89942,6 +89953,7 @@
       "time_type": "listed fight",
       "result": "LOSS",
       "fight_number": "74",
+      "placement": 3,
       "scheduled_at": "2026-12-13T01:52:00Z"
     },
     {
@@ -89999,14 +90011,15 @@
       "name": "Celena Misty Wood",
       "team": "Pacific Top Team Vernon",
       "bracket": "Blue / Master 3 / Female / Open Class",
-      "time": "06:10 PM",
+      "time": "06:16 PM",
       "mat": "10",
       "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782930",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "76",
-      "scheduled_at": "2026-12-13T02:10:00Z"
+      "placement": 1,
+      "scheduled_at": "2026-12-13T02:16:00Z"
     },
     {
       "competition_id": "3033",
@@ -90031,14 +90044,15 @@
       "name": "Kimberly Erin Beckwith",
       "team": "Pedigo Submission Fighting",
       "bracket": "Blue / Master 3 / Female / Open Class",
-      "time": "06:10 PM",
+      "time": "06:16 PM",
       "mat": "10",
       "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782930",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "76",
-      "scheduled_at": "2026-12-13T02:10:00Z"
+      "placement": 2,
+      "scheduled_at": "2026-12-13T02:16:00Z"
     },
     {
       "competition_id": "3033",
@@ -99890,9 +99904,25 @@
       "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782927",
       "time_type": "listed fight",
-      "result": "",
+      "result": "WIN",
       "fight_number": "63",
       "scheduled_at": "2026-12-13T02:13:00Z"
+    },
+    {
+      "competition_id": "3033",
+      "competition_name": "World IBJJF Jiu-Jitsu No-Gi Championship 2026",
+      "date": "",
+      "name": "Vanida Vongdeuane",
+      "team": "Inicio Jiu-Jitsu",
+      "bracket": "Blue / Master 2 / Female / Open Class",
+      "time": "06:20 PM",
+      "mat": "21",
+      "day": "Sat",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782927",
+      "time_type": "listed fight",
+      "result": "",
+      "fight_number": "64",
+      "scheduled_at": "2026-12-13T02:20:00Z"
     },
     {
       "competition_id": "3033",
@@ -99932,14 +99962,14 @@
       "name": "Christina Danielle Toone",
       "team": "Lotus Club Arizona",
       "bracket": "Blue / Master 2 / Female / Open Class",
-      "time": "06:22 PM",
+      "time": "06:20 PM",
       "mat": "21",
       "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782927",
       "time_type": "listed fight",
       "result": "",
       "fight_number": "64",
-      "scheduled_at": "2026-12-13T02:22:00Z"
+      "scheduled_at": "2026-12-13T02:20:00Z"
     },
     {
       "competition_id": "3033",
@@ -99999,7 +100029,7 @@
       "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782927",
       "time_type": "listed fight",
-      "result": "",
+      "result": "LOSS",
       "fight_number": "63",
       "scheduled_at": "2026-12-13T02:13:00Z"
     },
