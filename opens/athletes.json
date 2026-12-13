@@ -38,7 +38,7 @@
       "event_end_date": "2026-12-11"
     }
   ],
-  "updated_at": "2026-12-13T03:53:35.334579+00:00",
+  "updated_at": "2026-12-13T04:03:37.164289+00:00",
   "athletes": [
     {
       "competition_id": "3033",
@@ -176960,14 +176960,14 @@
       "name": "Arron David Lider",
       "team": "American Top Team Portland",
       "bracket": "Yellow / Teen 1 / Male / Light Feather (89.00lb)",
-      "time": "09:50 AM",
-      "mat": "25",
-      "day": "Fri",
+      "time": "",
+      "mat": "",
+      "day": "",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3381/categories/2989188",
-      "time_type": "listed fight",
+      "time_type": "completed result without published time",
       "result": "WIN",
-      "fight_number": "3",
-      "scheduled_at": "2026-12-11T17:50:00Z"
+      "fight_number": "",
+      "placement": 1
     },
     {
       "competition_id": "3381",
@@ -176976,15 +176976,13 @@
       "name": "Arron David Lider",
       "team": "American Top Team Portland",
       "bracket": "Yellow / Teen 1 / Male / Light Feather (89.00lb)",
-      "time": "09:55 AM",
-      "mat": "25",
-      "day": "Fri",
+      "time": "",
+      "mat": "",
+      "day": "",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3381/categories/2989188",
-      "time_type": "listed fight",
+      "time_type": "completed result without published time",
       "result": "WIN",
-      "fight_number": "6",
-      "placement": 1,
-      "scheduled_at": "2026-12-11T17:55:00Z"
+      "fight_number": ""
     },
     {
       "competition_id": "3381",
@@ -176993,14 +176991,13 @@
       "name": "Jun Klahanh Siphan",
       "team": "Ares BJJ",
       "bracket": "Yellow / Teen 1 / Male / Light Feather (89.00lb)",
-      "time": "09:50 AM",
-      "mat": "25",
-      "day": "Fri",
+      "time": "",
+      "mat": "",
+      "day": "",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3381/categories/2989188",
-      "time_type": "listed fight",
+      "time_type": "completed result without published time",
       "result": "LOSS",
-      "fight_number": "3",
-      "scheduled_at": "2026-12-11T17:50:00Z"
+      "fight_number": ""
     },
     {
       "competition_id": "3381",
@@ -177009,31 +177006,14 @@
       "name": "Radin Gharibijarzeh",
       "team": "Unit One Jiu-Jitsu",
       "bracket": "Yellow / Teen 1 / Male / Light Feather (89.00lb)",
-      "time": "09:50 AM",
-      "mat": "25",
-      "day": "Fri",
+      "time": "",
+      "mat": "",
+      "day": "",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3381/categories/2989188",
-      "time_type": "listed fight",
-      "result": "WIN",
-      "fight_number": "5",
-      "scheduled_at": "2026-12-11T17:50:00Z"
-    },
-    {
-      "competition_id": "3381",
-      "competition_name": "Kids International IBJJF Jiu-Jitsu Championship - Las Vegas 2026",
-      "date": "",
-      "name": "Radin Gharibijarzeh",
-      "team": "Unit One Jiu-Jitsu",
-      "bracket": "Yellow / Teen 1 / Male / Light Feather (89.00lb)",
-      "time": "09:55 AM",
-      "mat": "25",
-      "day": "Fri",
-      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3381/categories/2989188",
-      "time_type": "listed fight",
+      "time_type": "completed result without published time",
       "result": "LOSS",
-      "fight_number": "6",
-      "placement": 2,
-      "scheduled_at": "2026-12-11T17:55:00Z"
+      "fight_number": "",
+      "placement": 2
     },
     {
       "competition_id": "3381",
