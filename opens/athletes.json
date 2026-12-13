@@ -38,7 +38,7 @@
       "event_end_date": "2026-12-11"
     }
   ],
-  "updated_at": "2026-12-13T12:43:38.071044+00:00",
+  "updated_at": "2026-12-13T12:53:38.764133+00:00",
   "athletes": [
     {
       "competition_id": "3033",
@@ -151117,14 +151117,14 @@
       "name": "Timothy Stephen Church",
       "team": "Brazilian Top Team",
       "bracket": "Black / Master 6 / Male / Super Heavy (215.00lb)",
-      "time": "",
-      "mat": "",
-      "day": "",
+      "time": "12:13 PM",
+      "mat": "3",
+      "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782776",
-      "time_type": "completed result without published time",
-      "result": "LOSS",
-      "fight_number": "",
-      "placement": 2
+      "time_type": "listed fight",
+      "result": "WIN",
+      "fight_number": "26",
+      "scheduled_at": "2026-12-12T20:13:00Z"
     },
     {
       "competition_id": "3033",
@@ -151133,13 +151133,15 @@
       "name": "Timothy Stephen Church",
       "team": "Brazilian Top Team",
       "bracket": "Black / Master 6 / Male / Super Heavy (215.00lb)",
-      "time": "",
-      "mat": "",
-      "day": "",
+      "time": "12:35 PM",
+      "mat": "3",
+      "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782776",
-      "time_type": "completed result without published time",
-      "result": "WIN",
-      "fight_number": ""
+      "time_type": "listed fight",
+      "result": "LOSS",
+      "fight_number": "30",
+      "placement": 2,
+      "scheduled_at": "2026-12-12T20:35:00Z"
     },
     {
       "competition_id": "3033",
@@ -151148,14 +151150,14 @@
       "name": "Duncan Edward Beatty",
       "team": "Calasans BJJ International",
       "bracket": "Black / Master 6 / Male / Super Heavy (215.00lb)",
-      "time": "",
-      "mat": "",
-      "day": "",
+      "time": "11:51 AM",
+      "mat": "3",
+      "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782776",
-      "time_type": "completed result without published time",
+      "time_type": "listed fight",
       "result": "WIN",
-      "fight_number": "",
-      "placement": 1
+      "fight_number": "23",
+      "scheduled_at": "2026-12-12T19:51:00Z"
     },
     {
       "competition_id": "3033",
@@ -151164,13 +151166,15 @@
       "name": "Duncan Edward Beatty",
       "team": "Calasans BJJ International",
       "bracket": "Black / Master 6 / Male / Super Heavy (215.00lb)",
-      "time": "",
-      "mat": "",
-      "day": "",
+      "time": "12:35 PM",
+      "mat": "3",
+      "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782776",
-      "time_type": "completed result without published time",
+      "time_type": "listed fight",
       "result": "WIN",
-      "fight_number": ""
+      "fight_number": "30",
+      "placement": 1,
+      "scheduled_at": "2026-12-12T20:35:00Z"
     },
     {
       "competition_id": "3033",
@@ -151179,13 +151183,14 @@
       "name": "Dan Edward Ginavan",
       "team": "Subconscious BJJ",
       "bracket": "Black / Master 6 / Male / Super Heavy (215.00lb)",
-      "time": "",
-      "mat": "",
-      "day": "",
+      "time": "11:51 AM",
+      "mat": "3",
+      "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782776",
-      "time_type": "completed result without published time",
+      "time_type": "listed fight",
       "result": "LOSS",
-      "fight_number": ""
+      "fight_number": "23",
+      "scheduled_at": "2026-12-12T19:51:00Z"
     },
     {
       "competition_id": "3033",
@@ -151194,13 +151199,14 @@
       "name": "Dan Edward Ginavan",
       "team": "Subconscious BJJ",
       "bracket": "Black / Master 6 / Male / Super Heavy (215.00lb)",
-      "time": "",
-      "mat": "",
-      "day": "",
+      "time": "12:13 PM",
+      "mat": "3",
+      "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782776",
-      "time_type": "completed result without published time",
+      "time_type": "listed fight",
       "result": "LOSS",
-      "fight_number": ""
+      "fight_number": "26",
+      "scheduled_at": "2026-12-12T20:13:00Z"
     },
     {
       "competition_id": "3033",
