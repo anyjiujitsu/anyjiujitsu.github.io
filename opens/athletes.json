@@ -38,7 +38,7 @@
       "event_end_date": "2026-12-11"
     }
   ],
-  "updated_at": "2026-12-13T15:23:39.142253+00:00",
+  "updated_at": "2026-12-13T15:33:41.552626+00:00",
   "athletes": [
     {
       "competition_id": "3033",
@@ -172638,15 +172638,14 @@
       "name": "Pedro Sales de Araujo",
       "team": "Gracie Barra",
       "bracket": "Grey / Junior 2 / Male / Medium Heavy (96.80lb)",
-      "time": "01:25 PM",
-      "mat": "26",
-      "day": "Sat",
+      "time": "",
+      "mat": "",
+      "day": "",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3382/categories/2989630",
-      "time_type": "listed fight",
+      "time_type": "completed result without published time",
       "result": "WIN",
-      "fight_number": "49",
-      "placement": 1,
-      "scheduled_at": "2026-12-12T21:25:00Z"
+      "fight_number": "",
+      "placement": 1
     },
     {
       "competition_id": "3382",
@@ -172655,15 +172654,14 @@
       "name": "William Starin Palmer III",
       "team": "Gracie Humaita Las Vegas",
       "bracket": "Grey / Junior 2 / Male / Medium Heavy (96.80lb)",
-      "time": "01:25 PM",
-      "mat": "26",
-      "day": "Sat",
+      "time": "",
+      "mat": "",
+      "day": "",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3382/categories/2989630",
-      "time_type": "listed fight",
+      "time_type": "completed result without published time",
       "result": "LOSS",
-      "fight_number": "49",
-      "placement": 2,
-      "scheduled_at": "2026-12-12T21:25:00Z"
+      "fight_number": "",
+      "placement": 2
     },
     {
       "competition_id": "3382",
