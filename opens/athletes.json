@@ -38,7 +38,7 @@
       "event_end_date": "2026-12-11"
     }
   ],
-  "updated_at": "2026-12-13T12:13:34.531809+00:00",
+  "updated_at": "2026-12-13T12:23:39.003615+00:00",
   "athletes": [
     {
       "competition_id": "3033",
@@ -152753,15 +152753,14 @@
       "name": "Tayane Porfírio de Araújo",
       "team": "Bruno Bastos BJJ Midland",
       "bracket": "Black / Master 1 / Female / Super Heavy",
-      "time": "02:50 PM",
-      "mat": "1",
-      "day": "Fri",
+      "time": "",
+      "mat": "",
+      "day": "",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782472",
-      "time_type": "listed fight",
+      "time_type": "completed result without published time",
       "result": "WIN",
-      "fight_number": "43",
-      "placement": 1,
-      "scheduled_at": "2026-12-11T22:50:00Z"
+      "fight_number": "",
+      "placement": 1
     },
     {
       "competition_id": "3033",
@@ -152770,15 +152769,14 @@
       "name": "Larissa Moreira Pacheco",
       "team": "João Bastos Jiu-Jitsu",
       "bracket": "Black / Master 1 / Female / Super Heavy",
-      "time": "02:50 PM",
-      "mat": "1",
-      "day": "Fri",
+      "time": "",
+      "mat": "",
+      "day": "",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782472",
-      "time_type": "listed fight",
+      "time_type": "completed result without published time",
       "result": "LOSS",
-      "fight_number": "43",
-      "placement": 2,
-      "scheduled_at": "2026-12-11T22:50:00Z"
+      "fight_number": "",
+      "placement": 2
     },
     {
       "competition_id": "3033",
