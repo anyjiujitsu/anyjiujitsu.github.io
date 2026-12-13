@@ -38,7 +38,7 @@
       "event_end_date": "2026-12-11"
     }
   ],
-  "updated_at": "2026-12-13T06:33:37.649734+00:00",
+  "updated_at": "2026-12-13T06:43:32.422082+00:00",
   "athletes": [
     {
       "competition_id": "3033",
@@ -137239,14 +137239,15 @@
       "name": "Stephen R. Sobczak",
       "team": "API - Ascension Athletics",
       "bracket": "Blue / Master 5 / Male / Super Heavy (215.00lb)",
-      "time": "",
-      "mat": "",
-      "day": "",
+      "time": "03:32 PM",
+      "mat": "1",
+      "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782705",
-      "time_type": "completed result without published time",
+      "time_type": "listed fight",
       "result": "LOSS",
-      "fight_number": "",
-      "placement": 3
+      "fight_number": "50",
+      "placement": 3,
+      "scheduled_at": "2026-12-11T23:32:00Z"
     },
     {
       "competition_id": "3033",
@@ -137255,14 +137256,15 @@
       "name": "Scot N Cooper",
       "team": "Black Cat Jiu-Jitsu",
       "bracket": "Blue / Master 5 / Male / Super Heavy (215.00lb)",
-      "time": "",
-      "mat": "",
-      "day": "",
+      "time": "03:12 PM",
+      "mat": "1",
+      "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782705",
-      "time_type": "completed result without published time",
+      "time_type": "listed fight",
       "result": "LOSS",
-      "fight_number": "",
-      "placement": 3
+      "fight_number": "47",
+      "placement": 3,
+      "scheduled_at": "2026-12-11T23:12:00Z"
     },
     {
       "competition_id": "3033",
@@ -137271,14 +137273,14 @@
       "name": "Jeffrey Andrew Wiscombe",
       "team": "Proving Grounds Jiu-Jitsu",
       "bracket": "Blue / Master 5 / Male / Super Heavy (215.00lb)",
-      "time": "",
-      "mat": "",
-      "day": "",
+      "time": "03:12 PM",
+      "mat": "1",
+      "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782705",
-      "time_type": "completed result without published time",
+      "time_type": "listed fight",
       "result": "WIN",
-      "fight_number": "",
-      "placement": 1
+      "fight_number": "47",
+      "scheduled_at": "2026-12-11T23:12:00Z"
     },
     {
       "competition_id": "3033",
@@ -137287,13 +137289,15 @@
       "name": "Jeffrey Andrew Wiscombe",
       "team": "Proving Grounds Jiu-Jitsu",
       "bracket": "Blue / Master 5 / Male / Super Heavy (215.00lb)",
-      "time": "",
-      "mat": "",
-      "day": "",
+      "time": "03:40 PM",
+      "mat": "1",
+      "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782705",
-      "time_type": "completed result without published time",
+      "time_type": "listed fight",
       "result": "WIN",
-      "fight_number": ""
+      "fight_number": "52",
+      "placement": 1,
+      "scheduled_at": "2026-12-11T23:40:00Z"
     },
     {
       "competition_id": "3033",
@@ -137302,29 +137306,31 @@
       "name": "Mitchell David Potterf IV",
       "team": "Relson Gracie",
       "bracket": "Blue / Master 5 / Male / Super Heavy (215.00lb)",
-      "time": "",
-      "mat": "",
-      "day": "",
+      "time": "03:32 PM",
+      "mat": "1",
+      "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782705",
-      "time_type": "completed result without published time",
+      "time_type": "listed fight",
+      "result": "WIN",
+      "fight_number": "50",
+      "scheduled_at": "2026-12-11T23:32:00Z"
+    },
+    {
+      "competition_id": "3033",
+      "competition_name": "World IBJJF Jiu-Jitsu No-Gi Championship 2026",
+      "date": "",
+      "name": "Mitchell David Potterf IV",
+      "team": "Relson Gracie",
+      "bracket": "Blue / Master 5 / Male / Super Heavy (215.00lb)",
+      "time": "03:40 PM",
+      "mat": "1",
+      "day": "Fri",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782705",
+      "time_type": "listed fight",
       "result": "LOSS",
-      "fight_number": "",
-      "placement": 2
-    },
-    {
-      "competition_id": "3033",
-      "competition_name": "World IBJJF Jiu-Jitsu No-Gi Championship 2026",
-      "date": "",
-      "name": "Mitchell David Potterf IV",
-      "team": "Relson Gracie",
-      "bracket": "Blue / Master 5 / Male / Super Heavy (215.00lb)",
-      "time": "",
-      "mat": "",
-      "day": "",
-      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782705",
-      "time_type": "completed result without published time",
-      "result": "WIN",
-      "fight_number": ""
+      "fight_number": "52",
+      "placement": 2,
+      "scheduled_at": "2026-12-11T23:40:00Z"
     },
     {
       "competition_id": "3033",
