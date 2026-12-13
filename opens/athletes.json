@@ -38,7 +38,7 @@
       "event_end_date": "2026-12-11"
     }
   ],
-  "updated_at": "2026-12-13T22:53:34.077357+00:00",
+  "updated_at": "2026-12-13T23:03:38.246497+00:00",
   "athletes": [
     {
       "competition_id": "3033",
@@ -177629,14 +177629,15 @@
       "name": "Dario Leon Mikel",
       "team": "Art Of Ground Games",
       "bracket": "Green / Teen 2 / Male / Super Heavy (152.60lb)",
-      "time": "",
-      "mat": "",
-      "day": "",
+      "time": "10:27 AM",
+      "mat": "25",
+      "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3381/categories/2989286",
-      "time_type": "completed result without published time",
+      "time_type": "listed fight",
       "result": "WIN",
-      "fight_number": "",
-      "placement": 1
+      "fight_number": "13",
+      "placement": 1,
+      "scheduled_at": "2026-12-11T18:27:00Z"
     },
     {
       "competition_id": "3381",
@@ -177645,14 +177646,15 @@
       "name": "Alexander Bradford Abramenko",
       "team": "Raul Castillo BJJ",
       "bracket": "Green / Teen 2 / Male / Super Heavy (152.60lb)",
-      "time": "",
-      "mat": "",
-      "day": "",
+      "time": "10:27 AM",
+      "mat": "25",
+      "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3381/categories/2989286",
-      "time_type": "completed result without published time",
+      "time_type": "listed fight",
       "result": "LOSS",
-      "fight_number": "",
-      "placement": 2
+      "fight_number": "13",
+      "placement": 2,
+      "scheduled_at": "2026-12-11T18:27:00Z"
     },
     {
       "competition_id": "3381",
