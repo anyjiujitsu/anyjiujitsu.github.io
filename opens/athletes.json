@@ -38,7 +38,7 @@
       "event_end_date": "2026-12-11"
     }
   ],
-  "updated_at": "2026-12-13T10:13:41.682855+00:00",
+  "updated_at": "2026-12-13T10:23:34.914864+00:00",
   "athletes": [
     {
       "competition_id": "3033",
@@ -125192,13 +125192,14 @@
       "name": "Tasha Nicole Gould",
       "team": "Alliance",
       "bracket": "Black / Master 2 / Female / Light Feather (114.00lb)",
-      "time": "",
-      "mat": "",
-      "day": "",
+      "time": "09:53 AM",
+      "mat": "22",
+      "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782516",
-      "time_type": "completed result without published time",
+      "time_type": "listed fight",
       "result": "LOSS",
-      "fight_number": ""
+      "fight_number": "6",
+      "scheduled_at": "2026-12-11T17:53:00Z"
     },
     {
       "competition_id": "3033",
@@ -125207,13 +125208,14 @@
       "name": "Celeste Rushell Cronin",
       "team": "Carlson Gracie Team",
       "bracket": "Black / Master 2 / Female / Light Feather (114.00lb)",
-      "time": "",
-      "mat": "",
-      "day": "",
+      "time": "10:05 AM",
+      "mat": "22",
+      "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782516",
-      "time_type": "completed result without published time",
+      "time_type": "listed fight",
       "result": "LOSS",
-      "fight_number": ""
+      "fight_number": "9",
+      "scheduled_at": "2026-12-11T18:05:00Z"
     },
     {
       "competition_id": "3033",
@@ -125222,14 +125224,14 @@
       "name": "Diosana Frigo",
       "team": "Gracie Humaita",
       "bracket": "Black / Master 2 / Female / Light Feather (114.00lb)",
-      "time": "",
-      "mat": "",
-      "day": "",
+      "time": "09:53 AM",
+      "mat": "22",
+      "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782516",
-      "time_type": "completed result without published time",
-      "result": "LOSS",
-      "fight_number": "",
-      "placement": 2
+      "time_type": "listed fight",
+      "result": "WIN",
+      "fight_number": "6",
+      "scheduled_at": "2026-12-11T17:53:00Z"
     },
     {
       "competition_id": "3033",
@@ -125238,13 +125240,15 @@
       "name": "Diosana Frigo",
       "team": "Gracie Humaita",
       "bracket": "Black / Master 2 / Female / Light Feather (114.00lb)",
-      "time": "",
-      "mat": "",
-      "day": "",
+      "time": "10:14 AM",
+      "mat": "22",
+      "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782516",
-      "time_type": "completed result without published time",
-      "result": "WIN",
-      "fight_number": ""
+      "time_type": "listed fight",
+      "result": "LOSS",
+      "fight_number": "10",
+      "placement": 2,
+      "scheduled_at": "2026-12-11T18:14:00Z"
     },
     {
       "competition_id": "3033",
@@ -125253,14 +125257,14 @@
       "name": "Hailey Ann Hoard",
       "team": "SBG International (SBGI)",
       "bracket": "Black / Master 2 / Female / Light Feather (114.00lb)",
-      "time": "",
-      "mat": "",
-      "day": "",
+      "time": "10:05 AM",
+      "mat": "22",
+      "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782516",
-      "time_type": "completed result without published time",
+      "time_type": "listed fight",
       "result": "WIN",
-      "fight_number": "",
-      "placement": 1
+      "fight_number": "9",
+      "scheduled_at": "2026-12-11T18:05:00Z"
     },
     {
       "competition_id": "3033",
@@ -125269,13 +125273,15 @@
       "name": "Hailey Ann Hoard",
       "team": "SBG International (SBGI)",
       "bracket": "Black / Master 2 / Female / Light Feather (114.00lb)",
-      "time": "",
-      "mat": "",
-      "day": "",
+      "time": "10:14 AM",
+      "mat": "22",
+      "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782516",
-      "time_type": "completed result without published time",
+      "time_type": "listed fight",
       "result": "WIN",
-      "fight_number": ""
+      "fight_number": "10",
+      "placement": 1,
+      "scheduled_at": "2026-12-11T18:14:00Z"
     },
     {
       "competition_id": "3033",
@@ -168764,14 +168770,14 @@
       "name": "Ezekiel Jrue Carrasco",
       "team": "Alliance",
       "bracket": "Grey / Pee-Wee 2 / Male / Light Feather (50.00lb)",
-      "time": "",
-      "mat": "",
-      "day": "",
+      "time": "10:57 AM",
+      "mat": "26",
+      "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3382/categories/2989491",
-      "time_type": "completed result without published time",
-      "result": "LOSS",
-      "fight_number": "",
-      "placement": 2
+      "time_type": "listed fight",
+      "result": "WIN",
+      "fight_number": "18",
+      "scheduled_at": "2026-12-12T18:57:00Z"
     },
     {
       "competition_id": "3382",
@@ -168780,13 +168786,15 @@
       "name": "Ezekiel Jrue Carrasco",
       "team": "Alliance",
       "bracket": "Grey / Pee-Wee 2 / Male / Light Feather (50.00lb)",
-      "time": "",
-      "mat": "",
-      "day": "",
+      "time": "11:18 AM",
+      "mat": "26",
+      "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3382/categories/2989491",
-      "time_type": "completed result without published time",
-      "result": "WIN",
-      "fight_number": ""
+      "time_type": "listed fight",
+      "result": "LOSS",
+      "fight_number": "22",
+      "placement": 2,
+      "scheduled_at": "2026-12-12T19:18:00Z"
     },
     {
       "competition_id": "3382",
@@ -168795,14 +168803,14 @@
       "name": "Adriano Manuel Pena",
       "team": "Aspire To Inspire",
       "bracket": "Grey / Pee-Wee 2 / Male / Light Feather (50.00lb)",
-      "time": "",
-      "mat": "",
-      "day": "",
+      "time": "11:08 AM",
+      "mat": "26",
+      "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3382/categories/2989491",
-      "time_type": "completed result without published time",
+      "time_type": "listed fight",
       "result": "WIN",
-      "fight_number": "",
-      "placement": 1
+      "fight_number": "19",
+      "scheduled_at": "2026-12-12T19:08:00Z"
     },
     {
       "competition_id": "3382",
@@ -168811,13 +168819,15 @@
       "name": "Adriano Manuel Pena",
       "team": "Aspire To Inspire",
       "bracket": "Grey / Pee-Wee 2 / Male / Light Feather (50.00lb)",
-      "time": "",
-      "mat": "",
-      "day": "",
+      "time": "11:18 AM",
+      "mat": "26",
+      "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3382/categories/2989491",
-      "time_type": "completed result without published time",
+      "time_type": "listed fight",
       "result": "WIN",
-      "fight_number": ""
+      "fight_number": "22",
+      "placement": 1,
+      "scheduled_at": "2026-12-12T19:18:00Z"
     },
     {
       "competition_id": "3382",
@@ -168826,13 +168836,14 @@
       "name": "Paul Jay Rafanan III",
       "team": "Gracie Barra",
       "bracket": "Grey / Pee-Wee 2 / Male / Light Feather (50.00lb)",
-      "time": "",
-      "mat": "",
-      "day": "",
+      "time": "10:57 AM",
+      "mat": "26",
+      "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3382/categories/2989491",
-      "time_type": "completed result without published time",
+      "time_type": "listed fight",
       "result": "LOSS",
-      "fight_number": ""
+      "fight_number": "18",
+      "scheduled_at": "2026-12-12T18:57:00Z"
     },
     {
       "competition_id": "3382",
@@ -168841,13 +168852,14 @@
       "name": "Paul Jay Rafanan III",
       "team": "Gracie Barra",
       "bracket": "Grey / Pee-Wee 2 / Male / Light Feather (50.00lb)",
-      "time": "",
-      "mat": "",
-      "day": "",
+      "time": "11:08 AM",
+      "mat": "26",
+      "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3382/categories/2989491",
-      "time_type": "completed result without published time",
+      "time_type": "listed fight",
       "result": "LOSS",
-      "fight_number": ""
+      "fight_number": "19",
+      "scheduled_at": "2026-12-12T19:08:00Z"
     },
     {
       "competition_id": "3382",
