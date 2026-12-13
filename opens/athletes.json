@@ -38,7 +38,7 @@
       "event_end_date": "2026-12-11"
     }
   ],
-  "updated_at": "2026-12-13T14:33:35.192051+00:00",
+  "updated_at": "2026-12-13T14:43:42.143073+00:00",
   "athletes": [
     {
       "competition_id": "3033",
@@ -167344,14 +167344,14 @@
       "name": "Jake M. Reder",
       "team": "Pedro Sauer Team",
       "bracket": "Brown / Master 5 / Male / Heavy (202.00lb)",
-      "time": "",
-      "mat": "",
-      "day": "",
+      "time": "02:47 PM",
+      "mat": "12",
+      "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782703",
-      "time_type": "completed result without published time",
+      "time_type": "listed fight",
       "result": "WIN",
-      "fight_number": "",
-      "placement": 1
+      "fight_number": "51",
+      "scheduled_at": "2026-12-11T22:47:00Z"
     },
     {
       "competition_id": "3033",
@@ -167360,13 +167360,15 @@
       "name": "Jake M. Reder",
       "team": "Pedro Sauer Team",
       "bracket": "Brown / Master 5 / Male / Heavy (202.00lb)",
-      "time": "",
-      "mat": "",
-      "day": "",
+      "time": "03:11 PM",
+      "mat": "12",
+      "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782703",
-      "time_type": "completed result without published time",
+      "time_type": "listed fight",
       "result": "WIN",
-      "fight_number": ""
+      "fight_number": "54",
+      "placement": 1,
+      "scheduled_at": "2026-12-11T23:11:00Z"
     },
     {
       "competition_id": "3033",
@@ -167375,29 +167377,31 @@
       "name": "Myron Baxter Hobson",
       "team": "Queen City Grappling Club",
       "bracket": "Brown / Master 5 / Male / Heavy (202.00lb)",
-      "time": "",
-      "mat": "",
-      "day": "",
+      "time": "02:34 PM",
+      "mat": "12",
+      "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782703",
-      "time_type": "completed result without published time",
+      "time_type": "listed fight",
+      "result": "WIN",
+      "fight_number": "48",
+      "scheduled_at": "2026-12-11T22:34:00Z"
+    },
+    {
+      "competition_id": "3033",
+      "competition_name": "World IBJJF Jiu-Jitsu No-Gi Championship 2026",
+      "date": "",
+      "name": "Myron Baxter Hobson",
+      "team": "Queen City Grappling Club",
+      "bracket": "Brown / Master 5 / Male / Heavy (202.00lb)",
+      "time": "03:11 PM",
+      "mat": "12",
+      "day": "Fri",
+      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782703",
+      "time_type": "listed fight",
       "result": "LOSS",
-      "fight_number": "",
-      "placement": 2
-    },
-    {
-      "competition_id": "3033",
-      "competition_name": "World IBJJF Jiu-Jitsu No-Gi Championship 2026",
-      "date": "",
-      "name": "Myron Baxter Hobson",
-      "team": "Queen City Grappling Club",
-      "bracket": "Brown / Master 5 / Male / Heavy (202.00lb)",
-      "time": "",
-      "mat": "",
-      "day": "",
-      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782703",
-      "time_type": "completed result without published time",
-      "result": "WIN",
-      "fight_number": ""
+      "fight_number": "54",
+      "placement": 2,
+      "scheduled_at": "2026-12-11T23:11:00Z"
     },
     {
       "competition_id": "3033",
@@ -167406,14 +167410,15 @@
       "name": "John Thomas Walsh",
       "team": "Six Blades Jiu-Jitsu",
       "bracket": "Brown / Master 5 / Male / Heavy (202.00lb)",
-      "time": "",
-      "mat": "",
-      "day": "",
+      "time": "02:47 PM",
+      "mat": "12",
+      "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782703",
-      "time_type": "completed result without published time",
+      "time_type": "listed fight",
       "result": "LOSS",
-      "fight_number": "",
-      "placement": 3
+      "fight_number": "51",
+      "placement": 3,
+      "scheduled_at": "2026-12-11T22:47:00Z"
     },
     {
       "competition_id": "3033",
@@ -167422,14 +167427,15 @@
       "name": "Tony Monchinski",
       "team": "The Nexus Collective",
       "bracket": "Brown / Master 5 / Male / Heavy (202.00lb)",
-      "time": "",
-      "mat": "",
-      "day": "",
+      "time": "02:34 PM",
+      "mat": "12",
+      "day": "Fri",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782703",
-      "time_type": "completed result without published time",
+      "time_type": "listed fight",
       "result": "LOSS",
-      "fight_number": "",
-      "placement": 3
+      "fight_number": "48",
+      "placement": 3,
+      "scheduled_at": "2026-12-11T22:34:00Z"
     },
     {
       "competition_id": "3033",
