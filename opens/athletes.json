@@ -38,7 +38,7 @@
       "event_end_date": "2026-12-11"
     }
   ],
-  "updated_at": "2026-12-13T15:33:41.552626+00:00",
+  "updated_at": "2026-12-13T15:43:36.838597+00:00",
   "athletes": [
     {
       "competition_id": "3033",
@@ -161007,14 +161007,13 @@
       "name": "Mayara Monteiro Custódio",
       "team": "CheckMat",
       "bracket": "Black / Master 2 / Female / Super Heavy",
-      "time": "10:43 AM",
-      "mat": "20",
-      "day": "Fri",
+      "time": "",
+      "mat": "",
+      "day": "",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782540",
-      "time_type": "listed fight",
+      "time_type": "completed result without published time",
       "result": "LOSS",
-      "fight_number": "10",
-      "scheduled_at": "2026-12-11T18:43:00Z"
+      "fight_number": ""
     },
     {
       "competition_id": "3033",
@@ -161023,47 +161022,13 @@
       "name": "Sewar Sultan Abunuwar",
       "team": "TAC Team BJJ",
       "bracket": "Black / Master 2 / Female / Super Heavy",
-      "time": "10:43 AM",
-      "mat": "20",
-      "day": "Fri",
+      "time": "",
+      "mat": "",
+      "day": "",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782540",
-      "time_type": "listed fight",
+      "time_type": "completed result without published time",
       "result": "LOSS",
-      "fight_number": "10",
-      "scheduled_at": "2026-12-11T18:43:00Z"
-    },
-    {
-      "competition_id": "3033",
-      "competition_name": "World IBJJF Jiu-Jitsu No-Gi Championship 2026",
-      "date": "",
-      "name": "Salua Silva Borges",
-      "team": "Zenith BJJ",
-      "bracket": "Black / Master 2 / Female / Super Heavy",
-      "time": "10:43 AM",
-      "mat": "20",
-      "day": "Fri",
-      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782540",
-      "time_type": "listed fight",
-      "result": "WIN",
-      "fight_number": "13",
-      "placement": 1,
-      "scheduled_at": "2026-12-11T18:43:00Z"
-    },
-    {
-      "competition_id": "3033",
-      "competition_name": "World IBJJF Jiu-Jitsu No-Gi Championship 2026",
-      "date": "",
-      "name": "Salua Silva Borges",
-      "team": "Zenith BJJ",
-      "bracket": "Black / Master 2 / Female / Super Heavy",
-      "time": "10:43 AM",
-      "mat": "20",
-      "day": "Fri",
-      "bracket_url": "https://www.bjjcompsystem.com/tournaments/3033/categories/2782540",
-      "time_type": "listed fight",
-      "result": "WIN",
-      "fight_number": "12",
-      "scheduled_at": "2026-12-11T18:43:00Z"
+      "fight_number": ""
     },
     {
       "competition_id": "3033",
@@ -172638,14 +172603,15 @@
       "name": "Pedro Sales de Araujo",
       "team": "Gracie Barra",
       "bracket": "Grey / Junior 2 / Male / Medium Heavy (96.80lb)",
-      "time": "",
-      "mat": "",
-      "day": "",
+      "time": "01:25 PM",
+      "mat": "26",
+      "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3382/categories/2989630",
-      "time_type": "completed result without published time",
+      "time_type": "listed fight",
       "result": "WIN",
-      "fight_number": "",
-      "placement": 1
+      "fight_number": "49",
+      "placement": 1,
+      "scheduled_at": "2026-12-12T21:25:00Z"
     },
     {
       "competition_id": "3382",
@@ -172654,14 +172620,15 @@
       "name": "William Starin Palmer III",
       "team": "Gracie Humaita Las Vegas",
       "bracket": "Grey / Junior 2 / Male / Medium Heavy (96.80lb)",
-      "time": "",
-      "mat": "",
-      "day": "",
+      "time": "01:25 PM",
+      "mat": "26",
+      "day": "Sat",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3382/categories/2989630",
-      "time_type": "completed result without published time",
+      "time_type": "listed fight",
       "result": "LOSS",
-      "fight_number": "",
-      "placement": 2
+      "fight_number": "49",
+      "placement": 2,
+      "scheduled_at": "2026-12-12T21:25:00Z"
     },
     {
       "competition_id": "3382",
