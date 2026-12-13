@@ -38,7 +38,7 @@
       "event_end_date": "2026-12-11"
     }
   ],
-  "updated_at": "2026-12-13T04:43:38.384156+00:00",
+  "updated_at": "2026-12-13T04:53:41.778350+00:00",
   "athletes": [
     {
       "competition_id": "3033",
@@ -179701,15 +179701,14 @@
       "name": "Avery Quang Tran",
       "team": "Gracie Barra",
       "bracket": "Grey / Junior 2 / Male / Feather (80.00lb)",
-      "time": "02:40 PM",
-      "mat": "26",
-      "day": "Fri",
+      "time": "",
+      "mat": "",
+      "day": "",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3381/categories/2989081",
-      "time_type": "listed fight",
+      "time_type": "completed result without published time",
       "result": "WIN",
-      "fight_number": "63",
-      "placement": 1,
-      "scheduled_at": "2026-12-11T22:40:00Z"
+      "fight_number": "",
+      "placement": 1
     },
     {
       "competition_id": "3381",
@@ -179718,15 +179717,14 @@
       "name": "Xavier Daniel Villarante",
       "team": "Team Maxwell",
       "bracket": "Grey / Junior 2 / Male / Feather (80.00lb)",
-      "time": "02:40 PM",
-      "mat": "26",
-      "day": "Fri",
+      "time": "",
+      "mat": "",
+      "day": "",
       "bracket_url": "https://www.bjjcompsystem.com/tournaments/3381/categories/2989081",
-      "time_type": "listed fight",
+      "time_type": "completed result without published time",
       "result": "LOSS",
-      "fight_number": "63",
-      "placement": 2,
-      "scheduled_at": "2026-12-11T22:40:00Z"
+      "fight_number": "",
+      "placement": 2
     },
     {
       "competition_id": "3381",
