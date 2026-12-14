@@ -1,6 +1,6 @@
 {
   "source": "IBJJF official event listings and detail pages",
-  "updated_at": "2026-11-24T03:00:49.455405+00:00",
+  "updated_at": "2026-12-14T01:45:34.706419+00:00",
   "competitions": [
     {
       "id": "3474",
@@ -19,12 +19,6 @@
       "name": "Albuquerque Kids International Open IBJJF Jiu-Jitsu Championship 2027",
       "url": "https://ibjjf.com/events/albuquerque-kids-international-open-ibjjf-jiu-jitsu-championship-2027",
       "brackets_release_date": "2027-02-12"
-    },
-    {
-      "id": "3167",
-      "name": "Asian Kids IBJJF Jiu-Jitsu Championship 2026",
-      "url": "https://ibjjf.com/events/asian-kids-ibjjf-jiu-jitsu-championship-2026",
-      "brackets_release_date": "2026-12-02"
     },
     {
       "id": "3428",
@@ -75,22 +69,28 @@
       "brackets_release_date": "2027-02-19"
     },
     {
-      "id": "3383",
-      "name": "Balneário Camboriú International Open IBJJF Jiu-Jitsu Championship 2026",
-      "url": "https://ibjjf.com/events/balneario-camboriu-international-open-ibjjf-jiu-jitsu-championship-2026",
-      "brackets_release_date": "2026-11-27"
+      "id": "3499",
+      "name": "Boise International Open IBJJF Jiu-Jitsu Championship 2027",
+      "url": "https://ibjjf.com/events/boise-international-open-ibjjf-jiu-jitsu-championship-2027",
+      "brackets_release_date": "2027-02-19"
     },
     {
-      "id": "3384",
-      "name": "Balneário Camboriú International Open IBJJF Jiu-Jitsu No-Gi Championship 2026",
-      "url": "https://ibjjf.com/events/balneario-camboriu-international-open-ibjjf-jiu-jitsu-no-gi-championship-2026",
-      "brackets_release_date": "2026-11-27"
+      "id": "3500",
+      "name": "Boise International Open IBJJF Jiu-Jitsu No-Gi Championship 2027",
+      "url": "https://ibjjf.com/events/boise-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
+      "brackets_release_date": "2027-02-19"
     },
     {
-      "id": "3385",
-      "name": "Balneário Camboriú Kids International Open IBJJF Jiu-Jitsu Championship 2026",
-      "url": "https://ibjjf.com/events/balneario-camboriu-kids-international-open-ibjjf-jiu-jitsu-championship-2026",
-      "brackets_release_date": "2026-11-27"
+      "id": "3501",
+      "name": "Boise Kids International Open IBJJF Jiu-Jitsu Championship 2027",
+      "url": "https://ibjjf.com/events/boise-kids-international-open-ibjjf-jiu-jitsu-championship-2027",
+      "brackets_release_date": "2027-02-19"
+    },
+    {
+      "id": "3497",
+      "name": "Campeonato Brasileiro de Jiu-Jitsu (idade 04 a 15 anos) 2027",
+      "url": "https://ibjjf.com/events/campeonato-brasileiro-de-jiu-jitsu-idade-04-a-15-anos-2027",
+      "brackets_release_date": "2027-02-24"
     },
     {
       "id": "3483",
@@ -117,24 +117,6 @@
       "brackets_release_date": "2027-01-15"
     },
     {
-      "id": "3335",
-      "name": "Dublin Fall International Open IBJJF Jiu-Jitsu Championship 2026",
-      "url": "https://ibjjf.com/events/dublin-fall-international-open-ibjjf-jiu-jitsu-championship-2026",
-      "brackets_release_date": "2026-12-04"
-    },
-    {
-      "id": "3336",
-      "name": "Dublin Fall International Open IBJJF Jiu-Jitsu No-Gi Championship 2026",
-      "url": "https://ibjjf.com/events/dublin-fall-international-open-ibjjf-jiu-jitsu-no-gi-championship-2026",
-      "brackets_release_date": "2026-12-04"
-    },
-    {
-      "id": "3337",
-      "name": "Dublin Fall Kids International Open IBJJF Jiu-Jitsu Championship 2026",
-      "url": "https://ibjjf.com/events/dublin-fall-kids-international-open-ibjjf-jiu-jitsu-championship-2026",
-      "brackets_release_date": "2026-12-04"
-    },
-    {
       "id": "3409",
       "name": "European IBJJF Jiu-Jitsu Championship 2027",
       "url": "https://ibjjf.com/events/european-ibjjf-jiu-jitsu-championship-2027",
@@ -153,16 +135,58 @@
       "brackets_release_date": "2027-03-12"
     },
     {
-      "id": "3164",
-      "name": "Japanese National IBJJF Jiu-Jitsu Championship 2026",
-      "url": "https://ibjjf.com/events/japanese-national-ibjjf-jiu-jitsu-championship-2026",
-      "brackets_release_date": "2026-12-02"
+      "id": "3508",
+      "name": "Honolulu Spring International Open IBJJF Jiu-Jitsu Championship 2027",
+      "url": "https://ibjjf.com/events/honolulu-spring-international-open-ibjjf-jiu-jitsu-championship-2027",
+      "brackets_release_date": "2027-04-02"
     },
     {
-      "id": "3165",
-      "name": "Japanese National IBJJF Jiu-Jitsu No-Gi Championship 2026",
-      "url": "https://ibjjf.com/events/japanese-national-ibjjf-jiu-jitsu-no-gi-championship-2026",
-      "brackets_release_date": "2026-12-02"
+      "id": "3509",
+      "name": "Honolulu Spring International Open IBJJF Jiu-Jitsu No-Gi Championship 2027",
+      "url": "https://ibjjf.com/events/honolulu-spring-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
+      "brackets_release_date": "2027-04-02"
+    },
+    {
+      "id": "3510",
+      "name": "Honolulu Spring Kids International Open IBJJF Jiu-Jitsu Championship 2027",
+      "url": "https://ibjjf.com/events/honolulu-spring-kids-international-open-ibjjf-jiu-jitsu-championship-2027",
+      "brackets_release_date": "2027-04-02"
+    },
+    {
+      "id": "3505",
+      "name": "Houston Spring International Open IBJJF Jiu-Jitsu Championship 2027",
+      "url": "https://ibjjf.com/events/houston-spring-international-open-ibjjf-jiu-jitsu-championship-2027",
+      "brackets_release_date": "2027-04-02"
+    },
+    {
+      "id": "3506",
+      "name": "Houston Spring International Open IBJJF Jiu-Jitsu No-Gi Championship 2027",
+      "url": "https://ibjjf.com/events/houston-spring-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
+      "brackets_release_date": "2027-04-02"
+    },
+    {
+      "id": "3507",
+      "name": "Houston Spring Kids International Open IBJJF Jiu-Jitsu Championship 2027",
+      "url": "https://ibjjf.com/events/houston-spring-kids-international-open-ibjjf-jiu-jitsu-championship-2027",
+      "brackets_release_date": "2027-04-02"
+    },
+    {
+      "id": "3502",
+      "name": "Indianapolis International Open IBJJF Jiu-Jitsu Championship 2027",
+      "url": "https://ibjjf.com/events/indianapolis-international-open-ibjjf-jiu-jitsu-championship-2027",
+      "brackets_release_date": "2027-03-05"
+    },
+    {
+      "id": "3503",
+      "name": "Indianapolis International Open IBJJF Jiu-Jitsu No-Gi Championship 2027",
+      "url": "https://ibjjf.com/events/indianapolis-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
+      "brackets_release_date": "2027-03-05"
+    },
+    {
+      "id": "3504",
+      "name": "Indianapolis Kids International Open IBJJF Jiu-Jitsu Championship 2027",
+      "url": "https://ibjjf.com/events/indianapolis-kids-international-open-ibjjf-jiu-jitsu-championship-2027",
+      "brackets_release_date": "2027-03-05"
     },
     {
       "id": "3484",
@@ -174,13 +198,13 @@
       "id": "3381",
       "name": "Kids International IBJJF Jiu-Jitsu Championship - Las Vegas 2026",
       "url": "https://ibjjf.com/events/kids-international-ibjjf-jiu-jitsu-championship-las-vegas-2026",
-      "brackets_release_date": "2026-12-09"
+      "brackets_release_date": "2026-12-06"
     },
     {
       "id": "3382",
       "name": "Kids International IBJJF Jiu-Jitsu No-Gi Championship - Las Vegas 2026",
       "url": "https://ibjjf.com/events/kids-international-ibjjf-jiu-jitsu-no-gi-championship-las-vegas-2026",
-      "brackets_release_date": "2026-12-09"
+      "brackets_release_date": "2026-12-06"
     },
     {
       "id": "3486",
@@ -231,10 +255,10 @@
       "brackets_release_date": "2027-03-05"
     },
     {
-      "id": "3166",
-      "name": "Master International Jiu-Jitsu Championship - Asia 2026",
-      "url": "https://ibjjf.com/events/master-international-jiu-jitsu-championship-asia-2026",
-      "brackets_release_date": "2026-12-02"
+      "id": "3498",
+      "name": "Master International IBJJF Jiu-Jitsu Championship - Europe 2027",
+      "url": "https://ibjjf.com/events/master-international-ibjjf-jiu-jitsu-championship-europe-2027",
+      "brackets_release_date": "2027-04-21"
     },
     {
       "id": "3440",
@@ -247,6 +271,24 @@
       "name": "Memphis International Open IBJJF Jiu-Jitsu No-Gi Championship 2027",
       "url": "https://ibjjf.com/events/memphis-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
       "brackets_release_date": "2027-02-05"
+    },
+    {
+      "id": "3527",
+      "name": "Montreal International Open IBJJF Jiu-Jitsu Championship 2027",
+      "url": "https://ibjjf.com/events/montreal-international-open-ibjjf-jiu-jitsu-championship-2027",
+      "brackets_release_date": "2027-05-14"
+    },
+    {
+      "id": "3528",
+      "name": "Montreal International Open IBJJF Jiu-Jitsu No-Gi Championship 2027",
+      "url": "https://ibjjf.com/events/montreal-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
+      "brackets_release_date": "2027-05-14"
+    },
+    {
+      "id": "3529",
+      "name": "Montreal Kids International Open IBJJF Jiu-Jitsu Championship 2027",
+      "url": "https://ibjjf.com/events/montreal-kids-international-open-ibjjf-jiu-jitsu-championship-2027",
+      "brackets_release_date": "2027-05-14"
     },
     {
       "id": "3488",
@@ -267,16 +309,16 @@
       "brackets_release_date": "2027-03-15"
     },
     {
-      "id": "3405",
-      "name": "Paris Fall International Open IBJJF Jiu-Jitsu Championship 2026",
-      "url": "https://ibjjf.com/events/paris-fall-international-open-ibjjf-jiu-jitsu-championship-2026",
-      "brackets_release_date": "2026-11-27"
+      "id": "3523",
+      "name": "Paris Spring International Open IBJJF Jiu-Jitsu Championship 2027",
+      "url": "https://ibjjf.com/events/paris-spring-international-open-ibjjf-jiu-jitsu-championship-2027",
+      "brackets_release_date": "2027-05-07"
     },
     {
-      "id": "3406",
-      "name": "Paris Fall International Open IBJJF Jiu-Jitsu No-Gi Championship 2026",
-      "url": "https://ibjjf.com/events/paris-fall-international-open-ibjjf-jiu-jitsu-no-gi-championship-2026",
-      "brackets_release_date": "2026-11-27"
+      "id": "3524",
+      "name": "Paris Spring International Open IBJJF Jiu-Jitsu No-Gi Championship 2027",
+      "url": "https://ibjjf.com/events/paris-spring-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
+      "brackets_release_date": "2027-05-07"
     },
     {
       "id": "3459",
@@ -321,28 +363,34 @@
       "brackets_release_date": "2027-01-15"
     },
     {
-      "id": "3269",
-      "name": "Waco International Open IBJJF Jiu-Jitsu Championship 2026",
-      "url": "https://ibjjf.com/events/waco-international-open-ibjjf-jiu-jitsu-championship-2026",
-      "brackets_release_date": "2026-12-04"
+      "id": "3493",
+      "name": "Teresópolis International Open IBJJF Jiu-Jitsu Championship 2027",
+      "url": "https://ibjjf.com/events/teresopolis-international-open-ibjjf-jiu-jitsu-championship-2027",
+      "brackets_release_date": "2027-02-18"
     },
     {
-      "id": "3270",
-      "name": "Waco International Open IBJJF Jiu-Jitsu No-Gi Championship 2026",
-      "url": "https://ibjjf.com/events/waco-international-open-ibjjf-jiu-jitsu-no-gi-championship-2026",
-      "brackets_release_date": "2026-12-04"
+      "id": "3494",
+      "name": "Teresópolis International Open IBJJF Jiu-Jitsu No-Gi Championship 2027",
+      "url": "https://ibjjf.com/events/teresopolis-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
+      "brackets_release_date": "2027-02-18"
     },
     {
-      "id": "3271",
-      "name": "Waco Kids International Open IBJJF Jiu-Jitsu Championship 2026",
-      "url": "https://ibjjf.com/events/waco-kids-international-open-ibjjf-jiu-jitsu-championship-2026",
-      "brackets_release_date": "2026-12-04"
+      "id": "3495",
+      "name": "Teresópolis Kids International Open IBJJF Jiu-Jitsu Championship 2027",
+      "url": "https://ibjjf.com/events/teresopolis-kids-international-open-ibjjf-jiu-jitsu-championship-2027",
+      "brackets_release_date": "2027-02-18"
+    },
+    {
+      "id": "3496",
+      "name": "Teresópolis Kids International Open IBJJF Jiu-Jitsu No-Gi Championship 2027",
+      "url": "https://ibjjf.com/events/teresopolis-kids-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
+      "brackets_release_date": "2027-02-18"
     },
     {
       "id": "3033",
       "name": "World IBJJF Jiu-Jitsu No-Gi Championship 2026",
       "url": "https://ibjjf.com/events/world-ibjjf-jiu-jitsu-no-gi-championship-2026",
-      "brackets_release_date": "2026-12-09"
+      "brackets_release_date": "2026-12-06"
     }
   ]
 }
