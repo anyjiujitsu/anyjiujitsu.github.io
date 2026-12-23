@@ -1,9 +1,25 @@
 
 name: OPENS match refresh
+run-name: OPENS ${{ inputs.request_id || inputs.mode || 'scheduled refresh' }}
 
 on:
   workflow_dispatch:
     inputs:
+      mode:
+        description: 'refresh, seed initial R2 snapshot, export, pause, or resume'
+        required: false
+        type: choice
+        default: refresh
+        options:
+          - refresh
+          - seed
+          - export
+          - pause
+          - resume
+      request_id:
+        description: 'Admin request correlation ID (leave blank for manual runs)'
+        required: false
+        type: string
       candidate:
         description: 'Base64-encoded one-time candidate settings to validate before publishing'
         required: false
@@ -23,6 +39,7 @@ permissions:
 concurrency:
   group: opens-refresh
   cancel-in-progress: false
+  queue: max
 
 jobs:
   refresh:
@@ -37,16 +54,40 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Install scraper dependencies
-        run: python -m pip install requests beautifulsoup4 timezonefinder==8.2.4
+      - name: Select live data backend
+        id: backend
+        run: |
+          python -c 'import sys; sys.path.insert(0,"opens"); from live_data import configured_url; print("live=" + ("true" if configured_url() else "false"))' >> "$GITHUB_OUTPUT"
 
-      - name: Refresh OPENS if due
+      - name: Install scraper dependencies
+        run: python -m pip install requests beautifulsoup4 timezonefinder==8.2.4 'boto3>=1.36.0'
+
+      - name: Run OPENS pipeline
         env:
+          OPENS_MODE: ${{ inputs.mode || 'refresh' }}
+          OPENS_REQUEST_ID: ${{ inputs.request_id || '' }}
+          R2_ACCOUNT_ID: ${{ vars.R2_ACCOUNT_ID }}
+          R2_BUCKET: ${{ vars.R2_BUCKET }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
           OPENS_FORCE: ${{ github.event.inputs.force || 'false' }}
           OPENS_CANDIDATE_B64: ${{ inputs.candidate || '' }}
-        run: python opens/run_if_due.py
+        run: python opens/refresh_pipeline.py
 
-      - name: Publish validated data
+      - name: Export current snapshot for backup or rollback
+        if: inputs.mode == 'export'
+        uses: actions/upload-artifact@v4
+        with:
+          name: opens-live-snapshot
+          path: |
+            opens/athletes.json
+            opens/config.json
+            opens/refresh-state.json
+          retention-days: 7
+          if-no-files-found: error
+
+      - name: Publish validated data (legacy GitHub mode only)
+        if: steps.backend.outputs.live == 'false' && inputs.mode != 'seed' && inputs.mode != 'export'
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
