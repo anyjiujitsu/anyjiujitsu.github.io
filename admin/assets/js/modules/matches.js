@@ -1,4 +1,5 @@
 import { CUSTOMIZATION } from '../../../../customization.js';
+import { readActiveConfig, isR2Backend } from '../../../../opens/live-data.js?v=r2-1';
 
 // The competition catalog is independent of any city or existing event page.
 // Dispatch uses the same GitHub token entered in the admin header.
@@ -21,7 +22,7 @@ export async function initMatchesPreview(){
   const pauseButton = document.getElementById('matchesPause');
   const resumeButton = document.getElementById('matchesResume');
   let currentConfig = {enabled:false,refresh_minutes:10,competitions:[]};
-  let requestPending = false;
+  let configLoaded = false;
   let competitions = [];
   const splashOptions = document.getElementById('splashOptions');
   const splashFilter = document.getElementById('splashFilter');
@@ -69,8 +70,9 @@ export async function initMatchesPreview(){
     else for (const c of values){const item=document.createElement('div');item.textContent=c.name;currentComps.append(item);}
     currentRate.textContent = `${currentConfig.refresh_minutes} min`;
     currentStatus.textContent = currentConfig.competitions.length ? (currentConfig.enabled ? 'RUNNING' : 'PAUSED') : 'NO ACTIVE MATCHES';
-    pauseButton.disabled = !currentConfig.competitions.length || !currentConfig.enabled;
-    resumeButton.disabled = !currentConfig.competitions.length || currentConfig.enabled;
+    pauseButton.disabled = saving || !configLoaded || !currentConfig.competitions.length || !currentConfig.enabled;
+    resumeButton.disabled = saving || !configLoaded || !currentConfig.competitions.length || currentConfig.enabled;
+    saveButton.disabled = saving || !configLoaded;
   }
 
   const owner = CUSTOMIZATION.adminGitHubOwner;
@@ -82,23 +84,21 @@ export async function initMatchesPreview(){
   const saveStatus = document.getElementById('matchesSaveStatus');
   const saveButton = document.getElementById('matchesSave');
   async function loadConfig(){
-    const response = await fetch(`../opens/config.json?t=${Date.now()}`, {cache:'no-store'});
-    if (!response.ok) throw new Error(`Configuration unavailable: HTTP ${response.status}`);
-    const config = await response.json();
+    const config = await readActiveConfig();
     currentConfig = {
       enabled: Boolean(config.enabled),
       refresh_minutes: [5,10,15,20].includes(Number(config.refresh_minutes)) ? Number(config.refresh_minutes) : 10,
       competitions: Array.isArray(config.competitions) ? config.competitions : [],
       updated_at: config.updated_at || null
     };
-    requestPending = false;
+    configLoaded = true;
     selected.clear();
     currentConfig.competitions.forEach(c => selected.add(String(c.id)));
     refreshRate.value = String(currentConfig.refresh_minutes);
     drawCurrent();
   }
   // Compare-and-swap using the latest GitHub SHA avoids overwriting unrelated changes.
-  async function saveConfig(config){
+  async function saveLegacyConfig(config){
     const token = await getToken();
     if (!token) throw new Error('Enter your GitHub token first.');
     const url = `${endpoint}/contents/opens/config.json`;
@@ -111,84 +111,84 @@ export async function initMatchesPreview(){
     if(!response.ok)throw new Error(`Cannot save configuration: HTTP ${response.status} ${(await response.text()).slice(0,160)}`);
     currentConfig={...config,updated_at:JSON.parse(payload).updated_at};drawCurrent();
   }
-  async function dispatchInitialScrape(candidate) {
+  // R2 control changes use the very same serialized refresh workflow.
+  // The browser never receives R2 write credentials.
+  async function dispatchOperation(mode, candidate = null, force = false){
     const token = await getToken();
     if (!token) throw new Error('Enter your GitHub token first.');
-    const payload = JSON.stringify(candidate);
-    if (new TextEncoder().encode(payload).length > 50000) throw new Error('Too many selected competitions for one request.');
-    const encoded = btoa(Array.from(new TextEncoder().encode(payload), b=>String.fromCharCode(b)).join(''));
-    const started = new Date().toISOString();
-    const response = await fetch(`${endpoint}/actions/workflows/opens-refresh.yml/dispatches`, {
-      method: 'POST', headers: {...headers(token), 'Content-Type':'application/json'},
-      body: JSON.stringify({ref:branch, inputs:{force:'true',candidate:encoded}})
-    });
-    if (response.status !== 204) throw new Error(`GitHub could not start verification (HTTP ${response.status}): ${(await response.text()).slice(0,180)}`);
-    return {started,token};
-  }
-  async function awaitOutcome(started, token, expected) {
-    const startTime = Date.parse(started);
-    // Poll the GitHub workflow result; only the workflow can commit active settings.
-    const expires = Date.now() + 12*60*1000;
-    let runId = null;
-    while(Date.now() < expires) {
-      await new Promise(resolve => setTimeout(resolve, 7000));
-      const result = await fetch(`${endpoint}/actions/workflows/opens-refresh.yml/runs?event=workflow_dispatch&per_page=15`,{headers:headers(token),cache:'no-store'});
-      if(!result.ok) continue;
-      const runs = (await result.json()).workflow_runs || [];
-      if(!runId){
-        const suitable = runs.filter(r=>Date.parse(r.created_at) >= startTime-20000 && r.head_branch===branch).sort((a,b)=>Date.parse(b.created_at)-Date.parse(a.created_at));
-        if(suitable.length) runId=suitable[0].id;
-      }
-      const run = runs.find(r=>r.id===runId);
-      if (!run || run.status!=='completed') continue;
-      if(run.conclusion !== 'success') {saveStatus.textContent='NO MATCHES AVAILABLE — No changes were made. Check the OPENS workflow log for details.';return;}
-      // GitHub Pages may deploy shortly after the workflow completes.
-      for(let i=0;i<18;i++){
-        try {
-          const response=await fetch(`../opens/config.json?t=${Date.now()}`,{cache:'no-store'});
-          if(response.ok){
-            const cfg=await response.json();
-            if(cfg.updated_at && cfg.updated_at!==currentConfig.updated_at && Number(cfg.refresh_minutes)===Number(expected.refresh_minutes) &&
-              (cfg.competitions||[]).length>0 && (cfg.competitions||[]).every(c=>expected.competitions.some(e=>String(e.id)===String(c.id)))){
-              await loadConfig();saveStatus.textContent=(cfg.competitions.length===expected.competitions.length?'ACTIVE — New matches published; scheduled monitoring is running.':'ACTIVE — Available competitions published; unsuccessful selections excluded. Scheduled monitoring is running.');return;
-            }
-          }
-        } catch(e){}
-        await new Promise(resolve=>setTimeout(resolve,5000));
-      }
-      saveStatus.textContent='Scrape succeeded; awaiting GitHub Pages publication. Reload to confirm CURRENT MATCHES.';
-      return;
+    const id = crypto.randomUUID();
+    const inputs = {mode, request_id:id, force:String(force)};
+    if (candidate) {
+      const payload = JSON.stringify(candidate);
+      if (new TextEncoder().encode(payload).length > 45000) throw new Error('Too many selected competitions for one request.');
+      inputs.candidate = btoa(Array.from(new TextEncoder().encode(payload), b=>String.fromCharCode(b)).join(''));
     }
-    saveStatus.textContent='Verification is taking longer than expected. CURRENT MATCHES remains unchanged; check GitHub Actions.';
+    const response = await fetch(`${endpoint}/actions/workflows/opens-refresh.yml/dispatches`, {
+      method:'POST', headers:{...headers(token),'Content-Type':'application/json'},
+      body:JSON.stringify({ref:branch,inputs})
+    });
+    if (![200,204].includes(response.status)) throw new Error(`GitHub rejected the request (HTTP ${response.status}): ${(await response.text()).slice(0,180)}`);
+    return {id,token};
+  }
+  async function awaitOutcome({id,token}, expected) {
+    const expires = Date.now() + 15*60*1000;
+    while(Date.now() < expires) {
+      // A unique correlation ID prevents a scheduled/force run from being
+      // mistaken for this admin request.
+      try {
+        const cfg = await readActiveConfig();
+        if (cfg.request_id === id && expected(cfg)) {
+          await loadConfig();
+          return true;
+        }
+      } catch(error) { /* wait for published settings */ }
+      try {
+        const response = await fetch(`${endpoint}/actions/workflows/opens-refresh.yml/runs?event=workflow_dispatch&per_page=30`,{headers:headers(token),cache:'no-store'});
+        if (response.ok) {
+          const run = ((await response.json()).workflow_runs || []).find(r=>r.display_title===`OPENS ${id}` && r.head_branch===branch);
+          if (run?.status === 'completed' && run.conclusion !== 'success') {
+            throw new Error(`OPENS workflow ${run.conclusion}; check its log and reload active settings.`);
+          }
+          if (run?.status === 'completed' && run.conclusion === 'success') {
+            saveStatus.textContent = await isR2Backend() ? 'Workflow complete — confirming live snapshot…' : 'Workflow complete — awaiting Pages publication…';
+          }
+        }
+      } catch(error) {
+        if (error.message.startsWith('OPENS workflow ')) throw error;
+      }
+      await new Promise(resolve=>setTimeout(resolve,7000));
+    }
+    configLoaded=false;
+    saveStatus.textContent='Request still unconfirmed. Check GitHub Actions and reload CURRENT MATCHES; do not submit again until the outcome is known.';
+    return false;
   }
   let saving = false;
+  drawCurrent();
   async function saveMonitoringState(enabled){
-    if(saving || !currentConfig.competitions.length)return;
-    saving=true;pauseButton.disabled=true;resumeButton.disabled=true;saveButton.disabled=true;
+    if(saving || !configLoaded || !currentConfig.competitions.length)return;
+    saving=true;drawCurrent();
+    saveStatus.textContent=enabled?'RESUMING — Waiting for the refresh workflow…':'PAUSING — Waiting for any running scrape to finish…';
     try {
-      // Only change the monitoring switch; never clear selected competitions or saved results.
-      await saveConfig({...currentConfig,enabled});
+      if (await isR2Backend()) {
+        const operation = await dispatchOperation(enabled?'resume':'pause');
+        if (!await awaitOutcome(operation,cfg=>cfg.enabled===enabled)) return;
+      } else {
+        await saveLegacyConfig({...currentConfig,enabled});
+      }
       if (!enabled) {
         saveStatus.textContent='PAUSED — Existing matches remain published. Future scheduled scrapes are skipped.';
       } else {
-        // RESUME also launches an immediate run using the existing active configuration.
-        // No candidate input: this does not replace the selected competitions.
         try {
-          const token=await getToken();
-          if(!token)throw new Error('GitHub token missing.');
-          const response=await fetch(`${endpoint}/actions/workflows/opens-refresh.yml/dispatches`,{
-            method:'POST',headers:{...headers(token),'Content-Type':'application/json'},
-            body:JSON.stringify({ref:branch,inputs:{force:'true'}})
-          });
-          if(response.status!==204)throw new Error(`HTTP ${response.status}: ${(await response.text()).slice(0,180)}`);
+          await dispatchOperation('refresh',null,true);
           saveStatus.textContent='RUNNING — Monitoring resumed; an immediate scrape was requested.';
         } catch(error) {
           saveStatus.textContent=`RUNNING — Monitoring resumed, but the immediate scrape could not start (${error.message}). Scheduled checks remain enabled.`;
         }
       }
     } catch(error) {
-      saveStatus.textContent=`FAILED — Monitoring status was not changed. ${error.message}`;
-    } finally {saving=false;saveButton.disabled=false;drawCurrent();}
+      saveStatus.textContent=`Unable to confirm monitoring change: ${error.message}`;
+      try { await loadConfig(); } catch (_) {}
+    } finally {saving=false;drawCurrent();}
   }
   pauseButton.addEventListener('click',()=>saveMonitoringState(false));
   resumeButton.addEventListener('click',()=>saveMonitoringState(true));
@@ -199,15 +199,20 @@ export async function initMatchesPreview(){
     if(configured.some(c=>!/^\d+$/.test(String(c.id)))){saveStatus.textContent='Competition IDs must be verified numeric IDs.';return;}
     const rate=Number(refreshRate.value);
     if(![5,10,15,20].includes(rate)){saveStatus.textContent='Select a valid refresh rate.';return;}
-    if(saving)return;
-    saving=true;saveButton.disabled=true;
+    if(saving || !configLoaded)return;
+    saving=true;drawCurrent();
     saveStatus.textContent='CHECKING — Verifying the new competitions before changing CURRENT MATCHES…';
     try{
       const candidate={enabled:true,refresh_minutes:rate,competitions:configured};
-      const {started,token}=await dispatchInitialScrape(candidate);
-      await awaitOutcome(started,token,candidate);
-    }catch(error){saveStatus.textContent=`FAILED — No changes were made. ${error.message}`;}
-    finally{saving=false;saveButton.disabled=false;drawCurrent();}
+      const operation = await dispatchOperation('refresh',candidate,true);
+      if (await awaitOutcome(operation,cfg=>cfg.enabled && Number(cfg.refresh_minutes)===rate &&
+          cfg.competitions.length>0 && cfg.competitions.every(c=>configured.some(e=>String(e.id)===String(c.id))))) {
+        saveStatus.textContent=currentConfig.competitions.length===configured.length
+          ? 'ACTIVE — New matches published; scheduled monitoring is running.'
+          : 'ACTIVE — Available competitions published; unsuccessful selections excluded. Scheduled monitoring is running.';
+      }
+    }catch(error){saveStatus.textContent=`Unable to confirm new matches: ${error.message}`;try{await loadConfig();}catch(_){}}
+    finally{saving=false;drawCurrent();}
   });
   function update(){
     text.textContent = selected.size ? `${selected.size} COMPETITION${selected.size===1?'':'S'} SELECTED` : 'Select competitions…';
@@ -352,7 +357,7 @@ export async function initMatchesPreview(){
     finally{splashSave.disabled=false;}
   });
   try{await loadSplash();}catch(err){splashStatus.textContent=`Unable to load splash settings: ${err.message}`;}
-  try { await loadConfig(); } catch (err) { saveStatus.textContent = `Unable to read active config: ${err.message}`; }
+  try { await loadConfig(); } catch (err) { configLoaded=false; drawCurrent(); saveStatus.textContent = `Unable to read active config: ${err.message}. Reload before changing live tracking.`; }
   let active = false;
   let pollTimer = null;
   let priorStamp = null;
