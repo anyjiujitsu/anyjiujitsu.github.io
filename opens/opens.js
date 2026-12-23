@@ -1,4 +1,5 @@
-/* Isolated OPENS page: reads repository-local IBJJF data, no cross-origin browser scraping. */
+/* OPENS view: read published match snapshots; never scrape IBJJF in the browser. */
+import { readPublishedRoster } from "./live-data.js?v=r2-1";
 
 const $ = id => document.getElementById(id);
 const toggle = $('competitionToggle');
@@ -39,6 +40,8 @@ let competitions = [];
 let roster = { athletes: [], loaded_competition_ids: [], errors: {} };
 let hasRenderedSearch = false;
 let rosterFingerprint = '';
+let rosterKey = '';
+let initialized = false;
 let refreshInFlight = false;
 const ROSTER_POLL_MS = 30000; // Check for published updates every 30 seconds while COMPS is visible.
 const normalized = v => String(v || '').trim().replace(/\s+/g, ' ').toLocaleLowerCase();
@@ -753,8 +756,10 @@ function applySearch({ persist = true } = {}) {
 $('athleteSearchForm').addEventListener('submit', event => event.preventDefault());
 async function initialize() {
   try {
-    const source = await getJson(new URL('./config.json', import.meta.url).href);
-    try { roster = await getJson(new URL('./athletes.json', import.meta.url).href);
+    try { const snapshot = await readPublishedRoster();
+      roster = snapshot.roster;
+      if (!Array.isArray(roster.athletes)) throw new Error('Invalid athlete dataset');
+      rosterKey = snapshot.key;
       rosterFingerprint = JSON.stringify([roster.athletes, roster.published_competitions, roster.loaded_competition_ids, roster.errors]); }
     catch (error) { roster = { athletes: [], loaded_competition_ids: [] }; setStatus(`Athlete data is unavailable: ${error.message}`); }
     // Only published competition data is exposed; newly saved settings wait for a successful scrape.
@@ -768,11 +773,11 @@ async function initialize() {
     if (!status.textContent.includes('unavailable')) {
       setStatus('Select a competition, then choose academies or athletes. Matches update automatically.');
     }
-    if (readSavedSearch()) restoreSearch();
+    if (readSavedSearch() && Array.isArray(roster.athletes) && roster.athletes.length) restoreSearch();
   } catch (error) {
     label.textContent = 'COMPS'; options.textContent = 'Failed to load IBJJF competitions.';
     setStatus(`Unable to load competition data: ${error.message}`);
-  }
+  } finally { initialized = true; }
 }
 updateActiveCount([]);
 initialize();
@@ -864,19 +869,24 @@ async function checkTrackingSplash(){
   } catch(error) { console.warn('Tracking splash settings unavailable:', error); }
   finally { splashRequestInFlight = false; }
 }
-// Background GitHub Actions updates athletes.json; a long-lived browser tab must
+// Background GitHub Actions publishes roster snapshots; a long-lived browser tab must
 // reload that published snapshot independently of the Python scrape interval.
 // This never triggers a scrape, changes admin settings, or edits saved selections.
 async function checkPublishedRoster() {
-  if (refreshInFlight || document.visibilityState === 'hidden' || !isCompsVisible()) return;
+  if (!initialized || refreshInFlight || document.visibilityState === 'hidden' || !isCompsVisible()) return;
   refreshInFlight = true;
   try {
-    const next = await getJson(new URL('./athletes.json', import.meta.url).href, 'no-cache');
+    const snapshot = await readPublishedRoster(rosterKey);
+    const next = snapshot.roster;
+    status.textContent = status.textContent.replace(' Live refresh temporarily unavailable; showing last received matches.', '');
+    if (!next) return;
     if (!Array.isArray(next.athletes)) throw new Error('Invalid athlete dataset');
     // updated_at changes on every successful scrape, even if no match changed.
     // Compare actual published data to avoid flickering the list unnecessarily.
     const nextFingerprint = JSON.stringify([next.athletes, next.published_competitions, next.loaded_competition_ids, next.errors]);
+    rosterKey = snapshot.key;
     if (nextFingerprint === rosterFingerprint) return;
+    const firstGoodRoster = !rosterFingerprint;
     roster = next;
     rosterFingerprint = nextFingerprint;
     const legacyPublished = [...new Map((roster.athletes || []).filter(a => a.competition_id && a.competition_name)
@@ -885,6 +895,10 @@ async function checkPublishedRoster() {
       .filter(c => c.id && c.name)
       .sort((a,b) => String(a.date || '').localeCompare(String(b.date || '')) || a.name.localeCompare(b.name));
     showOptions(); updateLabel(); updateAcademies(); updateAthletes();
+    if (firstGoodRoster) {
+      setStatus('Select a competition, then choose academies or athletes. Matches update automatically.');
+      if (readSavedSearch()) restoreSearch();
+    }
     if (hasRenderedSearch || chosen.size || chosenAcademies.size || chosenAthletes.size) {
       // Keep the user's position in the independent COMPS scroll container.
       const scrollNodes = [];
@@ -908,6 +922,9 @@ async function checkPublishedRoster() {
   } catch (error) {
     // Keep the last good dataset and existing results during network failures.
     console.warn('COMPS published roster refresh unavailable:', error);
+    if (rosterFingerprint && !status.textContent.includes('Live refresh temporarily unavailable')) {
+      setStatus(status.textContent + ' Live refresh temporarily unavailable; showing last received matches.');
+    }
   } finally {
     refreshInFlight = false;
   }
@@ -915,7 +932,7 @@ async function checkPublishedRoster() {
 // Poll only while the browser tab and COMPS slide are active. Observe the
 // existing slide selector so native swipes and button taps both trigger a check.
 function isCompsVisible() {
-  return $('tabComps')?.getAttribute('aria-selected') === 'true';
+  return !$('tabComps') || $('tabComps').getAttribute('aria-selected') === 'true';
 }
 setInterval(checkPublishedRoster, ROSTER_POLL_MS);
 setInterval(checkTrackingSplash, 30000);
