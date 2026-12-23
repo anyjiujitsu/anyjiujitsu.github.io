@@ -1,0 +1,8 @@
+name = "anyjj-opens-live"
+main = "worker.js"
+compatibility_date = "2026-12-23"
+workers_dev = true
+
+[[r2_buckets]]
+binding = "OPENS_DATA"
+bucket_name = "anyjj-opens-live-prod"
