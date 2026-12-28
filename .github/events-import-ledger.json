@@ -4,6 +4,11 @@
       "disposition": "published",
       "row_sha256": "8663d538e6893a99174b12af8a9adff6d768a1717657d6699cbde252221f97e5",
       "source_occurrence_sha256": "3f6fb2129fe87adef0cfa4fdbdcea201467c97a5cd73bd9157e693c01f551e7e"
+    },
+    "ce9efbfb8186ea9ea4891163fa6e7ff7e09190ea09dc31b4ebd05668acdb26e1": {
+      "disposition": "published",
+      "row_sha256": "d244aa128692dd3eca47f811693069cf50b63cfd9e57991b7d09c073cb735202",
+      "source_occurrence_sha256": "ce9efbfb8186ea9ea4891163fa6e7ff7e09190ea09dc31b4ebd05668acdb26e1"
     }
   },
   "environment": "prod",
