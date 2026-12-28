@@ -1,0 +1,41 @@
+name: EVENTS Competition feed (PROD only)
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 4 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: events-competition-feed-prod
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: >-
+      github.repository == 'anyjiujitsu/anyjiujitsu.github.io' &&
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'workflow_dispatch' || vars.EVENTS_DISCOVERY_DAILY == 'true')
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '24'
+      - name: Verify competition and intake rules offline
+        run: |
+          python -m unittest discover -s tests -p 'test_competition*.py'
+          node --test tests/events_intake_worker.mjs
+      - run: python -m pip install 'boto3>=1.35,<2'
+      - name: Refresh and verify the private PROD snapshot
+        env:
+          DAILY: ${{ vars.EVENTS_DISCOVERY_DAILY }}
+          EVENTS_R2_ACCOUNT_ID: ${{ vars.EVENTS_R2_ACCOUNT_ID }}
+          EVENTS_R2_ACCESS_KEY_ID: ${{ secrets.EVENTS_R2_ARCHIVE_ACCESS_KEY_ID }}
+          EVENTS_R2_SECRET_ACCESS_KEY: ${{ secrets.EVENTS_R2_ARCHIVE_SECRET_ACCESS_KEY }}
+        run: python -m competition_discovery.feed

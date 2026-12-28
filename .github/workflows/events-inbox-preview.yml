@@ -1,0 +1,49 @@
+name: EVENTS Muse inbox preview (PROD only)
+run-name: EVENTS inbox read-only preview
+on:
+  workflow_dispatch:
+    inputs:
+      source:
+        description: 'Inspect test deliveries first; approved inbox only after agreement'
+        required: true
+        type: choice
+        default: test
+        options:
+          - test
+          - approved
+permissions:
+  contents: read
+concurrency:
+  group: events-inbox-preview
+  cancel-in-progress: false
+jobs:
+  preview:
+    if: github.repository == 'anyjiujitsu/anyjiujitsu.github.io' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Run offline normalization tests
+        run: python -m unittest discover -s tests -p test_events_intake.py -v
+      - name: Install R2 client
+        run: python -m pip install 'boto3>=1.35,<2'
+      - name: Read PROD inbox and preview normalized rows
+        env:
+          EVENTS_R2_ACCOUNT_ID: ${{ vars.EVENTS_R2_ACCOUNT_ID }}
+          EVENTS_R2_ACCESS_KEY_ID: ${{ secrets.EVENTS_R2_ACCESS_KEY_ID }}
+          EVENTS_R2_SECRET_ACCESS_KEY: ${{ secrets.EVENTS_R2_SECRET_ACCESS_KEY }}
+          INBOX_SOURCE: ${{ inputs.source }}
+        run: python events_intake/inspect_inbox.py --source "$INBOX_SOURCE" --output "${RUNNER_TEMP}/any-events-preview.json"
+      - name: Upload sanitized preview report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: events-inbox-preview-${{ github.run_id }}
+          path: ${{ runner.temp }}/any-events-preview.json
+          retention-days: 7
+          if-no-files-found: warn

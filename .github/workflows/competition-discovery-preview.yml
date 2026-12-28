@@ -1,0 +1,34 @@
+name: EVENTS Smoothcomp preview (PROD only)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: events-smoothcomp-preview-prod
+  cancel-in-progress: false
+jobs:
+  preview:
+    if: github.repository == 'anyjiujitsu/anyjiujitsu.github.io' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Verify discovery rules offline
+        run: python -m unittest discover -s tests -p test_competition_discovery.py -v
+      - name: Compare the public calendar with PROD
+        run: |
+          set -euo pipefail
+          python competition_discovery/smoothcomp.py
+          cat smoothcomp-preview/preview.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Save read-only preview
+        uses: actions/upload-artifact@v6
+        with:
+          name: smoothcomp-prod-preview
+          path: smoothcomp-preview/
+          retention-days: 7
+          if-no-files-found: error

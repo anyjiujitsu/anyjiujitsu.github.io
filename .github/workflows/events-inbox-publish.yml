@@ -1,0 +1,162 @@
+name: EVENTS Muse inbox publisher (PROD only)
+run-name: EVENTS approved inbox - ${{ inputs.mode }}
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Plan is read-only. Publish appends approved PROD events and commits.'
+        required: true
+        type: choice
+        default: plan
+        options:
+          - plan
+          - publish
+permissions:
+  contents: write
+concurrency:
+  group: events-inbox-publish
+  cancel-in-progress: false
+jobs:
+  publisher:
+    if: github.repository == 'anyjiujitsu/anyjiujitsu.github.io' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - name: Enforce production publication switch
+        if: inputs.mode == 'publish'
+        env:
+          PROD_PUBLISH_ENABLED: ${{ vars.EVENTS_PROD_PUBLISH_ENABLED }}
+          RETENTION_ENABLED: ${{ vars.EVENTS_ARCHIVE_ENABLED }}
+        run: |
+          if [ "$PROD_PUBLISH_ENABLED" != true ] || [ "$RETENTION_ENABLED" != true ]; then
+            echo "PROD publication is disabled or retention is not enabled. No writes."
+            exit 1
+          fi
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Run offline event intake and publisher tests
+        run: |
+          python -m unittest discover -s tests -p 'test_events_intake.py' -v
+          python -m unittest discover -s tests -p 'test_events_publish.py' -v
+          python -m unittest discover -s tests -p 'test_events_retention.py' -v
+          python -m unittest discover -s tests -p 'test_events_status.py' -v
+          python -m unittest discover -s tests -p 'test_events_recovery.py' -v
+          python -m unittest discover -s tests -p 'test_events_prod_safety.py' -v
+      - name: Install R2 client
+        run: python -m pip install 'boto3>=1.35,<2'
+      - name: Read approved PROD inbox and prepare publication
+        env:
+          EVENTS_R2_ACCOUNT_ID: ${{ vars.EVENTS_R2_ACCOUNT_ID }}
+          EVENTS_R2_ACCESS_KEY_ID: ${{ secrets.EVENTS_R2_ACCESS_KEY_ID }}
+          EVENTS_R2_SECRET_ACCESS_KEY: ${{ secrets.EVENTS_R2_SECRET_ACCESS_KEY }}
+          PROD_PUBLISH_ENABLED: ${{ vars.EVENTS_PROD_PUBLISH_ENABLED }}
+          PUBLISH_MODE: ${{ inputs.mode }}
+          RETENTION_ENABLED: ${{ vars.EVENTS_ARCHIVE_ENABLED }}
+        run: |
+          set -euo pipefail
+          test -z "$(git status --porcelain)"
+          args=()
+          if [ "$RETENTION_ENABLED" = true ]; then args+=(--retention); fi
+          python -m events_intake.publish_inbox --mode "$PUBLISH_MODE" --output "${RUNNER_TEMP}/any-events-publish.json" "${args[@]}"
+      - name: Commit and push only the event CSV and import ledger
+        if: inputs.mode == 'publish'
+        env:
+          PROD_PUBLISH_PAT: ${{ secrets.EVENTS_GITHUB_PUBLISH_TOKEN }}
+          LEDGER_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REPOSITORY" = anyjiujitsu/anyjiujitsu.github.io
+          test "$GITHUB_REF" = refs/heads/main
+          test "$GITHUB_EVENT_NAME" = workflow_dispatch
+          base="$(git rev-parse HEAD)"
+          ledger=.github/events-import-ledger.json
+          # Only the two tracked files are allowed to change.
+          test -z "$(git ls-files --others --exclude-standard)"
+          changed="$(git diff --name-only HEAD | LC_ALL=C sort)"
+          if [ -z "$changed" ]; then
+            echo "No changes. No commit, push, or Pages deployment."
+            exit 0
+          fi
+          if [ "$changed" = "$ledger" ]; then
+            # A workflow-token-only ledger commit does not trigger Pages.
+            export PUSH_TOKEN="$LEDGER_TOKEN"
+            message="Record processed and held Muse events"
+          elif [ "$changed" = "$(printf '%s\n' "$ledger" events.csv | LC_ALL=C sort)" ]; then
+            export PUSH_TOKEN="$PROD_PUBLISH_PAT"
+            message="Append approved Muse events"
+          else
+            echo "Unexpected changed files; refusing to push."
+            exit 1
+          fi
+          if [ -z "$PUSH_TOKEN" ]; then
+            echo "Missing required PROD publication credential; no changes pushed."
+            exit 1
+          fi
+          # Keep credentials out of the repository, command line, and logs.
+          askpass="$(mktemp "${RUNNER_TEMP}/events-askpass.XXXXXX")"
+          trap 'rm -f "$askpass"' EXIT
+          cat > "$askpass" <<'EOF'
+          #!/bin/sh
+          case "$1" in
+            *Username*) printf '%s\n' x-access-token ;;
+            *) printf '%s\n' "$PUSH_TOKEN" ;;
+          esac
+          EOF
+          chmod 700 "$askpass"
+          export GIT_ASKPASS="$askpass" GIT_TERMINAL_PROMPT=0
+          destination=https://github.com/anyjiujitsu/anyjiujitsu.github.io.git
+          current="$(git ls-remote "$destination" refs/heads/main | cut -f1)"
+          if [ "$current" != "$base" ]; then
+            echo "PROD main changed during processing; rerun the workflow on latest main. No push."
+            exit 1
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- "$ledger" events.csv
+          staged="$(git diff --cached --name-only | LC_ALL=C sort)"
+          test "$staged" = "$changed"
+          git commit -m "$message"
+          # Ordinary fast-forward push, never force or overwrite a concurrent commit.
+          git push "$destination" HEAD:refs/heads/main
+          export PUSHED_COMMIT="$(git rev-parse HEAD)"
+          export CSV_COMMITTED="$([ "$changed" = "$ledger" ] && echo false || echo true)"
+          python - <<'PYREPORT'
+          import json, os
+          from pathlib import Path
+          p = Path(os.environ["RUNNER_TEMP"]) / "any-events-publish.json"
+          report = json.loads(p.read_text())
+          report["git_push_performed"] = True
+          report["commit_sha"] = os.environ["PUSHED_COMMIT"]
+          report["pages_deployment_expected"] = os.environ["CSV_COMMITTED"] == "true"
+          report["published_rows"] = report["rows_to_append"] if report["pages_deployment_expected"] else 0
+          p.write_text(json.dumps(report, indent=2, ensure_ascii=False)+"\n", encoding="utf-8")
+          PYREPORT
+          if [ "$changed" = "$ledger" ]; then
+            echo "Ledger-only commit pushed. No Pages build requested."
+          else
+            echo "CSV and ledger committed together. Verify Pages deployment in Actions."
+          fi
+      - name: Archive verified PROD deliveries after commit
+        if: inputs.mode == 'publish' && vars.EVENTS_ARCHIVE_ENABLED == 'true'
+        env:
+          EVENTS_R2_ACCOUNT_ID: ${{ vars.EVENTS_R2_ACCOUNT_ID }}
+          PROD_PUBLISH_ENABLED: ${{ vars.EVENTS_PROD_PUBLISH_ENABLED }}
+          EVENTS_R2_ARCHIVE_ACCESS_KEY_ID: ${{ secrets.EVENTS_R2_ARCHIVE_ACCESS_KEY_ID }}
+          EVENTS_R2_ARCHIVE_SECRET_ACCESS_KEY: ${{ secrets.EVENTS_R2_ARCHIVE_SECRET_ACCESS_KEY }}
+        run: |
+          python -m events_intake.retire_inbox --manifest "${RUNNER_TEMP}/any-events-retention-manifest.json" --report "${RUNNER_TEMP}/any-events-publish.json"
+      - name: Upload sanitized publication report
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: events-inbox-publish-${{ github.run_id }}
+          path: ${{ runner.temp }}/any-events-publish.json
+          retention-days: 7
+          if-no-files-found: warn
