@@ -1,5 +1,11 @@
 {
-  "schema": 1,
+  "entries": {
+    "c1d81c29461d9c2096e4f17d8194a2f925008ead94e164d452bcede627dcbee5": {
+      "disposition": "published",
+      "row_sha256": "8663d538e6893a99174b12af8a9adff6d768a1717657d6699cbde252221f97e5",
+      "source_occurrence_sha256": "3f6fb2129fe87adef0cfa4fdbdcea201467c97a5cd73bd9157e693c01f551e7e"
+    }
+  },
   "environment": "prod",
-  "entries": {}
+  "schema": 1
 }
