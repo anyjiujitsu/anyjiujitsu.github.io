@@ -1,0 +1,20 @@
+name = "anyjj-events-intake-prod"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[[r2_buckets]]
+binding = "EVENTS_INBOX"
+bucket_name = "anyjj-events-inbox-prod"
+
+# MUSE_WEBHOOK_TOKEN is a Cloudflare runtime secret (never commit its value).
+# No cron triggers; Muse initiates all deliveries.
+# Enable only after the PROD trigger consumer is configured and tested.
+[vars]
+EVENTS_AUTOMATION_ENABLED = "false"
+EVENTS_PROD_INTAKE_ENABLED = "false"
+COMPETITION_PUBLICATION_ENABLED = "false"
+
+[[queues.producers]]
+binding = "EVENTS_TRIGGER_QUEUE"
+queue = "anyjj-events-publish-prod"

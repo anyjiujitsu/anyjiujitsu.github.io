@@ -1,0 +1,24 @@
+name = "anyjj-events-trigger-prod"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+workers_dev = false
+preview_urls = false
+
+[vars]
+EVENTS_AUTOMATION_ENABLED = "false"
+
+[[r2_buckets]]
+binding = "EVENTS_INBOX"
+bucket_name = "anyjj-events-inbox-prod"
+
+[[queues.producers]]
+binding = "EVENTS_TRIGGER_QUEUE"
+queue = "anyjj-events-publish-prod"
+
+[[queues.consumers]]
+queue = "anyjj-events-publish-prod"
+max_batch_size = 10
+max_batch_timeout = 60
+max_concurrency = 1
+max_retries = 5
+dead_letter_queue = "anyjj-events-publish-prod-dlq"
