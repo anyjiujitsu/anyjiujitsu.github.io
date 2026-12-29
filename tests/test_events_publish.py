@@ -8,7 +8,7 @@ from zoneinfo import ZoneInfo
 
 from events_intake import inspect_inbox as p
 from events_intake import publish_inbox as pub
-from test_events_intake import event,gym,record
+from test_events_intake import event,gym,record,story_event,story_record
 
 NOW=datetime(2026,12,24,15,0,tzinfo=ZoneInfo("America/New_York"))
 
@@ -163,6 +163,30 @@ class TestPublication(unittest.TestCase):
         self.assertEqual(rows,[])
         self.assertEqual(ledger,pub.empty_ledger())
         self.assertEqual(r["counts"]["held"],2)
+
+    def test_story_publication_ledger_replay_cross_source_and_edit(self):
+        a=story_event()
+        def run(e,existing=(),ledger=None,n="a"):
+            return pub.plan_import([story_record([e],n,mode="approved")],[gym()],
+                                   list(existing),ledger or pub.empty_ledger(),NOW,retention=True)
+        rows,ledger,report=run(a)
+        self.assertEqual(len(rows),1)
+        cid=p.digest(a["candidate_id"])
+        self.assertEqual(ledger["entries"][cid]["source_occurrence_sha256"],cid)
+        # Existing ledger prevents resurrection even if the published row is removed.
+        self.assertEqual(run(a,ledger=ledger)[0],[])
+        self.assertEqual(run(a,existing=rows,ledger=ledger)[2]["counts"]["previously_processed"],1)
+        self.assertIn("processed_candidate_changed",
+                      run(dict(a,event_name="Edited Open Mat: 9AM"),ledger=ledger,n="b")[2]["hold_reasons"])
+        post=event(event_date_text=a["event_date_text"])
+        self.assertEqual(plan([post],ledger=ledger)[0],[])
+        self.assertEqual(plan([post],ledger=ledger)[2]["counts"]["previously_processed"],1)
+
+    def test_story_same_day_start_guard_is_preserved(self):
+        a=story_event(event_date_text="Thu 2026-12-24, 9 AM")
+        rows,_,report=pub.plan_import([story_record([a],mode="approved")],[gym()],[],pub.empty_ledger(),NOW)
+        self.assertEqual(rows,[])
+        self.assertIn("same_day_start_passed",report["hold_reasons"])
 
 if __name__=="__main__":
     unittest.main()

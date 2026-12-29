@@ -18,6 +18,7 @@ from zoneinfo import ZoneInfo
 REPO = "anyjiujitsu/anyjiujitsu.github.io"
 BUCKET = "anyjj-events-inbox-prod"
 SOURCE = "instagram-via-muse"
+STORY_SOURCE = "instagram-story-via-muse"
 PREFIXES = {"test": "test/approved/v2/", "approved": "approved/v2/"}
 ROOT = Path(__file__).resolve().parents[1]
 if __name__ == "__main__" and not __package__:
@@ -31,6 +32,9 @@ CATEGORIES = ["Seminar", "Open Mat", "Women's Only", "Workshop", "Charity Event"
 STATES = {"MA": "Massachusetts", "CT": "Connecticut", "RI": "Rhode Island",
           "NH": "New Hampshire", "ME": "Maine", "VT": "Vermont"}
 URL = re.compile(r"https://www\.instagram\.com/(?:p|reel|tv)/[A-Za-z0-9_-]+/")
+STORY_ID = re.compile(r"story:([a-z0-9_.]{1,30}):(\d{4}-\d{2}-\d{2}):[a-z0-9][a-z0-9_-]{0,255}")
+STORY_PROFILE = re.compile(r"https://www\.instagram\.com/([a-zA-Z0-9_.]{1,30})/")
+STORY_RESERVED = {"p", "reel", "reels", "tv", "stories", "explore", "accounts"}
 HASH = re.compile(r"[a-f0-9]{64}")
 ISO_DATE = re.compile(r"(?<!\d)\d{4}-\d{2}-\d{2}(?!\d)")
 US_DATE = re.compile(r"(?<![\d/])\d{1,2}/\d{1,2}/\d{4}(?![\d/])")
@@ -347,6 +351,27 @@ def normalize(event, gyms, today):
     return row, match_method, reasons
 
 
+def validate_story(e):
+    cid, url = e.get("candidate_id"), e.get("source_url")
+    identity = STORY_ID.fullmatch(cid) if isinstance(cid, str) else None
+    profile = STORY_PROFILE.fullmatch(url) if isinstance(url, str) else None
+    if not identity:
+        raise ValueError("invalid_event_identity")
+    try:
+        date.fromisoformat(identity[2])
+    except ValueError:
+        raise ValueError("invalid_event_identity") from None
+    account = identity[1]
+    if (not profile or profile[1].lower() != account or account in STORY_RESERVED
+            or account.startswith(".") or account.endswith(".") or ".." in account
+            or handle(e.get("instagram_handle")) != account):
+        raise ValueError("invalid_event_identity")
+    if e.get("media_type") != "story" or timestamp(e.get("approved_at")) is None:
+        raise ValueError("invalid_story_metadata")
+    # The date within the ID is provenance, not the approved event date.
+    # A verified correction must preserve the exact frozen candidate ID.
+
+
 def validate_batch(record, object_key, mode):
     prefix = PREFIXES[mode]
     if not object_key.startswith(prefix) or not object_key.endswith(".json"):
@@ -357,7 +382,7 @@ def validate_batch(record, object_key, mode):
     if not isinstance(record, dict) or record.get("inbox_schema_version") != 2 or record.get("environment") != "prod" or record.get("mode") != mode or record.get("delivery_id") != identifier:
         raise ValueError("invalid_record_metadata")
     payload = record.get("payload")
-    if not isinstance(payload,dict) or payload.get("schema_version")!="2.0" or payload.get("source") not in {SOURCE, *COMP_SOURCES}:
+    if not isinstance(payload,dict) or payload.get("schema_version")!="2.0" or payload.get("source") not in {SOURCE, STORY_SOURCE, *COMP_SOURCES}:
         raise ValueError("invalid_payload")
     events = payload.get("events")
     counts = payload.get("counts")
@@ -373,7 +398,9 @@ def validate_batch(record, object_key, mode):
         cid, url = e.get("candidate_id"),e.get("source_url")
         if competition:
             validate_competition(e, payload["source"])
-        elif not isinstance(cid,str) or len(cid)>2048 or not isinstance(url,str) or not URL.fullmatch(url) or not (cid==url or cid.startswith(url+"|") and cid[len(url)+1:].strip()):
+        elif payload["source"] == STORY_SOURCE:
+            validate_story(e)
+        elif e.get("media_type") == "story" or not isinstance(cid,str) or len(cid)>2048 or not isinstance(url,str) or not URL.fullmatch(url) or not (cid==url or cid.startswith(url+"|") and cid[len(url)+1:].strip()):
             raise ValueError("invalid_event_identity")
         if cid in seen:
             raise ValueError("duplicate_id_in_batch")
@@ -459,16 +486,22 @@ def occurrence_metadata(event):
     Instagram /p/ versus /reel/ routes; no raw URL in reports or ledger."""
     if text(event.get("candidate_id")).startswith(COMP_PREFIXES):
         return digest(event["candidate_id"]), None
+    story_id = (digest(event["candidate_id"])
+                if STORY_ID.fullmatch(text(event.get("candidate_id"))) else None)
     d, issue = parse_event_date(event.get("event_date_text"))
     times, uncertain = start_times(event.get("event_date_text"))
     if not times and not uncertain:
         times, uncertain = start_times(event.get("event_name"))
     if issue or uncertain or len(times) > 1:
-        return None, None
+        return story_id, None
     minute = None
     if times:
         h,m,mer=times[0]
         minute=(h%12)*60+m+(720 if mer=="PM" else 0)
+    # A profile is shared by all screenshots from the same account. Do not
+    # use it as a post shortcode or infer identity from edited date/time.
+    if story_id:
+        return story_id, minute
     # validate_batch has already checked the complete URL.
     shortcode=event["source_url"].rstrip("/").rsplit("/",1)[1]
     return digest(json.dumps([shortcode,d.isoformat(),minute],separators=(",",":"))),minute

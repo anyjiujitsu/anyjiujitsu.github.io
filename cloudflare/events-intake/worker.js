@@ -4,6 +4,8 @@
 // Optional direct Queue notification after a durable approved-only write.
 const HOST = 'anyjj-events-intake-prod.anynejiujitsu.workers.dev';
 const SOURCE = 'instagram-via-muse';
+const STORY_SOURCE = 'instagram-story-via-muse';
+const STORY_ID = /^story:([a-z0-9_.]{1,30}):(\d{4}-\d{2}-\d{2}):[a-z0-9][a-z0-9_-]{0,255}$/;
 const LIMIT = 1024 * 1024;
 const MAX_EVENTS = 500;
 const encoder = new TextEncoder();
@@ -46,7 +48,8 @@ function validTimestamp(s) {
 function normalize(value) {
   checkKeys(value, ['schema_version','source','run_date','generated_at','counts','events','recovery_of'], 'invalid_envelope');
   if (value.schema_version !== '2.0') invalid('unsupported_schema');
-  if (value.source !== SOURCE) invalid('invalid_source');
+  if (value.source !== SOURCE && value.source !== STORY_SOURCE) invalid('invalid_source');
+  const story = value.source === STORY_SOURCE;
   if (!validDate(value.run_date)) invalid('invalid_run_date');
   if (!validTimestamp(value.generated_at)) invalid('invalid_generated_at');
   checkKeys(value.counts, ['approved'], 'invalid_counts');
@@ -62,8 +65,23 @@ function normalize(value) {
     if (c.approval_status !== 'approved') invalid('event_not_approved');
     const candidate_id = bounded(c.candidate_id, 2048, 'invalid_candidate_id');
     const source_url = bounded(c.source_url, 512, 'invalid_source_url');
-    if (!/^https:\/\/www\.instagram\.com\/(?:p|reel|tv)\/[A-Za-z0-9_-]+\/$/.test(source_url)) invalid('invalid_source_url');
-    if (candidate_id !== source_url && !(candidate_id.startsWith(source_url + '|') && candidate_id.slice(source_url.length + 1).trim())) invalid('invalid_candidate_id');
+    if (story) {
+      // A Story screenshot has no durable post permalink. Its frozen ID
+      // identifies the occurrence; the profile identifies the source account.
+      const id = candidate_id.match(STORY_ID);
+      if (!id || id[0] !== candidate_id || id[2].startsWith('0000-') || !validDate(id[2])) invalid('invalid_candidate_id');
+      const profile = source_url.match(PROFILE);
+      if (!validProfile(source_url) || profile[0] !== source_url || profile[1].toLowerCase() !== id[1])
+        invalid('invalid_source_url');
+      if (typeof c.instagram_handle !== 'string' ||
+          c.instagram_handle.trim().replace(/^@/,'').toLowerCase() !== id[1])
+        invalid('invalid_instagram_handle');
+      if (c.media_type !== 'story') invalid('invalid_media_type');
+      if (!validTimestamp(c.approved_at)) invalid('invalid_approved_at');
+    } else {
+      if (!/^https:\/\/www\.instagram\.com\/(?:p|reel|tv)\/[A-Za-z0-9_-]+\/$/.test(source_url)) invalid('invalid_source_url');
+      if (candidate_id !== source_url && !(candidate_id.startsWith(source_url + '|') && candidate_id.slice(source_url.length + 1).trim())) invalid('invalid_candidate_id');
+    }
     if (seen.has(candidate_id)) invalid('duplicate_candidate_id');
     seen.add(candidate_id);
     const section = c.section ?? null;
@@ -74,7 +92,7 @@ function normalize(value) {
     }
     if (normalized.approved_at !== null && !validTimestamp(normalized.approved_at)) invalid('invalid_approved_at');
     if (normalized.post_created_at !== null && !validTimestamp(normalized.post_created_at)) invalid('invalid_post_created_at');
-    if (normalized.media_type !== null && !['image','video','carousel','reel'].includes(normalized.media_type)) invalid('invalid_media_type');
+    if (!story && normalized.media_type !== null && !['image','video','carousel','reel'].includes(normalized.media_type)) invalid('invalid_media_type');
     if (normalized.caption !== null && /^<full caption text captured at scan time/i.test(normalized.caption)) invalid('placeholder_caption');
     return normalized;
   });
@@ -82,7 +100,7 @@ function normalize(value) {
   if (owns(value,'recovery_of') &&
       (typeof value.recovery_of !== 'string' || !/^[a-f0-9]{64}$/.test(value.recovery_of) ||
        events.length !== 1 || !events[0].approved_at)) invalid('invalid_recovery_envelope');
-  return {schema_version:'2.0', source:SOURCE, run_date:value.run_date,
+  return {schema_version:'2.0', source:value.source, run_date:value.run_date,
     generated_at:value.generated_at, counts:{approved}, events,
     ...(owns(value,'recovery_of') ? {recovery_of:value.recovery_of} : {})};
 }
@@ -444,6 +462,13 @@ export default {
         if (!object(input) || input.environment !== 'prod') invalid('invalid_environment');
         const {environment,...envelope}=input;
         payload=normalize(envelope);
+        // Story rollout is independently disabled until explicitly enabled.
+        // The nonpublishing test endpoint remains available; existing feed
+        // and competition publication switches are unaffected.
+        if (!test && payload.source===STORY_SOURCE &&
+            (env.STORY_PUBLICATION_ENABLED!=='true' ||
+             env.EVENTS_AUTOMATION_ENABLED!=='true' || typeof env.EVENTS_TRIGGER_QUEUE?.send!=='function'))
+          invalid('story_publication_disabled',503);
       }
       // Ignore delivery timestamp when hashing. Never overwrite a previously accepted batch.
       const {generated_at,...identity} = payload;

@@ -368,5 +368,102 @@ class TestInbox(unittest.TestCase):
         r=inspect([event()],gyms=[g])
         self.assertIn("missing_or_invalid_gym_coordinates",r["hold_reasons"])
 
+def story_event(**changes):
+    e=event(candidate_id="story:examplegym:2027-01-01:holiday-open-mat-900am",
+            source_url="https://www.instagram.com/examplegym/",media_type="story",
+            scraped_from="[STORY_SCRAPE]",approved_at="2026-12-28T16:37:08.251Z",
+            caption=None,post_created_at=None,event_date_text="Fri 2027-01-01, 9 AM")
+    e.update(changes)
+    return e
+
+
+def story_record(events, n="a", mode="test", received_at=None):
+    k,r=record(events,n,mode,received_at)
+    r["payload"]["source"]=p.STORY_SOURCE
+    return k,r
+
+
+class TestStoryIntake(unittest.TestCase):
+    def preview(self, records, existing=(), gyms=None):
+        return p.inspect_records(records,gyms if gyms is not None else [gym()],
+                                 list(existing),date(2026,12,28),"test")
+
+    def test_faa_story_original_holds_corrected_date_keeps_identity(self):
+        # Offline reproduction only; the proposed Jan 2 correction is a test,
+        # not confirmation of the date actually advertised by the organizer.
+        e=story_event(
+            candidate_id="story:faa_ct:2027-01-01:holiday-open-mat-1000am-saturday",
+            source_url="https://www.instagram.com/faa_ct/",instagram_handle="@faa_ct",
+            host_name="Fighting Arts Academy CT",city="Milford",state="Connecticut",
+            event_name="Holiday Open Mat: 10:00AM",section="possible",
+            event_date_text="Sat 1/1/27 10:00AM-12:00PM",
+            notes="Date conflict on flyer: New Years Day Closed.")
+        g=[gym(e["host_name"],e["city"],e["state"],"faa_ct")]
+        for dates,reason in ((e["event_date_text"],"missing_explicit_date"),
+                             ("Saturday 01/01/2027 10:00AM-12:00PM","weekday_date_conflict")):
+            result=self.preview([story_record([dict(e,event_date_text=dates)])],gyms=g)
+            self.assertEqual(result["counts"]["held"],1)
+            self.assertIn(reason,result["hold_reasons"])
+            self.assertEqual(result["results"][0]["source_occurrence_sha256"],p.digest(e["candidate_id"]))
+        corrected=dict(e,event_date_text="Saturday 01/02/2027 10:00AM-12:00PM",
+                       approved_at="2026-12-28T17:10:00Z")
+        result=self.preview([story_record([corrected])],gyms=g)
+        self.assertEqual(result["counts"]["ready"],1)
+        item=result["results"][0]
+        self.assertEqual(item["normalized_preview"]["DATE"],"01/02/2027")
+        self.assertEqual(item["normalized_preview"]["DAY"],"Saturday")
+        self.assertEqual(item["start_minute_local"],600)
+        self.assertEqual(item["source_occurrence_sha256"],p.digest(e["candidate_id"]))
+
+    def test_multiple_occurrences_and_idempotent_replay(self):
+        a=story_event()
+        b=story_event(candidate_id="story:examplegym:2027-01-02:holiday-open-mat-900am",
+                      event_date_text="Sat 2027-01-02, 9 AM")
+        r=self.preview([story_record([a,b]),story_record([a],"b")])
+        self.assertEqual(r["counts"],{"ready":2,"duplicate":0,"held":0})
+        self.assertEqual(r["repeated_candidate_occurrences"],1)
+        self.assertEqual(len({x["source_occurrence_sha256"] for x in r["results"]}),2)
+
+    def test_story_and_feed_share_normalized_row_dedup(self):
+        a=story_event()
+        b=event(event_date_text=a["event_date_text"])
+        r=self.preview([story_record([a]),record([b],"b")])
+        self.assertEqual(r["counts"],{"ready":1,"duplicate":1,"held":0})
+        row=next(x["normalized_preview"] for x in r["results"] if x["status"]=="ready")
+        self.assertEqual(self.preview([story_record([a])],existing=[row])["counts"]["duplicate"],1)
+
+    def test_multiple_same_day_same_category_remain_conservatively_held(self):
+        a=story_event()
+        b=story_event(candidate_id="story:examplegym:2027-01-01:holiday-open-mat-300pm",
+                      event_name="Holiday Open Mat: 3PM",event_date_text="Fri 2027-01-01, 3 PM")
+        r=self.preview([story_record([a,b])])
+        self.assertEqual(r["counts"]["held"],2)
+        self.assertIn("possible_duplicate_same_venue_date_category",r["hold_reasons"])
+        self.assertEqual(len({x["source_occurrence_sha256"] for x in r["results"]}),2)
+
+    def test_profile_is_not_a_post_or_a_general_url(self):
+        a=story_event()
+        for changes in (
+            dict(source_url="https://www.instagram.com/other/"),
+            dict(source_url="https://www.instagram.com/p/abc/"),
+            dict(source_url="https://www.instagram.com/examplegym/?x=1"),
+            dict(source_url="https://www.instagram.com/examplegym/\n"),
+            dict(instagram_handle="@other"),
+            dict(media_type="image"),dict(approved_at=None),
+            dict(candidate_id="story:examplegym:2027-02-30:bad"),
+            dict(candidate_id="story:examplegym:0000-01-01:bad"),
+            dict(candidate_id="story:ExampleGym:2027-01-01:bad"),
+            dict(candidate_id=a["candidate_id"]+"\n"),
+            dict(approval_status="pending"),
+            dict(candidate_id="story:stories:2027-01-01:a",
+                 source_url="https://www.instagram.com/stories/",instagram_handle="@stories")
+        ):
+            with self.subTest(changes=changes):
+                r=self.preview([story_record([dict(a,**changes)])])
+                self.assertEqual(len(r["rejected_batches"]),1)
+                self.assertEqual(r["received_approved_events"],0)
+        for rec in (record([a]),story_record([a,event()]),record([event(media_type="story")])):
+            self.assertEqual(len(self.preview([rec])["rejected_batches"]),1)
+
 if __name__=="__main__":
     unittest.main()

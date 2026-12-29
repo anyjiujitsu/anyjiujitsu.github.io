@@ -8,7 +8,7 @@ from zoneinfo import ZoneInfo
 from events_intake import inspect_inbox as reader, publish_inbox as pub, retire_inbox as retire
 from events_intake import publication_status as status
 from events_intake.held_recovery import archived_parent
-from test_events_intake import event, gym, record
+from test_events_intake import event, gym, record, story_event, story_record
 from test_events_retention import MemoryR2
 
 NOW=datetime(2026,12,26,15,0,tzinfo=ZoneInfo("America/New_York"))
@@ -223,5 +223,34 @@ class TestRecovery(unittest.TestCase):
                 reader.validate_batch(r,key,"approved")
 
 
+class TestStoryRecovery(unittest.TestCase):
+    def test_archived_story_hold_requires_explicit_fresh_reapproval(self):
+        e=story_event(event_date_text="Saturday 01/01/2027, 9 AM",
+                      approved_at="2026-12-24T19:00:00Z")
+        old=story_record([e],mode="approved",received_at="2026-12-24T20:00:00Z")
+        client=ArchiveR2([])
+        rows,ledger,report=plan([old])
+        self.assertEqual(rows,[])
+        self.assertIn("weekday_date_conflict",report["hold_reasons"])
+        cid=reader.digest(e["candidate_id"])
+        self.assertEqual(ledger["holds"][cid],[cid])
+        archive(old,rows,ledger,report,client)
+        corrected=dict(e,event_date_text="Saturday 01/02/2027, 9 AM",
+                       approved_at="2026-12-26T19:00:00Z")
+        new=story_record([corrected],"b",mode="approved",
+                         received_at="2026-12-26T19:01:00Z")
+        self.assertIn("previously_held_requires_resolution",
+                      plan([new],ledger,client)[2]["hold_reasons"])
+        new[1]["payload"]["recovery_of"]="a"*64
+        rows,ledger,report=plan([new],ledger,client)
+        self.assertEqual(len(rows),1)
+        self.assertEqual(rows[0]["DATE"],"01/02/2027")
+        self.assertEqual(report["recovery_revalidations"],1)
+        archive(new,rows,ledger,report,client)
+        self.assertEqual(json.loads(client.data[status.receipt_key("a"*64)])["candidates"][cid]["state"],"held")
+        self.assertEqual(json.loads(client.data[status.receipt_key("b"*64)])["candidates"][cid]["state"],"committed")
+        self.assertFalse(plan([new],ledger,client,existing=rows)[0])
+
 if __name__=="__main__":
     unittest.main()
+

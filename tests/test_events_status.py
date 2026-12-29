@@ -3,7 +3,7 @@ import json
 import unittest
 from events_intake import publication_status as status, inspect_inbox as reader
 from events_intake import retire_inbox as retire, publish_inbox as pub
-from test_events_intake import event, gym
+from test_events_intake import event, gym, story_event, story_record
 from test_events_retention import batch, make, MemoryR2, NOW
 
 
@@ -84,3 +84,18 @@ class TestPublicationReceipts(unittest.TestCase):
     def test_status_namespace_separate_from_expiring_archive(self):
         self.assertEqual(status.receipt_key("a"*64),"status/v2/"+"a"*64+".json")
         with self.assertRaises(ValueError): status.receipt_key("../test")
+
+    def test_story_receipt_archive_and_replay(self):
+        e=story_event()
+        records=[story_record([e],mode="approved",received_at="2026-12-28T17:00:00Z")]
+        rows,ledger,report,manifest=make(records)
+        self.assertEqual(len(rows),1)
+        receipt=status.build_receipt(*records[0],committed_report(report),ledger,rows,[gym()])
+        cid=reader.digest(e["candidate_id"])
+        self.assertEqual(receipt["candidates"][cid]["state"],"committed")
+        client=MemoryR2(records)
+        def store(k,r):
+            status.store_receipt(client,status.build_receipt(k,r,committed_report(report),ledger,rows,[gym()]))
+        self.assertEqual(retire.archive_one(client,manifest["objects"][0],write_status=store),"processed")
+        self.assertEqual(retire.archive_one(client,manifest["objects"][0],write_status=store),"already_archived")
+        self.assertEqual(make(records,ledger)[0],[])

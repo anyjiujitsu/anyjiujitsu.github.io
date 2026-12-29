@@ -597,3 +597,137 @@ test('production rejects absent or DEV Instagram environment on both routes',asy
   }
   assert.equal(data.size,0);
 });
+
+function storyFixture() {
+  // Frozen ID uses the original date. The approved event date may be corrected.
+  const p=fixture();
+  p.source='instagram-story-via-muse';
+  p.run_date='2026-12-27';
+  p.generated_at='2026-12-28T16:46:43.024386+00:00';
+  p.counts.approved=1;
+  p.events=[{
+    candidate_id:'story:faa_ct:2027-01-01:holiday-open-mat-1000am-saturday',
+    approval_status:'approved',approved_at:'2026-12-28T16:37:08.251Z',
+    section:'possible',category:'Open Mat',event_name:'Holiday Open Mat: 10:00AM',
+    host_name:'Fighting Arts Academy CT',instagram_handle:'@faa_ct',city:'Milford',
+    state:'Connecticut',event_date_text:'Sat 1/1/27 10:00AM-12:00PM',
+    open_to_all:'Not stated',notes:'Weekday and date conflict; verify before publishing.',
+    source_url:'https://www.instagram.com/faa_ct/',scraped_from:'[STORY_SCRAPE]',
+    caption:null,post_created_at:null,media_type:'story'
+  }];
+  return p;
+}
+test('Story source supports isolated test, then approved PROD queue receipt and immutable retry',async()=>{
+  const {env,data}=setup(); const messages=[];
+  env.EVENTS_AUTOMATION_ENABLED='true';
+  env.STORY_PUBLICATION_ENABLED='true';
+  env.EVENTS_TRIGGER_QUEUE={async send(m){assert.ok(data.has(m.object.key));messages.push(m);}};
+  const p=storyFixture();
+  // Deliberately not a real submission. Normalization is handled by Python.
+  const t=await send(env,p,{path:'/v2/muse/approved/test'});
+  assert.equal(t.status,201);assert.equal(t.body.mode,'test');assert.equal(messages.length,0);
+  const corrected=structuredClone(p);
+  corrected.events[0].event_date_text='Saturday 01/02/2027 10:00AM-12:00PM';
+  corrected.events[0].approved_at='2026-12-28T17:10:00Z';
+  const r=await send(env,corrected);
+  assert.equal(r.status,201);assert.equal(r.body.environment,'prod');
+  assert.equal(messages.length,1);
+  const stored=data.get(messages[0].object.key);
+  assert.equal(stored.payload.source,'instagram-story-via-muse');
+  assert.equal(stored.payload.events[0].candidate_id,p.events[0].candidate_id);
+  assert.equal(stored.payload.events[0].caption,null);
+  corrected.generated_at='2026-12-28T17:11:00Z';
+  const retry=await send(env,corrected);
+  assert.equal(retry.status,200);assert.equal(retry.body.duplicate,true);
+  assert.equal(retry.body.delivery_id,r.body.delivery_id);
+  assert.equal(data.size,2);assert.equal(messages.length,2);
+  assert.equal((await check(env,r.body.delivery_id,p.events[0].candidate_id)).body.publication_status,'pending');
+});
+test('Story batches accept distinct frozen occurrence IDs from a shared profile',async()=>{
+  const {env,data}=setup();const p=storyFixture();
+  p.events.push({...p.events[0],candidate_id:'story:faa_ct:2027-01-03:holiday-open-mat-1200pm',
+    event_date_text:'Sunday 01/03/2027 12PM',event_name:'Holiday Open Mat: 12PM'});
+  p.counts.approved=2;
+  assert.equal((await send(env,p,{path:'/v2/muse/approved/test'})).status,201);
+  p.events[1].candidate_id=p.events[0].candidate_id;
+  assert.equal((await send(env,p,{path:'/v2/muse/approved/test'})).body.error,'duplicate_candidate_id');
+  assert.equal(data.size,1);
+});
+test('Story contract rejects invalid source, media, profile, approval, ID and mixed batches',async()=>{
+  const {env,data}=setup();
+  const cases=[
+    p=>p.source='instagram-via-muse',
+    p=>p.events[0].source_url='https://www.instagram.com/p/Test123/',
+    p=>p.events[0].source_url='https://www.instagram.com/other/',
+    p=>p.events[0].source_url+='\n',
+    p=>p.events[0].source_url='https://www.instagram.com/faa_ct/?test=1',
+    p=>p.events[0].source_url='https://example.com/faa_ct/',
+    p=>p.events[0].instagram_handle='@other',
+    p=>p.events[0].candidate_id='story:faa_ct:2027-02-30:test',
+    p=>p.events[0].candidate_id='story:faa_ct:0000-01-01:test',
+    p=>p.events[0].candidate_id='story:FAA_CT:2027-01-01:test',
+    p=>p.events[0].candidate_id+='\n',
+    p=>{p.events[0].candidate_id='story:stories:2027-01-01:test';p.events[0].instagram_handle='@stories';p.events[0].source_url='https://www.instagram.com/stories/';},
+    p=>p.events[0].media_type='image',
+    p=>p.events[0].media_type=null,
+    p=>p.events[0].approved_at=null,
+    p=>p.events[0].approval_status='pending',
+    p=>{p.events.push(fixture().events[0]);p.counts.approved=2;}
+  ];
+  for(const mutate of cases) {
+    const p=storyFixture();mutate(p);
+    for(const path of ['/v2/muse/approved','/v2/muse/approved/test'])
+      assert.equal((await send(env,p,{path})).status,422);
+  }
+  const post=fixture();post.events[0].media_type='story';
+  assert.equal((await send(env,post)).status,422);
+  assert.equal(data.size,0);
+});
+
+
+test('PROD Story rollout fails closed independently; only test storage allowed until enabled',async()=>{
+  const {env,data}=setup();const messages=[];
+  env.EVENTS_AUTOMATION_ENABLED='true';
+  env.EVENTS_TRIGGER_QUEUE={async send(m){messages.push(m)}};
+  const p=storyFixture();
+  for (const flag of [undefined,'false','TRUE',true]) {
+    env.STORY_PUBLICATION_ENABLED=flag;
+    const r=await send(env,p);
+    assert.equal(r.status,503);
+    assert.equal(r.body.error,'story_publication_disabled');
+  }
+  assert.equal(data.size,0);
+  assert.equal(messages.length,0);
+  const t=await send(env,p,{path:'/v2/muse/approved/test'});
+  assert.equal(t.status,201);
+  assert.equal(messages.length,0);
+  assert.ok([...data.keys()].every(k=>k.startsWith('test/')));
+  // Existing feed approvals are not affected by the independent Story gate.
+  env.STORY_PUBLICATION_ENABLED='false';
+  assert.equal((await send(env,fixture())).status,201);
+  assert.equal(messages.length,1);
+  env.STORY_PUBLICATION_ENABLED='true';
+  env.EVENTS_AUTOMATION_ENABLED='false';
+  assert.equal((await send(env,p)).body.error,'story_publication_disabled');
+  env.EVENTS_AUTOMATION_ENABLED='true';
+  delete env.EVENTS_TRIGGER_QUEUE;
+  assert.equal((await send(env,p)).body.error,'story_publication_disabled');
+  env.EVENTS_TRIGGER_QUEUE={async send(m){messages.push(m)}};
+  env.EVENTS_PROD_INTAKE_ENABLED='false';
+  assert.equal((await send(env,p)).body.error,'production_intake_disabled');
+  assert.equal(messages.length,1);
+});
+
+test('PROD Story rejects missing or DEV environment, including test route',async()=>{
+  const {env,data}=setup();
+  env.STORY_PUBLICATION_ENABLED='true';
+  for(const v of ['dev','qa',undefined]) {
+    const p=storyFixture();p.environment=v;
+    for (const path of ['/v2/muse/approved','/v2/muse/approved/test']) {
+      const r=await send(env,p,{path});
+      assert.equal(r.status,422);
+      assert.equal(r.body.error,'invalid_environment');
+    }
+  }
+  assert.equal(data.size,0);
+});
