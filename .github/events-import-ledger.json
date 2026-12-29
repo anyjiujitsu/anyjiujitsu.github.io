@@ -1,5 +1,10 @@
 {
   "entries": {
+    "6e864bf104187d96b59276056ce6c101a290cda1ccf6dad91099237eebdb07d8": {
+      "disposition": "published",
+      "row_sha256": "1a7500a7dac006870bd8d489516808a8a689e7911154b498df47ed4359c0d45c",
+      "source_occurrence_sha256": "6e864bf104187d96b59276056ce6c101a290cda1ccf6dad91099237eebdb07d8"
+    },
     "c1d81c29461d9c2096e4f17d8194a2f925008ead94e164d452bcede627dcbee5": {
       "disposition": "published",
       "row_sha256": "8663d538e6893a99174b12af8a9adff6d768a1717657d6699cbde252221f97e5",
@@ -9,6 +14,11 @@
       "disposition": "published",
       "row_sha256": "d244aa128692dd3eca47f811693069cf50b63cfd9e57991b7d09c073cb735202",
       "source_occurrence_sha256": "ce9efbfb8186ea9ea4891163fa6e7ff7e09190ea09dc31b4ebd05668acdb26e1"
+    },
+    "ee2b534b043751b30a052d22c3e518e2996b6dfa3b74a53f279447b85f2aa820": {
+      "disposition": "published",
+      "row_sha256": "bfe6a09baf3aaf10f715709cc457f81e1ed4964c2959a63d8c4794a783e65c5a",
+      "source_occurrence_sha256": "ee2b534b043751b30a052d22c3e518e2996b6dfa3b74a53f279447b85f2aa820"
     }
   },
   "environment": "prod",
