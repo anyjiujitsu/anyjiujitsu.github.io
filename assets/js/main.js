@@ -1,15 +1,15 @@
 // main.js
 // purpose: app bootstrap + data loading + render orchestration
 
-import { loadCSV, normalizeDirectoryRow, normalizeEventRow } from "./data.js?v=20260210-911";
+import { loadCSV, normalizeDirectoryRow, normalizeEventRow } from "./data.js?v=search-perf-20261229-1";
 import { state, setIndexQuery, setEventsQuery, setIndexEventsQuery, setIndexDistanceMiles, setIndexDistanceFrom, setEventsDistanceMiles, setEventsDistanceFrom } from "./state.js?v=20260212-902";
-import { filterEvents } from "./filters.js?v=20260210-911";
-import { renderEventsGroups, renderIndexEventsGroups } from "./render.js?v=20260210-911";
+import { filterEvents } from "./filters.js?v=search-perf-20261229-1";
+import { renderEventsGroups, renderIndexEventsGroups } from "./render.js?v=search-perf-20261229-1";
 
 import { $ } from "./utils/dom.js?v=20260210-911";
 import { applyDistanceFilter } from "./utils/geo.js?v=20260212-902";
 import { initEventsPills, initIndexPills } from "./ui/pills.js?v=20260210-911";
-import { wireSearch, wireSearchSuggestions } from "./ui/search.js?v=20260427-eventszip-directapply";
+import { wireSearch, wireSearchSuggestions } from "./ui/search.js?v=search-perf-20261229-1";
 import { closePricingPopup, wirePricingPopup } from "./ui/pricing.js";
 import { activeEventsState, setActiveEventsQuery, setViewUI, wireViewToggle } from "./ui/viewToggle.js?v=r2-live-20261223-1";
 import { dirToIndexEventRow, ensureDistanceOriginOptions, filterIndexDirectoryAsEvents, syncDistanceUIFromState } from "./indexDirectory.js";
@@ -17,6 +17,57 @@ import { dirToIndexEventRow, ensureDistanceOriginOptions, filterIndexDirectoryAs
 let directoryRows = [];
 let eventRows = [];
 let didRender = false;
+let indexRowsBySource = new WeakMap();
+
+// Keep the input/state synchronous; delay only the expensive result update.
+// Each pane owns its timer so a view switch cannot apply text to the wrong pane.
+const SEARCH_DELAY_MS = 180;
+const pendingSearch = new Map();
+const previousResults = new Map();
+
+function sameRows(a, b){
+  return a === b || (!!a && a.length === b.length && a.every((row, i) => row === b[i]));
+}
+
+function updateResults(view, rows, rootId, renderGroups, dayKey = null){
+  const root = $(rootId);
+  if(!root) return;
+  const previous = previousResults.get(view);
+  if(previous?.root === root && previous.dayKey === dayKey && sameRows(previous.rows, rows)) return;
+  renderGroups(root, rows);
+  previousResults.set(view, { root, rows, dayKey });
+}
+
+function updateStatus(id, value){
+  const el = $(id);
+  if(el && el.textContent !== value) el.textContent = value;
+}
+
+function cancelSearchRender(view){
+  if(pendingSearch.has(view)) clearTimeout(pendingSearch.get(view));
+  pendingSearch.delete(view);
+}
+
+function renderView(view){
+  didRender = true;
+  closePricingPopup();
+  if(view === "events") renderEventsView();
+  else if(view === "index") renderIndexView();
+}
+
+function scheduleSearchRender(view){
+  cancelSearchRender(view);
+  pendingSearch.set(view, setTimeout(() => {
+    pendingSearch.delete(view);
+    renderView(view);
+  }, SEARCH_DELAY_MS));
+}
+
+function flushSearchRender(view){
+  if(!pendingSearch.has(view)) return;
+  cancelSearchRender(view);
+  renderView(view);
+}
 
 function syncIndexDistanceUI(){
   ensureDistanceOriginOptions();
@@ -51,21 +102,19 @@ function renderEventsView(){
     Number(state.events.distMiles) || 15,
     state.events.distFrom,
     () => {
-      if(state.view === "events") render();
+      if(!pendingSearch.has("events")) renderView("events");
     }
   );
 
   const evFiltered = filterEvents(distRes.rows, state);
-  renderEventsGroups($("eventsRoot"), evFiltered);
+  const now = new Date();
+  const dayKey = new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime();
+  updateResults("events", evFiltered, "eventsRoot", renderEventsGroups, dayKey);
 
-  if(distRes.active){
-    const pending = Number(distRes.pending) || 0;
-    $("eventsStatus").textContent = pending > 0
-      ? `${evFiltered.length} events (locating ${pending}…)`
-      : `${evFiltered.length} events`;
-  } else {
-    $("eventsStatus").textContent = `${evFiltered.length} events`;
-  }
+  const pending = distRes.active ? Number(distRes.pending) || 0 : 0;
+  updateStatus("eventsStatus", pending > 0
+    ? `${evFiltered.length} events (locating ${pending}…)`
+    : `${evFiltered.length} events`);
 }
 
 function renderIndexView(){
@@ -74,25 +123,25 @@ function renderIndexView(){
     Number(state.indexEvents.distMiles) || 15,
     state.indexEvents.distFrom,
     () => {
-      if(state.view === "index") render();
+      if(!pendingSearch.has("index")) renderView("index");
     }
   );
 
-  const idxRows = distRes.rows.map(dirToIndexEventRow);
+  const idxRows = distRes.rows.map(row => indexRowsBySource.get(row));
   const idxFiltered = filterIndexDirectoryAsEvents(idxRows, state.indexEvents);
-  renderIndexEventsGroups($("indexEventsRoot"), idxFiltered);
+  updateResults("index", idxFiltered, "indexEventsRoot", renderIndexEventsGroups);
 
-  if(distRes.active){
-    const pending = Number(distRes.pending) || 0;
-    $("status").textContent = pending > 0
-      ? `${idxFiltered.length} gyms (locating ${pending}…)`
-      : `${idxFiltered.length} gyms`;
-  } else {
-    $("status").textContent = `${idxFiltered.length} gyms`;
-  }
+  const pending = distRes.active ? Number(distRes.pending) || 0 : 0;
+  updateStatus("status", pending > 0
+    ? `${idxFiltered.length} gyms (locating ${pending}…)`
+    : `${idxFiltered.length} gyms`);
 }
 
 function render(){
+  // Explicit actions (clear, quick search, ZIP, pills) must stay immediate,
+  // including any outstanding typed query; avoid a stale timer repaint later.
+  cancelSearchRender("events");
+  cancelSearchRender("index");
   didRender = true;
   closePricingPopup();
   renderEventsView();
@@ -126,6 +175,8 @@ async function init(){
       if(inZip) inZip.value = "";
     },
     render,
+    scheduleSearchRender,
+    flushSearchRender,
   });
 
   wireSearchSuggestions({
@@ -147,6 +198,7 @@ async function init(){
     },
     setIndexEventsQuery,
     setEventsQuery,
+    render,
   });
 
 
@@ -162,6 +214,7 @@ async function init(){
   ]);
 
   directoryRows = dirRaw.map(normalizeDirectoryRow);
+  indexRowsBySource = new WeakMap(directoryRows.map(row => [row, dirToIndexEventRow(row)]));
   eventRows = evRaw.map(normalizeEventRow);
 
   initEventsPills({

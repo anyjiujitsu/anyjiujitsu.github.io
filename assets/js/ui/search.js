@@ -1,19 +1,32 @@
 // ui/search.js
 // purpose: wire search inputs + search suggestion UX
 
-export function wireSearch({ $, state, setIndexQuery, setIndexEventsQuery, setActiveEventsQuery, setIndexDistanceMiles, render, isIndexView, isEventsView, clearIndexDistance, clearEventsDistance }){
+export function wireSearch({ $, state, setIndexQuery, setIndexEventsQuery, setActiveEventsQuery, setIndexDistanceMiles, render, scheduleSearchRender, flushSearchRender, isIndexView, isEventsView, clearIndexDistance, clearEventsDistance }){
   const idxIn = $("searchInput");
   const evIn  = $("eventsSearchInput");
+
+  const activeSearchView = () => isIndexView?.() ? "index" : "events";
+  const queue = view => scheduleSearchRender ? scheduleSearchRender(view) : render();
+  const flush = view => flushSearchRender ? flushSearchRender(view) : render();
 
   idxIn?.addEventListener("input", (e)=>{
     setIndexQuery(e.target.value);
     setIndexEventsQuery(e.target.value);
-    render();
+    queue("index");
   });
 
   evIn?.addEventListener("input", (e)=>{
     setActiveEventsQuery(e.target.value.trim().toUpperCase() === "UPCOMING COMPS" ? "2026, COMP" : e.target.value);
-    render();
+    queue(activeSearchView());
+  });
+
+  // The native input owns its value/caret. Enter flushes the queued results
+  // without requiring a second input event or changing keyboard behavior.
+  idxIn?.addEventListener("keydown", e => {
+    if(e.key === "Enter" && !e.isComposing) flush("index");
+  });
+  evIn?.addEventListener("keydown", e => {
+    if(e.key === "Enter" && !e.isComposing) flush(activeSearchView());
   });
 
   $("searchClear")?.addEventListener("click", ()=>{
@@ -50,6 +63,7 @@ export function wireSearchSuggestions({
   onEventsDistanceSelectOrigin,
   setIndexEventsQuery,
   setEventsQuery,
+  render,
 }){
   const wrap  = $("eventsSearchWrap");
   const input = $("eventsSearchInput");
@@ -117,7 +131,9 @@ export function wireSearchSuggestions({
     const val = btn.getAttribute("data-value") || "";
     input.value = val;
     setActiveEventsQuery(val === "UPCOMING COMPS" ? "2026, COMP" : val);
-    input.dispatchEvent(new Event("input", { bubbles: true }));
+    // Quick picks are explicit actions, not keystrokes: render immediately.
+    if(typeof render === "function") render();
+    else input.dispatchEvent(new Event("input", { bubbles: true }));
     close();
     input.blur();
   });

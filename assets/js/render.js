@@ -2,6 +2,32 @@ import { formatMonthYear, formatShortDate, localMidnight, localMidnightDaysAgo, 
 
 const ENABLE_PRICING_POPUP = false;
 
+// CSV rows are immutable during a page session. Reuse their already-built
+// DOM nodes rather than parsing the same card markup on every search.
+// The cache is per root; the event cache is reset at local midnight so
+// *NEW badges and past/upcoming presentation remain date-correct.
+const eventRowCaches = new WeakMap();
+const indexRowCaches = new WeakMap();
+const indexCollator = new Intl.Collator(undefined, {sensitivity:"base"});
+
+function rowsForRoot(caches, root, dayKey = null){
+  let entry = caches.get(root);
+  if(!entry || entry.dayKey !== dayKey){
+    entry = { dayKey, rows: new WeakMap() };
+    caches.set(root, entry);
+  }
+  return entry.rows;
+}
+
+function cachedRow(cache, row, build){
+  let element = cache.get(row);
+  if(!element){
+    element = build(row);
+    cache.set(row, element);
+  }
+  return element;
+}
+
 /* section: render (Index + Events)
    purpose: build DOM rows + grouped sections for Index and Events views
    notes: exports must match main.js imports (renderDirectoryGroups, renderEventsGroups) */
@@ -121,6 +147,7 @@ export function renderEventsGroups(root, rows){
   if(!root) return;
 
   const todayMidnight = localMidnight();
+  const cache = rowsForRoot(eventRowCaches, root, todayMidnight.getTime());
 
   const upcoming = [];
   const past = [];
@@ -141,11 +168,11 @@ export function renderEventsGroups(root, rows){
   const pastGroups = groupEventsByMonth(past, "desc");
   const unknownGroups = groupEventsByMonth(unknown, "asc");
 
-  root.innerHTML = "";
+  const fragment = document.createDocumentFragment();
 
   // Upcoming (no header)
   for(const g of upcomingGroups){
-    renderEventGroup(root, g, "asc");
+    renderEventGroup(fragment, g, "asc", false, cache);
   }
 
   // Past header (only if past exists)
@@ -153,17 +180,18 @@ export function renderEventsGroups(root, rows){
     const hdr = document.createElement("div");
     hdr.className = "group__label group__label--section";
     hdr.textContent = "PAST EVENTS";
-    root.appendChild(hdr);
+    fragment.appendChild(hdr);
 
     for(const g of pastGroups){
-      renderEventGroup(root, g, "desc", true);
+      renderEventGroup(fragment, g, "desc", true, cache);
     }
   }
 
   // Unknown dates last
   for(const g of unknownGroups){
-    renderEventGroup(root, g, "asc");
+    renderEventGroup(fragment, g, "asc", false, cache);
   }
+  root.replaceChildren(fragment);
 }
 
 
@@ -172,7 +200,8 @@ export function renderEventsGroups(root, rows){
 export function renderIndexEventsGroups(root, rows){
   if(!root) return;
 
-  root.innerHTML = "";
+  const fragment = document.createDocumentFragment();
+  const cache = rowsForRoot(indexRowCaches, root);
 
   // Group by STATE (ascending), then CITY (ascending) within each state.
   // This view is meant to mirror the Events layout, but use directory data.
@@ -183,17 +212,17 @@ export function renderIndexEventsGroups(root, rows){
     map.get(key).push(r);
   }
 
-  const stateKeys = Array.from(map.keys()).sort((a,b) => a.localeCompare(b, undefined, {sensitivity:"base"}));
+  const stateKeys = Array.from(map.keys()).sort(indexCollator.compare);
   for(const state of stateKeys){
     const list = map.get(state) || [];
     list.sort((a,b) => {
       const ac = (a.CITY || "").toString().trim();
       const bc = (b.CITY || "").toString().trim();
-      const cmp = ac.localeCompare(bc, undefined, {sensitivity:"base"});
+      const cmp = indexCollator.compare(ac, bc);
       if(cmp) return cmp;
       const an = (a.FOR || "").toString().trim();
       const bn = (b.FOR || "").toString().trim();
-      return an.localeCompare(bn, undefined, {sensitivity:"base"});
+      return indexCollator.compare(an, bn);
     });
 
     const group = document.createElement("section");
@@ -207,13 +236,14 @@ export function renderIndexEventsGroups(root, rows){
     table.className = "table";
 
     for(const r of list){
-      table.appendChild(renderIndexEventRow(r));
+      table.appendChild(cachedRow(cache, r, renderIndexEventRow));
     }
 
     group.appendChild(label);
     group.appendChild(table);
-    root.appendChild(group);
+    fragment.appendChild(group);
   }
+  root.replaceChildren(fragment);
 }
 
 function renderIndexEventRow(r){
@@ -270,7 +300,7 @@ function renderIndexEventRow(r){
   row.appendChild(c4);
   return row;
 }
-function renderEventGroup(root, groupTuple, dir, isPast=false){
+function renderEventGroup(root, groupTuple, dir, isPast, cache){
   const [labelText, list] = groupTuple;
 
   const group = document.createElement("section");
@@ -290,7 +320,7 @@ function renderEventGroup(root, groupTuple, dir, isPast=false){
   });
 
   for(const r of sorted){
-    table.appendChild(renderEventRow(r));
+    table.appendChild(cachedRow(cache, r, renderEventRow));
   }
 
   group.appendChild(label);

@@ -213,6 +213,9 @@ export function filterEvents(rows, state){
   const tokenNextWeekend = extractNextWeekendToken(tokenWeekend.remaining);
 
   const cs = clauses(tokenNextWeekend.remaining);
+  // Precompile query words once, rather than normalizing the same clauses
+  // again for every candidate event.
+  const words = cs.flatMap(c => norm(c).split(" ").filter(Boolean));
   const wantsNew = tokenNew.wantsNew;
   const wantsWeekend = tokenWeekend.wantsWeekend;
   const wantsNextWeekend = tokenNextWeekend.wantsNextWeekend;
@@ -224,12 +227,11 @@ export function filterEvents(rows, state){
     if(wantsWeekend && !isRowThisWeekend(r)) return false;
     if(wantsNextWeekend && !isRowNextWeekend(r)) return false;
 
-    if(!cs.length) return true;
+    if(!words.length) return true;
 
-    const group = r._monthYearLabel || monthYearLabel(r.DATE);
-    const base = r.searchText ?? `${r.YEAR} ${r.STATE} ${r.CITY} ${r.GYM} ${r.TYPE} ${r.DATE}`;
-    const hay = `${base} ${group}`;
-
-    return cs.every(c => includesAllWords(hay, c));
+    // Normalized rows carry this immutable search index from CSV loading.
+    // Retain the same fallback for callers supplying unnormalized rows.
+    const hay = r._normalizedEventSearch ?? norm(`${r.searchText ?? `${r.YEAR} ${r.STATE} ${r.CITY} ${r.GYM} ${r.TYPE} ${r.DATE}`} ${r._monthYearLabel || monthYearLabel(r.DATE)}`);
+    return words.every(word => hay.includes(word));
   });
 }

@@ -69,6 +69,9 @@ export function normalizeEventRow(r){
   const parsedDate = parseEventDate(DATE);
   const parsedCreated = parseCreatedDate(CREATED);
 
+  const monthYear = parsedDate ? formatMonthYear(parsedDate) : "Unknown Date";
+  const searchText = buildSearchText({ ...r, ...row });
+
   /* keep originals for future render expansion while caching common derived values */
   return {
     ...r,
@@ -77,7 +80,9 @@ export function normalizeEventRow(r){
     _dateTime: parsedDate ? parsedDate.getTime() : null,
     _createdDate: parsedCreated,
     _eventYear: eventYear(row),
-    _monthYearLabel: parsedDate ? formatMonthYear(parsedDate) : "Unknown Date",
-    searchText: buildSearchText({ ...r, ...row })
+    _monthYearLabel: monthYear,
+    searchText,
+    // Include the generated group label exactly as the original filter did.
+    _normalizedEventSearch: normalizeSearchText(`${searchText} ${monthYear}`)
   };
 }
