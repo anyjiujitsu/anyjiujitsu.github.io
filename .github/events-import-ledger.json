@@ -27,5 +27,10 @@
     }
   },
   "environment": "prod",
+  "holds": {
+    "453563585d0df58370a366ac1ae9f788bf1c1242d435721cc5c3465b7268bd5b": [
+      "28a09526ad5b92073d42be020c7e4450f2d62eb6fdac9ba4a8a98b70b5474a76"
+    ]
+  },
   "schema": 1
 }
