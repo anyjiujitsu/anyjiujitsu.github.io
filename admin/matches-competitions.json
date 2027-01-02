@@ -1,6 +1,6 @@
 {
   "source": "IBJJF official event listings and detail pages",
-  "updated_at": "2026-12-14T01:45:34.706419+00:00",
+  "updated_at": "2027-01-02T00:26:18.327060+00:00",
   "competitions": [
     {
       "id": "3474",
@@ -99,6 +99,24 @@
       "brackets_release_date": "2027-01-29"
     },
     {
+      "id": "3540",
+      "name": "Chicago Spring International Open IBJJF Jiu-Jitsu Championship 2027",
+      "url": "https://ibjjf.com/events/chicago-spring-international-open-ibjjf-jiu-jitsu-championship-2027",
+      "brackets_release_date": "2027-04-23"
+    },
+    {
+      "id": "3541",
+      "name": "Chicago Spring International Open IBJJF Jiu-Jitsu No-Gi Championship 2027",
+      "url": "https://ibjjf.com/events/chicago-spring-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
+      "brackets_release_date": "2027-04-23"
+    },
+    {
+      "id": "3542",
+      "name": "Chicago Spring Kids International Open IBJJF Jiu-Jitsu Championship 2027",
+      "url": "https://ibjjf.com/events/chicago-spring-kids-international-open-ibjjf-jiu-jitsu-championship-2027",
+      "brackets_release_date": "2027-04-23"
+    },
+    {
       "id": "3425",
       "name": "Dallas Winter International Open IBJJF Jiu-Jitsu Championship 2027",
       "url": "https://ibjjf.com/events/dallas-winter-international-open-ibjjf-jiu-jitsu-championship-2027",
@@ -117,10 +135,34 @@
       "brackets_release_date": "2027-01-15"
     },
     {
+      "id": "3538",
+      "name": "Denver International Open IBJJF Jiu-Jitsu Championship 2027",
+      "url": "https://ibjjf.com/events/denver-international-open-ibjjf-jiu-jitsu-championship-2027",
+      "brackets_release_date": "2027-04-23"
+    },
+    {
+      "id": "3539",
+      "name": "Denver International Open IBJJF Jiu-Jitsu No-Gi Championship 2027",
+      "url": "https://ibjjf.com/events/denver-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
+      "brackets_release_date": "2027-04-23"
+    },
+    {
+      "id": "3536",
+      "name": "Dublin Spring International Open IBJJF Jiu-Jitsu Championship 2027",
+      "url": "https://ibjjf.com/events/dublin-spring-international-open-ibjjf-jiu-jitsu-championship-2027",
+      "brackets_release_date": "2027-04-16"
+    },
+    {
       "id": "3409",
       "name": "European IBJJF Jiu-Jitsu Championship 2027",
       "url": "https://ibjjf.com/events/european-ibjjf-jiu-jitsu-championship-2027",
       "brackets_release_date": "2027-01-12"
+    },
+    {
+      "id": "3537",
+      "name": "European Kids IBJJF Jiu-Jitsu Championship 2027",
+      "url": "https://ibjjf.com/events/european-kids-ibjjf-jiu-jitsu-championship-2027",
+      "brackets_release_date": "2027-04-16"
     },
     {
       "id": "3477",
@@ -195,18 +237,6 @@
       "brackets_release_date": "2027-01-29"
     },
     {
-      "id": "3381",
-      "name": "Kids International IBJJF Jiu-Jitsu Championship - Las Vegas 2026",
-      "url": "https://ibjjf.com/events/kids-international-ibjjf-jiu-jitsu-championship-las-vegas-2026",
-      "brackets_release_date": "2026-12-06"
-    },
-    {
-      "id": "3382",
-      "name": "Kids International IBJJF Jiu-Jitsu No-Gi Championship - Las Vegas 2026",
-      "url": "https://ibjjf.com/events/kids-international-ibjjf-jiu-jitsu-no-gi-championship-las-vegas-2026",
-      "brackets_release_date": "2026-12-06"
-    },
-    {
       "id": "3486",
       "name": "London International Open IBJJF Jiu-Jitsu Championship 2027",
       "url": "https://ibjjf.com/events/london-international-open-ibjjf-jiu-jitsu-championship-2027",
@@ -271,6 +301,24 @@
       "name": "Memphis International Open IBJJF Jiu-Jitsu No-Gi Championship 2027",
       "url": "https://ibjjf.com/events/memphis-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
       "brackets_release_date": "2027-02-05"
+    },
+    {
+      "id": "3534",
+      "name": "Milan International Open IBJJF Jiu-Jitsu Championship 2027",
+      "url": "https://ibjjf.com/events/milan-international-open-ibjjf-jiu-jitsu-championship-2027",
+      "brackets_release_date": "2027-04-09"
+    },
+    {
+      "id": "3533",
+      "name": "Milan International Open IBJJF Jiu-Jitsu No-Gi Championship 2027",
+      "url": "https://ibjjf.com/events/milan-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
+      "brackets_release_date": "2027-04-09"
+    },
+    {
+      "id": "3535",
+      "name": "Milan Kids International Open IBJJF Jiu-Jitsu Championship 2027",
+      "url": "https://ibjjf.com/events/milan-kids-international-open-ibjjf-jiu-jitsu-championship-2027",
+      "brackets_release_date": "2027-04-09"
     },
     {
       "id": "3527",
@@ -363,6 +411,18 @@
       "brackets_release_date": "2027-01-15"
     },
     {
+      "id": "3544",
+      "name": "Seoul International Open IBJJF Jiu-Jitsu Championship 2027",
+      "url": "https://ibjjf.com/events/seoul-international-open-ibjjf-jiu-jitsu-championship-2027",
+      "brackets_release_date": "2027-03-26"
+    },
+    {
+      "id": "3545",
+      "name": "Seoul International Open IBJJF Jiu-Jitsu No-Gi Championship 2027",
+      "url": "https://ibjjf.com/events/seoul-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
+      "brackets_release_date": "2027-03-26"
+    },
+    {
       "id": "3493",
       "name": "Teresópolis International Open IBJJF Jiu-Jitsu Championship 2027",
       "url": "https://ibjjf.com/events/teresopolis-international-open-ibjjf-jiu-jitsu-championship-2027",
@@ -387,10 +447,22 @@
       "brackets_release_date": "2027-02-18"
     },
     {
-      "id": "3033",
-      "name": "World IBJJF Jiu-Jitsu No-Gi Championship 2026",
-      "url": "https://ibjjf.com/events/world-ibjjf-jiu-jitsu-no-gi-championship-2026",
-      "brackets_release_date": "2026-12-06"
+      "id": "3532",
+      "name": "Toronto Spring International Open IBJJF Jiu-Jitsu Championship 2027",
+      "url": "https://ibjjf.com/events/toronto-spring-international-open-ibjjf-jiu-jitsu-championship-2027",
+      "brackets_release_date": "2027-04-16"
+    },
+    {
+      "id": "3530",
+      "name": "Toronto Spring International Open IBJJF Jiu-Jitsu No-Gi Championship 2027",
+      "url": "https://ibjjf.com/events/toronto-spring-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
+      "brackets_release_date": "2027-04-16"
+    },
+    {
+      "id": "3531",
+      "name": "Toronto Spring Kids International Open IBJJF Jiu-Jitsu Championship 2027",
+      "url": "https://ibjjf.com/events/toronto-spring-kids-international-open-ibjjf-jiu-jitsu-championship-2027",
+      "brackets_release_date": "2027-04-16"
     }
   ]
 }
